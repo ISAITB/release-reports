@@ -758,7 +758,7 @@
     },
     "itb": {
       "name": "Interoperability Test Bed",
-      "latest": "1.30.4",
+      "latest": "1.30.5",
       "releases": {
         "1.28.0": {
           "bom": {
@@ -2781,6 +2781,33 @@
             "signature": {
               "path": "itb/1.30.4/itb-1.30.4.vdr.json.sigstore.json",
               "sha256": "062632becfa6f06e86edf390892aaa768105fade90dbcda529ca1ad5b199d5cd"
+            }
+          },
+          "summary": {
+            "exploitable": 0,
+            "exploitableIds": [],
+            "exploitableDetails": [],
+            "notAffected": 39,
+            "falsePositive": 0,
+            "resolved": 0,
+            "assessmentInProgress": false
+          }
+        },
+        "1.30.5": {
+          "bom": {
+            "path": "itb/1.30.5/itb-1.30.5.bom.json",
+            "sha256": "96277f06f90f14d15f94472529042558edb9e66065a7f1c55f72b2954a32a62e",
+            "signature": {
+              "path": "itb/1.30.5/itb-1.30.5.bom.json.sigstore.json",
+              "sha256": "0d5dca04784db936a8c189bb1aca1ea44000b14918d59b6a469e112706e58e74"
+            }
+          },
+          "vdr": {
+            "path": "itb/1.30.5/itb-1.30.5.vdr.json",
+            "sha256": "df5c08217eb4113b7496427e99efbea50ee5f64631404bb8fe0731834c35ea83",
+            "signature": {
+              "path": "itb/1.30.5/itb-1.30.5.vdr.json.sigstore.json",
+              "sha256": "cabe034722ce4dfd6afe604a6296b38168f237910b54806bda68c1fe5207e051"
             }
           },
           "summary": {

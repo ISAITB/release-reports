@@ -1,10 +1,10 @@
 {
   "bomFormat": "CycloneDX",
   "specVersion": "1.5",
-  "serialNumber": "urn:uuid:9b31fe21-60f8-45cb-9c25-a4b301a561cb",
+  "serialNumber": "urn:uuid:108a6fd9-798e-4273-b33e-8fb838064075",
   "version": 1,
   "metadata": {
-    "timestamp": "2026-11-19T04:52:50Z",
+    "timestamp": "2026-11-30T09:38:24Z",
     "tools": {
       "components": [
         {
@@ -13,7 +13,7 @@
             "name": "OWASP"
           },
           "name": "Dependency-Track",
-          "version": "5.2.1"
+          "version": "5.2.2"
         }
       ]
     },
@@ -25,6 +25,37 @@
     }
   },
   "components": [
+    {
+      "type": "application",
+      "bom-ref": "a7903f28-da92-45f1-841d-9d1c3935b479",
+      "group": "com.gitb",
+      "name": "GITB",
+      "version": "1.30.4",
+      "description": "Parent pom providing dependency and plugin management for applications built with Maven",
+      "licenses": [
+        {
+          "license": {
+            "name": "European Union Public Licence (EUPL) Version 1.2",
+            "url": "https://interoperable-europe.ec.europa.eu/collection/eupl/eupl-text-eupl-12"
+          }
+        }
+      ],
+      "purl": "pkg:maven/com.gitb/GITB@1.30.4?type=pom",
+      "externalReferences": [
+        {
+          "type": "website",
+          "url": "https://spring.io/projects/spring-boot/GITB"
+        },
+        {
+          "type": "issue-tracker",
+          "url": "https://github.com/ISAITB/gitb/issues"
+        },
+        {
+          "type": "vcs",
+          "url": "https://github.com/spring-projects/spring-boot/GITB"
+        }
+      ]
+    },
     {
       "type": "library",
       "bom-ref": "3082462a-0479-4460-b35e-44b4ee4da5cc",
@@ -341,6 +372,12 @@
   "dependencies": [
     {
       "ref": "20c155fb-ff66-4127-a1c6-25c1137c5a2e",
+      "dependsOn": [
+        "a7903f28-da92-45f1-841d-9d1c3935b479"
+      ]
+    },
+    {
+      "ref": "a7903f28-da92-45f1-841d-9d1c3935b479",
       "dependsOn": []
     },
     {
@@ -482,6 +519,57 @@
       "affects": [
         {
           "ref": "da1a2242-5b16-4e90-8020-3028d2cf30d0"
+        }
+      ]
+    },
+    {
+      "id": "ITB-2026-007",
+      "source": {
+        "name": "ITB",
+        "url": "https://www.itb.ec.europa.eu/release-reports/reports/advisories"
+      },
+      "ratings": [
+        {
+          "source": {
+            "name": "ITB",
+            "url": "https://www.itb.ec.europa.eu/release-reports/reports/advisories"
+          },
+          "score": 9.0,
+          "severity": "high",
+          "method": "CVSSv2",
+          "vector": "(AV:N/AC:L/Au:S/C:C/I:C/A:C)"
+        },
+        {
+          "source": {
+            "name": "ITB",
+            "url": "https://www.itb.ec.europa.eu/release-reports/reports/advisories"
+          },
+          "score": 8.8,
+          "severity": "high",
+          "method": "CVSSv31",
+          "vector": "CVSS:3.1/AV:N/AC:L/PR:L/UI:N/S:U/C:H/I:H/A:H"
+        }
+      ],
+      "cwes": [
+        639,
+        269
+      ],
+      "description": "A malicious user can exploit a low-privilege account to achieve a privilege escalation by means of a crafted HTTP header, or by means of parameter manipulation in the account update screen.\n\nWe would like to thank Robbe Verbruggen (R4UB3R) for responsibly reporting the security vulnerability and providing a proof of concept that helped us identify and address the issue.",
+      "recommendation": "Users are advised to upgrade their GITB Test Bed software to release 1.30.6 or later. As of this release:\n- Unexpected HTTP headers are rejected, and user identity propagation uses a mechanism that cannot be externally influenced.\n- Resolved identifiers when updating user accounts are controlled to ensure no privilege escalation is possible.\n\nIf users are unable to upgrade, a temporary mitigation for the above is as follows:\n- Configure your reverse proxy exposing the gitb-ui application to remove a received `GITB-USER-ID` HTTP header.\n- As part of the community's permissions, disable user management for organisation users.",
+      "created": "2026-11-27T00:00:00Z",
+      "published": "2026-11-30T00:00:00Z",
+      "analysis": {
+        "state": "exploitable",
+        "detail": "Exploitable. Users are advised to upgrade to at least release 1.30.6 which resolves this. If not possible to upgrade, refer to the vulnerability recommendation for mitigation measures."
+      },
+      "affects": [
+        {
+          "ref": "a7903f28-da92-45f1-841d-9d1c3935b479"
+        }
+      ],
+      "advisories": [
+        {
+          "url": "https://www.itb.ec.europa.eu/release-reports/reports/advisories/ITB-2026-007/ITB-2026-007.json"
         }
       ]
     },

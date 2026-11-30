@@ -758,27 +758,27 @@
     },
     "itb": {
       "name": "Interoperability Test Bed",
-      "latest": "1.30.5",
+      "latest": "1.30.6",
       "releases": {
         "1.28.0": {
           "bom": {
             "path": "itb/1.28.0/itb-1.28.0.bom.json",
-            "sha256": "dce936368db2749cea4a89812727ab0d29fb3b6494f4e3d0021147c79c24d11f",
+            "sha256": "13684be0cd9bfd4206b583b6cd7405f5dacb2e2ad021e2f25562d8a925b16f1f",
             "signature": {
               "path": "itb/1.28.0/itb-1.28.0.bom.json.sigstore.json",
-              "sha256": "5fb7f84dd9948292bfe3b281c55bceb4b24bdf3af9ca2407dbaac471e40f314b"
+              "sha256": "5d7eabec70e28dd9ab676554b2196db099d354550f0a410fa86919e8b5f3edb7"
             }
           },
           "vdr": {
             "path": "itb/1.28.0/itb-1.28.0.vdr.json",
-            "sha256": "e21031aa9397fd70543650078b5039f6f45930e6f2bf1377071a80a144e732cf",
+            "sha256": "d5715353c3d4b59b8caa636c8a0c27d0b8c79492601116c5f8a5c13e509439d2",
             "signature": {
               "path": "itb/1.28.0/itb-1.28.0.vdr.json.sigstore.json",
-              "sha256": "5cb59992e102966e8378be5763f90e826d785444233b4564e59d578cc5bb0452"
+              "sha256": "95d70c8fed1b98b57b0a741c8f2b53db4ca956d4fe2f755afc50f6516dbd88b2"
             }
           },
           "summary": {
-            "exploitable": 18,
+            "exploitable": 19,
             "exploitableIds": [
               "CVE-2026-102495",
               "CVE-2026-102496",
@@ -797,7 +797,8 @@
               "ITB-2026-003",
               "ITB-2026-004",
               "ITB-2026-005",
-              "ITB-2026-006"
+              "ITB-2026-006",
+              "ITB-2026-007"
             ],
             "exploitableDetails": [
               {
@@ -809,6 +810,11 @@
                 "id": "GHSA-xw5h-cmh3-8j6j",
                 "severity": "critical",
                 "score": 9.8
+              },
+              {
+                "id": "ITB-2026-007",
+                "severity": "high",
+                "score": 8.8
               },
               {
                 "id": "CVE-2026-114938",
@@ -900,22 +906,22 @@
         "1.28.1": {
           "bom": {
             "path": "itb/1.28.1/itb-1.28.1.bom.json",
-            "sha256": "c17f2e91d484fc680e093f484f1efbc2c1215a8329e56d8c918286aaf66a4775",
+            "sha256": "e07c1654507b7a14c4e006e9d0c35be3033afcf485eac5c8531c2eb8c07b385e",
             "signature": {
               "path": "itb/1.28.1/itb-1.28.1.bom.json.sigstore.json",
-              "sha256": "11400304ad86bab6b927d045748d373ee5e078c309df8c8f8a47b1a0b269e8d0"
+              "sha256": "7bf9528437ca8af08ff35c6214993a2ea480c2203d670650290f04248da449c6"
             }
           },
           "vdr": {
             "path": "itb/1.28.1/itb-1.28.1.vdr.json",
-            "sha256": "37b3f7678b205586d2c36656094c7c81c5331433e5d55c6c57f25cb92389b858",
+            "sha256": "174b3347b194f8fd6f042ed6128a200f13456cc79e9828b5ce5743081017dd3a",
             "signature": {
               "path": "itb/1.28.1/itb-1.28.1.vdr.json.sigstore.json",
-              "sha256": "22d37590074be61e9da4539269405e38aa7d0b8e8e48ab96330281c87c793c3b"
+              "sha256": "c1d32cb06a68ea994641fc8b047c9790aa510137b9b2e33994420eca16eab72d"
             }
           },
           "summary": {
-            "exploitable": 18,
+            "exploitable": 19,
             "exploitableIds": [
               "CVE-2026-102495",
               "CVE-2026-102496",
@@ -934,7 +940,8 @@
               "ITB-2026-003",
               "ITB-2026-004",
               "ITB-2026-005",
-              "ITB-2026-006"
+              "ITB-2026-006",
+              "ITB-2026-007"
             ],
             "exploitableDetails": [
               {
@@ -946,6 +953,11 @@
                 "id": "GHSA-xw5h-cmh3-8j6j",
                 "severity": "critical",
                 "score": 9.8
+              },
+              {
+                "id": "ITB-2026-007",
+                "severity": "high",
+                "score": 8.8
               },
               {
                 "id": "CVE-2026-114938",
@@ -1037,22 +1049,22 @@
         "1.28.2": {
           "bom": {
             "path": "itb/1.28.2/itb-1.28.2.bom.json",
-            "sha256": "0b8bddcc8a616bf91cdea2c6a14582e94413221d0f14272fb6511c16f52defcc",
+            "sha256": "9170225e01cac835734bd6eccbb3b3ad0028f45057f9834d9b7ffe25295e372d",
             "signature": {
               "path": "itb/1.28.2/itb-1.28.2.bom.json.sigstore.json",
-              "sha256": "4e5a91d696e327a5a714e76d1dcd06f5624bb3cfe6314a1df2b871501fd0bb11"
+              "sha256": "6437be6fed94aa2c90aeeafee750e7c54f7475a07b2289290ec51516697b979d"
             }
           },
           "vdr": {
             "path": "itb/1.28.2/itb-1.28.2.vdr.json",
-            "sha256": "492d9f72613234fe2fbb4b2cc04e9e71be8e03825a1cc63f4ec4cbc8f63a3f8c",
+            "sha256": "3ad58fcc019fd3d56f84e7551e56bd9f9d15a1fce2049612513e918ead93378d",
             "signature": {
               "path": "itb/1.28.2/itb-1.28.2.vdr.json.sigstore.json",
-              "sha256": "0f9671c4d207f6b698f05f95dcdc7de99f82887d27068b14d58ba1e55c68e441"
+              "sha256": "97e05c42e00f456318ec119c08f5a1de0d627813c9d44d7d844bd9b4383d2977"
             }
           },
           "summary": {
-            "exploitable": 18,
+            "exploitable": 19,
             "exploitableIds": [
               "CVE-2026-102495",
               "CVE-2026-102496",
@@ -1071,7 +1083,8 @@
               "ITB-2026-003",
               "ITB-2026-004",
               "ITB-2026-005",
-              "ITB-2026-006"
+              "ITB-2026-006",
+              "ITB-2026-007"
             ],
             "exploitableDetails": [
               {
@@ -1083,6 +1096,11 @@
                 "id": "GHSA-xw5h-cmh3-8j6j",
                 "severity": "critical",
                 "score": 9.8
+              },
+              {
+                "id": "ITB-2026-007",
+                "severity": "high",
+                "score": 8.8
               },
               {
                 "id": "CVE-2026-114938",
@@ -1174,22 +1192,22 @@
         "1.28.3": {
           "bom": {
             "path": "itb/1.28.3/itb-1.28.3.bom.json",
-            "sha256": "a09cf90387b11ecf4cc6394cb02e3784acf3ce5a8398a50fe82b1410e26446e1",
+            "sha256": "047fee6a27e8ede086270fd8de9941daa51de7395a467270f0beadb7ee5e8822",
             "signature": {
               "path": "itb/1.28.3/itb-1.28.3.bom.json.sigstore.json",
-              "sha256": "9d10b7ba9b2b7591412743627b10beb46d18eeb4b77017d5df17a4eb5e6170a4"
+              "sha256": "cba60937f8568a11f25ce69a42e559aa896c65d62d297e7d276aa225b1da12e1"
             }
           },
           "vdr": {
             "path": "itb/1.28.3/itb-1.28.3.vdr.json",
-            "sha256": "0a05409c5a1b8a221290a54424762ebc02f01a2c0cc7e7c3f36d7d1445b06e65",
+            "sha256": "3ab733faae567efa8dec2ed666e64afb6726a82a1a2485e24aa2ae310d159537",
             "signature": {
               "path": "itb/1.28.3/itb-1.28.3.vdr.json.sigstore.json",
-              "sha256": "99a233df76034dc268ecf1af1c5865ef7e990625066bda77c548d8eb8e571249"
+              "sha256": "53b66a68b7627f6c6d0502e9f07ca5fed15726826b99a72262aaac36641b5ba6"
             }
           },
           "summary": {
-            "exploitable": 18,
+            "exploitable": 19,
             "exploitableIds": [
               "CVE-2026-102495",
               "CVE-2026-102496",
@@ -1208,7 +1226,8 @@
               "ITB-2026-003",
               "ITB-2026-004",
               "ITB-2026-005",
-              "ITB-2026-006"
+              "ITB-2026-006",
+              "ITB-2026-007"
             ],
             "exploitableDetails": [
               {
@@ -1220,6 +1239,11 @@
                 "id": "GHSA-xw5h-cmh3-8j6j",
                 "severity": "critical",
                 "score": 9.8
+              },
+              {
+                "id": "ITB-2026-007",
+                "severity": "high",
+                "score": 8.8
               },
               {
                 "id": "CVE-2026-114938",
@@ -1311,22 +1335,22 @@
         "1.28.4": {
           "bom": {
             "path": "itb/1.28.4/itb-1.28.4.bom.json",
-            "sha256": "1c7f69305abfc90c8c625a6c4b96d592ea70510bbabe04041305b5540aab7d6b",
+            "sha256": "36f8c013f93ad05bc797843f3b94b611d5054eaebc06aab42e9df03a10827074",
             "signature": {
               "path": "itb/1.28.4/itb-1.28.4.bom.json.sigstore.json",
-              "sha256": "90ec050894d964d4b6b0f8c0ae004965059195620fe5fc286e49c2b46f621306"
+              "sha256": "3129ef1dac805d732e6f34df716f540eeee07c45034d92e6b5dbf8b29d503eca"
             }
           },
           "vdr": {
             "path": "itb/1.28.4/itb-1.28.4.vdr.json",
-            "sha256": "aa58bde6ec54ee35c5f10bc8a0d44e1a5d094f87994209293e97dd7cf5e24da8",
+            "sha256": "68bc20214de1f0bfffeb239921400476d738c13a11a01d667e3994f5f9e3eb13",
             "signature": {
               "path": "itb/1.28.4/itb-1.28.4.vdr.json.sigstore.json",
-              "sha256": "4cc0706374035371700baec089dd9b4da424c01e7e819a65b4aa932e119fbc16"
+              "sha256": "27ab1878cbfba92a039ac9a516f0dfefdac657cc47e62647734dcc86e81ddadc"
             }
           },
           "summary": {
-            "exploitable": 18,
+            "exploitable": 19,
             "exploitableIds": [
               "CVE-2026-102495",
               "CVE-2026-102496",
@@ -1345,7 +1369,8 @@
               "ITB-2026-003",
               "ITB-2026-004",
               "ITB-2026-005",
-              "ITB-2026-006"
+              "ITB-2026-006",
+              "ITB-2026-007"
             ],
             "exploitableDetails": [
               {
@@ -1357,6 +1382,11 @@
                 "id": "GHSA-xw5h-cmh3-8j6j",
                 "severity": "critical",
                 "score": 9.8
+              },
+              {
+                "id": "ITB-2026-007",
+                "severity": "high",
+                "score": 8.8
               },
               {
                 "id": "CVE-2026-114938",
@@ -1448,22 +1478,22 @@
         "1.28.5": {
           "bom": {
             "path": "itb/1.28.5/itb-1.28.5.bom.json",
-            "sha256": "236a837cdf9adec367d5622d3fc4e112b74a4453d444a3e331f1bffdd81642ef",
+            "sha256": "91000d001f15558d5ad2a35406758969d277d3826e25d2b2bf28c07d2fcb8dd3",
             "signature": {
               "path": "itb/1.28.5/itb-1.28.5.bom.json.sigstore.json",
-              "sha256": "35e9c9853c9a90de7c33b059298c45f0a1285518a7d61b1f9ee13c98dca50262"
+              "sha256": "f970719f0c72e1fbce30a0382b1c3ed45c0f3b31f648762237f29272a0100209"
             }
           },
           "vdr": {
             "path": "itb/1.28.5/itb-1.28.5.vdr.json",
-            "sha256": "389598de9c1b2603f738ff424efa1ad483c03698f15c5823f6228cb196171ed0",
+            "sha256": "e5728e9001b66c22f72f52ee27ef93b6061cb3ad68af496332d4243866fa4a41",
             "signature": {
               "path": "itb/1.28.5/itb-1.28.5.vdr.json.sigstore.json",
-              "sha256": "db5f40d7bcdfaf8a147d1583f2643b0dbdbb09522735e5afdaa81195fac2bf9d"
+              "sha256": "c2f7700488887290fb877658819b6934fbdb17d5b55ef1617c7bb362e90de522"
             }
           },
           "summary": {
-            "exploitable": 18,
+            "exploitable": 19,
             "exploitableIds": [
               "CVE-2026-102495",
               "CVE-2026-102496",
@@ -1482,7 +1512,8 @@
               "ITB-2026-003",
               "ITB-2026-004",
               "ITB-2026-005",
-              "ITB-2026-006"
+              "ITB-2026-006",
+              "ITB-2026-007"
             ],
             "exploitableDetails": [
               {
@@ -1494,6 +1525,11 @@
                 "id": "GHSA-xw5h-cmh3-8j6j",
                 "severity": "critical",
                 "score": 9.8
+              },
+              {
+                "id": "ITB-2026-007",
+                "severity": "high",
+                "score": 8.8
               },
               {
                 "id": "CVE-2026-114938",
@@ -1585,22 +1621,22 @@
         "1.29.0": {
           "bom": {
             "path": "itb/1.29.0/itb-1.29.0.bom.json",
-            "sha256": "e2ca37958b5bbc039899771a687fdf48d48489aa4a6dd106d8ce41a03e62c705",
+            "sha256": "52b94ee326af50c975b5c16882e4c22f7f6e9d0faf537b9526a3eed863a16fac",
             "signature": {
               "path": "itb/1.29.0/itb-1.29.0.bom.json.sigstore.json",
-              "sha256": "0ffb0e55e05895be031c46759d07245e923d8b6e1ae3b3f542af816c58a8fdbb"
+              "sha256": "d843ba34df182101147aa1d37c338fb670b1e72608fb558c6b1cefb61712a273"
             }
           },
           "vdr": {
             "path": "itb/1.29.0/itb-1.29.0.vdr.json",
-            "sha256": "ad62343ee1a99ee0e81c484dd513c7c4a20156e1d2c74b96cf5b466e2c19a2c6",
+            "sha256": "e525065c0d6c00a161bac3d2bdde713dced55bb59945c53c80315bd7cff29d7f",
             "signature": {
               "path": "itb/1.29.0/itb-1.29.0.vdr.json.sigstore.json",
-              "sha256": "bb95cd0b2d6fe5449c228a1e09eddb968ff307b7c3dda45031b4e540ea26784f"
+              "sha256": "5f7f8d3f2ef4b35ae7a1628854d025e6a9072da83bbc37bb17976c8012f40a5e"
             }
           },
           "summary": {
-            "exploitable": 21,
+            "exploitable": 22,
             "exploitableIds": [
               "CVE-2026-102495",
               "CVE-2026-102496",
@@ -1622,7 +1658,8 @@
               "ITB-2026-003",
               "ITB-2026-004",
               "ITB-2026-005",
-              "ITB-2026-006"
+              "ITB-2026-006",
+              "ITB-2026-007"
             ],
             "exploitableDetails": [
               {
@@ -1639,6 +1676,11 @@
                 "id": "GHSA-xw5h-cmh3-8j6j",
                 "severity": "critical",
                 "score": 9.8
+              },
+              {
+                "id": "ITB-2026-007",
+                "severity": "high",
+                "score": 8.8
               },
               {
                 "id": "CVE-2026-114938",
@@ -1740,22 +1782,22 @@
         "1.29.1": {
           "bom": {
             "path": "itb/1.29.1/itb-1.29.1.bom.json",
-            "sha256": "af47ad465d7a5764fdf3177d9e4228d1bec378ec2f7a9f86873bdf27c54f6efa",
+            "sha256": "b9c1d669b7dfcc90770a9cc2fcef97c5236c36ee2b4a08286e525e453b181a6f",
             "signature": {
               "path": "itb/1.29.1/itb-1.29.1.bom.json.sigstore.json",
-              "sha256": "55b4fad4555bd6a307d2cc4224595e029d55db1acb959fefacdf381643af4437"
+              "sha256": "514379a4a49e058462419fc4f472310b92c5c8e12c9523f934abe7359f358e17"
             }
           },
           "vdr": {
             "path": "itb/1.29.1/itb-1.29.1.vdr.json",
-            "sha256": "da1557bc870d64b6812c7bc2230a33d02adf46f5a104199d96f6668d78c2dc44",
+            "sha256": "6cd6722eb372e2fe5af55c466067b7e40064fa48fdfac0e2aab001b80ede9702",
             "signature": {
               "path": "itb/1.29.1/itb-1.29.1.vdr.json.sigstore.json",
-              "sha256": "8ce490c5382e71af0b1971f4c5d63b1296d35c6ff9e44f5bc5f54fee15fae127"
+              "sha256": "1901667f5abd44eea46d5a5a4d6fe733fca8554b9f61ff3141e261e87427bb11"
             }
           },
           "summary": {
-            "exploitable": 21,
+            "exploitable": 22,
             "exploitableIds": [
               "CVE-2026-102495",
               "CVE-2026-102496",
@@ -1777,7 +1819,8 @@
               "ITB-2026-003",
               "ITB-2026-004",
               "ITB-2026-005",
-              "ITB-2026-006"
+              "ITB-2026-006",
+              "ITB-2026-007"
             ],
             "exploitableDetails": [
               {
@@ -1794,6 +1837,11 @@
                 "id": "GHSA-xw5h-cmh3-8j6j",
                 "severity": "critical",
                 "score": 9.8
+              },
+              {
+                "id": "ITB-2026-007",
+                "severity": "high",
+                "score": 8.8
               },
               {
                 "id": "CVE-2026-114938",
@@ -1895,22 +1943,22 @@
         "1.29.2": {
           "bom": {
             "path": "itb/1.29.2/itb-1.29.2.bom.json",
-            "sha256": "f772e9baaffe42f44c00d03fdffcf48efa4ec2d9b655df1dc15edb5b1d6f520d",
+            "sha256": "42c0c0bd67b92070cc69fb8899f782777ded8d13b7722b57885dbd58845c7378",
             "signature": {
               "path": "itb/1.29.2/itb-1.29.2.bom.json.sigstore.json",
-              "sha256": "03edadbf825b30dd03bbde9d2a7c8e5c07f3818426214a425f16bbfab4fd04b8"
+              "sha256": "2e24ef0640850515c8d9c27b0873358e14479a5c8ee3713cf9e60d2f65d60def"
             }
           },
           "vdr": {
             "path": "itb/1.29.2/itb-1.29.2.vdr.json",
-            "sha256": "8a3e6f3e7489a6d8d5e9696eb03cbd8612f783bf7ddaa13e17de185219a83266",
+            "sha256": "e3385fb3cea7fe80366d1bc863a7bbfeaa9849dd4ad9181bc5d408c88f0c59d8",
             "signature": {
               "path": "itb/1.29.2/itb-1.29.2.vdr.json.sigstore.json",
-              "sha256": "15dfd4955868988278d063c3e166eb115b6b3f5a3d327559e606bf0ab524d97d"
+              "sha256": "47a24a0fa511fec49d0a578cf977a2bfa8560332874d06dd1b0cdff4cf26a153"
             }
           },
           "summary": {
-            "exploitable": 21,
+            "exploitable": 22,
             "exploitableIds": [
               "CVE-2026-102495",
               "CVE-2026-102496",
@@ -1932,7 +1980,8 @@
               "ITB-2026-003",
               "ITB-2026-004",
               "ITB-2026-005",
-              "ITB-2026-006"
+              "ITB-2026-006",
+              "ITB-2026-007"
             ],
             "exploitableDetails": [
               {
@@ -1949,6 +1998,11 @@
                 "id": "GHSA-xw5h-cmh3-8j6j",
                 "severity": "critical",
                 "score": 9.8
+              },
+              {
+                "id": "ITB-2026-007",
+                "severity": "high",
+                "score": 8.8
               },
               {
                 "id": "CVE-2026-114938",
@@ -2050,22 +2104,22 @@
         "1.29.3": {
           "bom": {
             "path": "itb/1.29.3/itb-1.29.3.bom.json",
-            "sha256": "7e26fb48608588043a95f34effebbcef941d233d6499c29ab362b962f2a1b539",
+            "sha256": "c86bbcf36b1c8f0cb794029a8c8853c7444509b7fe955c785325d9397ccf42aa",
             "signature": {
               "path": "itb/1.29.3/itb-1.29.3.bom.json.sigstore.json",
-              "sha256": "06b0f968dd1eddbe35fc6fbe2a04a00f68b1dd0f229ff44d2cbc17fdcdc21773"
+              "sha256": "5e9a33e5ce36707bd81a4d87cfd92aeb312268dbaf45e00d7f77a9f62950ecbf"
             }
           },
           "vdr": {
             "path": "itb/1.29.3/itb-1.29.3.vdr.json",
-            "sha256": "638abb346f953fd733a9332b2acfca30d6d3a2d78a9ecfd1dafcdfe976121143",
+            "sha256": "2b934e3faabde5c7662f391adda3e504d0d07e4d330bc4b21ce905c0f95dec0b",
             "signature": {
               "path": "itb/1.29.3/itb-1.29.3.vdr.json.sigstore.json",
-              "sha256": "0181a1255d55b28c0e06a83a4a703404c4467fbc96959f5499a1f4b39bca9523"
+              "sha256": "068f672f856d0fedb266e54edeef70e8207d217e6a0495a22cc3b59c777eab6c"
             }
           },
           "summary": {
-            "exploitable": 21,
+            "exploitable": 22,
             "exploitableIds": [
               "CVE-2026-102495",
               "CVE-2026-102496",
@@ -2087,7 +2141,8 @@
               "ITB-2026-003",
               "ITB-2026-004",
               "ITB-2026-005",
-              "ITB-2026-006"
+              "ITB-2026-006",
+              "ITB-2026-007"
             ],
             "exploitableDetails": [
               {
@@ -2104,6 +2159,11 @@
                 "id": "GHSA-xw5h-cmh3-8j6j",
                 "severity": "critical",
                 "score": 9.8
+              },
+              {
+                "id": "ITB-2026-007",
+                "severity": "high",
+                "score": 8.8
               },
               {
                 "id": "CVE-2026-114938",
@@ -2205,22 +2265,22 @@
         "1.29.4": {
           "bom": {
             "path": "itb/1.29.4/itb-1.29.4.bom.json",
-            "sha256": "67465b720a91639e56becabe1e322a6fed958c413c33edb8540502797dc9e87e",
+            "sha256": "550c3dc4fc90e8e305ee9b69b774f38c29716cd8b39d825223c74319303bba71",
             "signature": {
               "path": "itb/1.29.4/itb-1.29.4.bom.json.sigstore.json",
-              "sha256": "7a5678754115e3f9a68e2c97aebb91e818d38acec44afe89c068cb206d5c2f9b"
+              "sha256": "d74b4465e88cb44aa216ca73678ab9f39c2e72cf837c5af20655e8d9b0616377"
             }
           },
           "vdr": {
             "path": "itb/1.29.4/itb-1.29.4.vdr.json",
-            "sha256": "e715c7d90f5839903822ddd54fb81dcbb74242450b722913e6da9fa2f5b5fc74",
+            "sha256": "da8cc93227d8b6f466bcfa43be8179eb907e1bad2410002eeba9164abcf30afb",
             "signature": {
               "path": "itb/1.29.4/itb-1.29.4.vdr.json.sigstore.json",
-              "sha256": "36008139db2b6fe8b99bdc31194033ead6463512d0751ddb6924e0265e73044b"
+              "sha256": "2909fb9654896c0917c0ec8a53cfa37a8fc68359ef90fae217a8b42b0ef62134"
             }
           },
           "summary": {
-            "exploitable": 25,
+            "exploitable": 26,
             "exploitableIds": [
               "CVE-2026-102495",
               "CVE-2026-102496",
@@ -2246,7 +2306,8 @@
               "ITB-2026-003",
               "ITB-2026-004",
               "ITB-2026-005",
-              "ITB-2026-006"
+              "ITB-2026-006",
+              "ITB-2026-007"
             ],
             "exploitableDetails": [
               {
@@ -2258,6 +2319,11 @@
                 "id": "GHSA-xw5h-cmh3-8j6j",
                 "severity": "critical",
                 "score": 9.8
+              },
+              {
+                "id": "ITB-2026-007",
+                "severity": "high",
+                "score": 8.8
               },
               {
                 "id": "CVE-2026-114938",
@@ -2384,22 +2450,22 @@
         "1.29.5": {
           "bom": {
             "path": "itb/1.29.5/itb-1.29.5.bom.json",
-            "sha256": "101ccba540910c21847653ff871d5147d681ec92486a0145fd1e3133b1142f46",
+            "sha256": "1d98cbe2ad517f4c1c681db1d7c8c1ad87da74c5649b4ed0d1f52572e7551115",
             "signature": {
               "path": "itb/1.29.5/itb-1.29.5.bom.json.sigstore.json",
-              "sha256": "c5f3ee8235dd2053b59f3e89eb3c5378222f4c4d3bae762a2ae05bc281841435"
+              "sha256": "6bb362c8865103789bc7b230e6fdc59b8fe75d99e8b0ae9d8972d39b32047ff7"
             }
           },
           "vdr": {
             "path": "itb/1.29.5/itb-1.29.5.vdr.json",
-            "sha256": "f2046fd74183a8b6a550692dbd08c1bf9d4720f91fdeebbd3962f859c6c354fd",
+            "sha256": "3a3257444c4760ccb8090c9f4e4c4630f28aaf754599bd9b2f0a7a82bebb1a4d",
             "signature": {
               "path": "itb/1.29.5/itb-1.29.5.vdr.json.sigstore.json",
-              "sha256": "c17f36921a489975fab01cb0f4906e1cd422cae8d05c4fd350d003f7aeb60346"
+              "sha256": "675bf519a1e1e1be635c7b1368c38b55c092674e3c9003bc8be49b9d0fa3f33c"
             }
           },
           "summary": {
-            "exploitable": 20,
+            "exploitable": 21,
             "exploitableIds": [
               "CVE-2026-102495",
               "CVE-2026-102496",
@@ -2420,9 +2486,15 @@
               "ITB-2026-003",
               "ITB-2026-004",
               "ITB-2026-005",
-              "ITB-2026-006"
+              "ITB-2026-006",
+              "ITB-2026-007"
             ],
             "exploitableDetails": [
+              {
+                "id": "ITB-2026-007",
+                "severity": "high",
+                "score": 8.8
+              },
               {
                 "id": "CVE-2026-114938",
                 "severity": "high",
@@ -2533,22 +2605,22 @@
         "1.30.0": {
           "bom": {
             "path": "itb/1.30.0/itb-1.30.0.bom.json",
-            "sha256": "152c6b13133232075bc5c5b04ef2138aeddee060b12a40fb66bb9c1da44f0a3b",
+            "sha256": "e24708444acc2e8f9b478f18646eb527ab55cc8ae78db0b7aafe622aba077ff6",
             "signature": {
               "path": "itb/1.30.0/itb-1.30.0.bom.json.sigstore.json",
-              "sha256": "c116ad4a4874ca5d50887ac3222e5407ff97997a980a5410f1b17d749210a080"
+              "sha256": "8edd2fddefc5e4f4196ff1454b7d51136a9171d28bd0da6d735507f81c1af0ce"
             }
           },
           "vdr": {
             "path": "itb/1.30.0/itb-1.30.0.vdr.json",
-            "sha256": "0955b2788a0fe9064a9c7b657d1829417c46badf943d5f193adba63c541ff482",
+            "sha256": "746b8297f82c7f8b954009fcd6472a50ccb861f4064ae4821c637c814c242805",
             "signature": {
               "path": "itb/1.30.0/itb-1.30.0.vdr.json.sigstore.json",
-              "sha256": "456fbb6c6ec99c50acacfa206136f3337cfc678c0b97b99b67975ef884d9b7fa"
+              "sha256": "c950133db78280efc6ffb62d918fc097b62e50cc99e34a901276f3c432a0cd38"
             }
           },
           "summary": {
-            "exploitable": 10,
+            "exploitable": 11,
             "exploitableIds": [
               "CVE-2026-102495",
               "CVE-2026-102496",
@@ -2559,9 +2631,15 @@
               "ITB-2026-003",
               "ITB-2026-004",
               "ITB-2026-005",
-              "ITB-2026-006"
+              "ITB-2026-006",
+              "ITB-2026-007"
             ],
             "exploitableDetails": [
+              {
+                "id": "ITB-2026-007",
+                "severity": "high",
+                "score": 8.8
+              },
               {
                 "id": "CVE-2026-114938",
                 "severity": "high",
@@ -2622,22 +2700,22 @@
         "1.30.1": {
           "bom": {
             "path": "itb/1.30.1/itb-1.30.1.bom.json",
-            "sha256": "cc6ad537b2bc2bfcf39f9300818ae7715a3ae5f112f30d8026f85e4d5616726a",
+            "sha256": "615414f21fa030e8b2aa8ac1a7d5d043dd4ee5eda7605e41d379990bf34e2f76",
             "signature": {
               "path": "itb/1.30.1/itb-1.30.1.bom.json.sigstore.json",
-              "sha256": "3d22e743ff7686334bba2fbdd0e97d4f011e8184b4ba188e10bbf0f6c5b872d3"
+              "sha256": "32be58fd80f545ad350d6207e19bcc6f11c7d5b5a60033fcd9fb5edf4bd9d533"
             }
           },
           "vdr": {
             "path": "itb/1.30.1/itb-1.30.1.vdr.json",
-            "sha256": "0a19d65299591bde85e340e1682ca010652663e9f1c26566e63f88f0b00a43e3",
+            "sha256": "5d50b61428183a7f262e51b41e3aea75113ca30181a0d193e1a1365435fdc755",
             "signature": {
               "path": "itb/1.30.1/itb-1.30.1.vdr.json.sigstore.json",
-              "sha256": "baf37557c195ed360a31d3d7479ebebfac725d6f5d1a71171f4fc6520d0a936c"
+              "sha256": "6a1394f31279b7e5cd4f99a3fc386e7b551b66e148ecde97619e4f44206e8705"
             }
           },
           "summary": {
-            "exploitable": 7,
+            "exploitable": 8,
             "exploitableIds": [
               "CVE-2026-107937",
               "CVE-2026-108039",
@@ -2645,9 +2723,15 @@
               "ITB-2026-003",
               "ITB-2026-004",
               "ITB-2026-005",
-              "ITB-2026-006"
+              "ITB-2026-006",
+              "ITB-2026-007"
             ],
             "exploitableDetails": [
+              {
+                "id": "ITB-2026-007",
+                "severity": "high",
+                "score": 8.8
+              },
               {
                 "id": "CVE-2026-114938",
                 "severity": "high",
@@ -2693,27 +2777,33 @@
         "1.30.2": {
           "bom": {
             "path": "itb/1.30.2/itb-1.30.2.bom.json",
-            "sha256": "68678cbadffc7a5256dafb1ec98e524f98c64c4f9ff17b4261e1e66a15bd2339",
+            "sha256": "9fd075eb70d949ec64cddb9609401be10abf3eae5370107f940814d2af8536c5",
             "signature": {
               "path": "itb/1.30.2/itb-1.30.2.bom.json.sigstore.json",
-              "sha256": "6950bee403f5cc68e6be55f6fa4a71a4081c8659ccb8df08f1a8ab284cb500ba"
+              "sha256": "4fd55764c196d2d04959035b67f596290765641204c312e9cdda91657f55a7ce"
             }
           },
           "vdr": {
             "path": "itb/1.30.2/itb-1.30.2.vdr.json",
-            "sha256": "e28519fc27897ff7680c0b83fbf324acc0a825e7dbf98cfee61b03152c5c645b",
+            "sha256": "e34d49cd63c3627f97987a998387a7ba0fa231e4bdcf7aa30dc599f87990033c",
             "signature": {
               "path": "itb/1.30.2/itb-1.30.2.vdr.json.sigstore.json",
-              "sha256": "f08d02c1a6987be823bf1ec157ec8cabc78098f06a933d5a6ce6d7655cfd51fa"
+              "sha256": "1bd18f0bf29bc856f7a9eb43af48dab6ad4f4f184ee7dfd5d65f285ab646de51"
             }
           },
           "summary": {
-            "exploitable": 2,
+            "exploitable": 3,
             "exploitableIds": [
               "CVE-2026-114938",
-              "ITB-2026-005"
+              "ITB-2026-005",
+              "ITB-2026-007"
             ],
             "exploitableDetails": [
+              {
+                "id": "ITB-2026-007",
+                "severity": "high",
+                "score": 8.8
+              },
               {
                 "id": "CVE-2026-114938",
                 "severity": "high",
@@ -2734,26 +2824,32 @@
         "1.30.3": {
           "bom": {
             "path": "itb/1.30.3/itb-1.30.3.bom.json",
-            "sha256": "0ae8300292defb07a7568e5e34fa83578c351fcd897f902c86312daf11038af6",
+            "sha256": "764087e80e881fc92afddb8b95cafa0e6032e8d14e4e047eceb6a17af9e7c96b",
             "signature": {
               "path": "itb/1.30.3/itb-1.30.3.bom.json.sigstore.json",
-              "sha256": "6de6d8e4ceb064e25ea7a62d4b9a037d80483e4ed6682a18a0ad672905d056bc"
+              "sha256": "405ee5ed3fa4067f2b279cfb871eb9e013faba7af8c96eefb226d9c6e5a0f984"
             }
           },
           "vdr": {
             "path": "itb/1.30.3/itb-1.30.3.vdr.json",
-            "sha256": "3d40b3f8a48ddd32b05ff7bc01b9935fe3ec5ef7af38a3eae500c02f5c1b60ac",
+            "sha256": "d798b0c420cbf1a4a71eb3f0ada5014ba44ceff6c946d634680282c4855a8dc4",
             "signature": {
               "path": "itb/1.30.3/itb-1.30.3.vdr.json.sigstore.json",
-              "sha256": "bac1d58462c08e964b75f1bdaf332900ae957f914aa7f5a28f35a3806456b7ca"
+              "sha256": "78160fc20e4079bb66eb1a36ae3865bbe9cb61701fb8186d6f7ada064cf3e036"
             }
           },
           "summary": {
-            "exploitable": 1,
+            "exploitable": 2,
             "exploitableIds": [
-              "CVE-2026-114938"
+              "CVE-2026-114938",
+              "ITB-2026-007"
             ],
             "exploitableDetails": [
+              {
+                "id": "ITB-2026-007",
+                "severity": "high",
+                "score": 8.8
+              },
               {
                 "id": "CVE-2026-114938",
                 "severity": "high",
@@ -2769,24 +2865,32 @@
         "1.30.4": {
           "bom": {
             "path": "itb/1.30.4/itb-1.30.4.bom.json",
-            "sha256": "eb4f70a4127bbdfab2ee3619c02baaee3acaa406f003a431cc1bf4ad5cc49e66",
+            "sha256": "c3c395a3359cf7f14699751c394611ff9f9027efc9f1b425c7cdb3f03d65d528",
             "signature": {
               "path": "itb/1.30.4/itb-1.30.4.bom.json.sigstore.json",
-              "sha256": "2158071d831556a991da29638bcbb0542ad98c6590d52ba223af267f82777e48"
+              "sha256": "afd4b1523939792f455498af6556403e9e78ce54a2599b3d09e046c243f8c983"
             }
           },
           "vdr": {
             "path": "itb/1.30.4/itb-1.30.4.vdr.json",
-            "sha256": "b0575ef9b862c2c94e86c513b1a3fd543c8649fe4f2aa23669006556e90450cd",
+            "sha256": "22b93bd2dbba213cc0388ebcad84b66cd5329336c6f9404beb1b5ea0aa912ec8",
             "signature": {
               "path": "itb/1.30.4/itb-1.30.4.vdr.json.sigstore.json",
-              "sha256": "062632becfa6f06e86edf390892aaa768105fade90dbcda529ca1ad5b199d5cd"
+              "sha256": "4d10404750a3452c4130648049746d12bf4764e01c51a494aa1f8d9e65679cf0"
             }
           },
           "summary": {
-            "exploitable": 0,
-            "exploitableIds": [],
-            "exploitableDetails": [],
+            "exploitable": 1,
+            "exploitableIds": [
+              "ITB-2026-007"
+            ],
+            "exploitableDetails": [
+              {
+                "id": "ITB-2026-007",
+                "severity": "high",
+                "score": 8.8
+              }
+            ],
             "notAffected": 39,
             "falsePositive": 0,
             "resolved": 0,
@@ -2796,18 +2900,53 @@
         "1.30.5": {
           "bom": {
             "path": "itb/1.30.5/itb-1.30.5.bom.json",
-            "sha256": "96277f06f90f14d15f94472529042558edb9e66065a7f1c55f72b2954a32a62e",
+            "sha256": "fc4608356bb7c5df7750da755f2f8c03a72d35536c7ac10c3c468a804d0ec19c",
             "signature": {
               "path": "itb/1.30.5/itb-1.30.5.bom.json.sigstore.json",
-              "sha256": "0d5dca04784db936a8c189bb1aca1ea44000b14918d59b6a469e112706e58e74"
+              "sha256": "a95e659defe1414320baf282ed201503036d408eff6a83b80f571cbb1c3d1458"
             }
           },
           "vdr": {
             "path": "itb/1.30.5/itb-1.30.5.vdr.json",
-            "sha256": "df5c08217eb4113b7496427e99efbea50ee5f64631404bb8fe0731834c35ea83",
+            "sha256": "a14a4f3bf8c046cbaa730bd53fb6807ad069fbdac9b54d91a7c10c8945ca1cc7",
             "signature": {
               "path": "itb/1.30.5/itb-1.30.5.vdr.json.sigstore.json",
-              "sha256": "cabe034722ce4dfd6afe604a6296b38168f237910b54806bda68c1fe5207e051"
+              "sha256": "2f64436fb5b6c16b1d101d5ffffe7fbc224aae7884c223a7393a06c7e4742e67"
+            }
+          },
+          "summary": {
+            "exploitable": 1,
+            "exploitableIds": [
+              "ITB-2026-007"
+            ],
+            "exploitableDetails": [
+              {
+                "id": "ITB-2026-007",
+                "severity": "high",
+                "score": 8.8
+              }
+            ],
+            "notAffected": 39,
+            "falsePositive": 0,
+            "resolved": 0,
+            "assessmentInProgress": false
+          }
+        },
+        "1.30.6": {
+          "bom": {
+            "path": "itb/1.30.6/itb-1.30.6.bom.json",
+            "sha256": "a21d822c320e0e502c67a77f5715e6bff86fd0f8be529d271e081889c006b7c5",
+            "signature": {
+              "path": "itb/1.30.6/itb-1.30.6.bom.json.sigstore.json",
+              "sha256": "141b91d8652d1441b4847cfa3efd939cd0e180e8c95b424e72d1ffd0f889d8ef"
+            }
+          },
+          "vdr": {
+            "path": "itb/1.30.6/itb-1.30.6.vdr.json",
+            "sha256": "941eb18817397c775ffeeaf5e7ba772412aa29b22eac266530de5620d7077d99",
+            "signature": {
+              "path": "itb/1.30.6/itb-1.30.6.vdr.json.sigstore.json",
+              "sha256": "7392d1d1b2a386a702f1746b39e56d1c5b900be6454f3f00ec20bdcef9e6e391"
             }
           },
           "summary": {

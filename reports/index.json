@@ -2935,18 +2935,18 @@
         "1.30.6": {
           "bom": {
             "path": "itb/1.30.6/itb-1.30.6.bom.json",
-            "sha256": "a21d822c320e0e502c67a77f5715e6bff86fd0f8be529d271e081889c006b7c5",
+            "sha256": "701639123f59df77b4455d437114074d742a491ed908890e932e571c1634829d",
             "signature": {
               "path": "itb/1.30.6/itb-1.30.6.bom.json.sigstore.json",
-              "sha256": "141b91d8652d1441b4847cfa3efd939cd0e180e8c95b424e72d1ffd0f889d8ef"
+              "sha256": "4800a31c1afa927d78be356e9327c93fef9c26676e9e13bce4d4e1049e00e3fd"
             }
           },
           "vdr": {
             "path": "itb/1.30.6/itb-1.30.6.vdr.json",
-            "sha256": "941eb18817397c775ffeeaf5e7ba772412aa29b22eac266530de5620d7077d99",
+            "sha256": "21c81d4242662b5aa542868f8554b9994b7fc286b0000842e2bc36c4203101e4",
             "signature": {
               "path": "itb/1.30.6/itb-1.30.6.vdr.json.sigstore.json",
-              "sha256": "7392d1d1b2a386a702f1746b39e56d1c5b900be6454f3f00ec20bdcef9e6e391"
+              "sha256": "3fd1ec7dd6ba4139ed64dd26c2db1a6d241140407c9cfedf7d200746ef5316c4"
             }
           },
           "summary": {

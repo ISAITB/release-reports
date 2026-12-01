@@ -109,7 +109,7 @@
             "notAffected": 119,
             "falsePositive": 1,
             "resolved": 0,
-            "assessmentInProgress": false
+            "assessmentInProgress": true
           }
         },
         "1.11.1": {
@@ -216,7 +216,7 @@
             "notAffected": 110,
             "falsePositive": 1,
             "resolved": 0,
-            "assessmentInProgress": false
+            "assessmentInProgress": true
           }
         },
         "1.11.2": {
@@ -317,7 +317,7 @@
             "notAffected": 110,
             "falsePositive": 1,
             "resolved": 0,
-            "assessmentInProgress": false
+            "assessmentInProgress": true
           }
         },
         "1.12.0": {
@@ -388,7 +388,7 @@
             "notAffected": 63,
             "falsePositive": 1,
             "resolved": 0,
-            "assessmentInProgress": false
+            "assessmentInProgress": true
           }
         },
         "1.12.1": {
@@ -459,7 +459,7 @@
             "notAffected": 60,
             "falsePositive": 1,
             "resolved": 0,
-            "assessmentInProgress": false
+            "assessmentInProgress": true
           }
         },
         "1.12.2": {
@@ -530,7 +530,7 @@
             "notAffected": 60,
             "falsePositive": 1,
             "resolved": 0,
-            "assessmentInProgress": false
+            "assessmentInProgress": true
           }
         },
         "1.12.3": {
@@ -583,7 +583,7 @@
             "notAffected": 39,
             "falsePositive": 1,
             "resolved": 0,
-            "assessmentInProgress": false
+            "assessmentInProgress": true
           }
         },
         "1.12.4": {
@@ -636,7 +636,7 @@
             "notAffected": 28,
             "falsePositive": 1,
             "resolved": 0,
-            "assessmentInProgress": false
+            "assessmentInProgress": true
           }
         },
         "1.13.0": {
@@ -689,7 +689,7 @@
             "notAffected": 18,
             "falsePositive": 1,
             "resolved": 0,
-            "assessmentInProgress": false
+            "assessmentInProgress": true
           }
         },
         "1.13.1": {
@@ -724,7 +724,7 @@
             "notAffected": 3,
             "falsePositive": 0,
             "resolved": 0,
-            "assessmentInProgress": false
+            "assessmentInProgress": true
           }
         },
         "1.13.2": {
@@ -751,7 +751,7 @@
             "notAffected": 3,
             "falsePositive": 0,
             "resolved": 0,
-            "assessmentInProgress": false
+            "assessmentInProgress": true
           }
         }
       }
@@ -900,7 +900,7 @@
             "notAffected": 191,
             "falsePositive": 0,
             "resolved": 0,
-            "assessmentInProgress": false
+            "assessmentInProgress": true
           }
         },
         "1.28.1": {
@@ -1043,7 +1043,7 @@
             "notAffected": 191,
             "falsePositive": 0,
             "resolved": 0,
-            "assessmentInProgress": false
+            "assessmentInProgress": true
           }
         },
         "1.28.2": {
@@ -1186,7 +1186,7 @@
             "notAffected": 191,
             "falsePositive": 0,
             "resolved": 0,
-            "assessmentInProgress": false
+            "assessmentInProgress": true
           }
         },
         "1.28.3": {
@@ -1329,7 +1329,7 @@
             "notAffected": 191,
             "falsePositive": 0,
             "resolved": 0,
-            "assessmentInProgress": false
+            "assessmentInProgress": true
           }
         },
         "1.28.4": {
@@ -1472,7 +1472,7 @@
             "notAffected": 190,
             "falsePositive": 0,
             "resolved": 0,
-            "assessmentInProgress": false
+            "assessmentInProgress": true
           }
         },
         "1.28.5": {
@@ -1615,7 +1615,7 @@
             "notAffected": 152,
             "falsePositive": 0,
             "resolved": 0,
-            "assessmentInProgress": false
+            "assessmentInProgress": true
           }
         },
         "1.29.0": {
@@ -1776,7 +1776,7 @@
             "notAffected": 186,
             "falsePositive": 3,
             "resolved": 0,
-            "assessmentInProgress": false
+            "assessmentInProgress": true
           }
         },
         "1.29.1": {
@@ -1937,7 +1937,7 @@
             "notAffected": 185,
             "falsePositive": 3,
             "resolved": 0,
-            "assessmentInProgress": false
+            "assessmentInProgress": true
           }
         },
         "1.29.2": {
@@ -2098,7 +2098,7 @@
             "notAffected": 185,
             "falsePositive": 3,
             "resolved": 0,
-            "assessmentInProgress": false
+            "assessmentInProgress": true
           }
         },
         "1.29.3": {
@@ -2259,7 +2259,7 @@
             "notAffected": 183,
             "falsePositive": 3,
             "resolved": 0,
-            "assessmentInProgress": false
+            "assessmentInProgress": true
           }
         },
         "1.29.4": {
@@ -2444,7 +2444,7 @@
             "notAffected": 154,
             "falsePositive": 3,
             "resolved": 0,
-            "assessmentInProgress": false
+            "assessmentInProgress": true
           }
         },
         "1.29.5": {
@@ -2599,7 +2599,7 @@
             "notAffected": 122,
             "falsePositive": 0,
             "resolved": 0,
-            "assessmentInProgress": false
+            "assessmentInProgress": true
           }
         },
         "1.30.0": {
@@ -2694,7 +2694,7 @@
             "notAffected": 66,
             "falsePositive": 0,
             "resolved": 0,
-            "assessmentInProgress": false
+            "assessmentInProgress": true
           }
         },
         "1.30.1": {
@@ -2771,7 +2771,7 @@
             "notAffected": 49,
             "falsePositive": 0,
             "resolved": 0,
-            "assessmentInProgress": false
+            "assessmentInProgress": true
           }
         },
         "1.30.2": {
@@ -2818,7 +2818,7 @@
             "notAffected": 40,
             "falsePositive": 0,
             "resolved": 0,
-            "assessmentInProgress": false
+            "assessmentInProgress": true
           }
         },
         "1.30.3": {
@@ -2859,7 +2859,7 @@
             "notAffected": 39,
             "falsePositive": 0,
             "resolved": 0,
-            "assessmentInProgress": false
+            "assessmentInProgress": true
           }
         },
         "1.30.4": {
@@ -2894,7 +2894,7 @@
             "notAffected": 39,
             "falsePositive": 0,
             "resolved": 0,
-            "assessmentInProgress": false
+            "assessmentInProgress": true
           }
         },
         "1.30.5": {
@@ -2929,7 +2929,7 @@
             "notAffected": 39,
             "falsePositive": 0,
             "resolved": 0,
-            "assessmentInProgress": false
+            "assessmentInProgress": true
           }
         },
         "1.30.6": {
@@ -2956,7 +2956,7 @@
             "notAffected": 39,
             "falsePositive": 0,
             "resolved": 0,
-            "assessmentInProgress": false
+            "assessmentInProgress": true
           }
         }
       }
@@ -3063,7 +3063,7 @@
             "notAffected": 115,
             "falsePositive": 1,
             "resolved": 0,
-            "assessmentInProgress": false
+            "assessmentInProgress": true
           }
         },
         "1.11.1": {
@@ -3164,7 +3164,7 @@
             "notAffected": 103,
             "falsePositive": 1,
             "resolved": 0,
-            "assessmentInProgress": false
+            "assessmentInProgress": true
           }
         },
         "1.11.2": {
@@ -3259,7 +3259,7 @@
             "notAffected": 103,
             "falsePositive": 1,
             "resolved": 0,
-            "assessmentInProgress": false
+            "assessmentInProgress": true
           }
         },
         "1.12.0": {
@@ -3330,7 +3330,7 @@
             "notAffected": 54,
             "falsePositive": 0,
             "resolved": 0,
-            "assessmentInProgress": false
+            "assessmentInProgress": true
           }
         },
         "1.12.1": {
@@ -3401,7 +3401,7 @@
             "notAffected": 51,
             "falsePositive": 0,
             "resolved": 0,
-            "assessmentInProgress": false
+            "assessmentInProgress": true
           }
         },
         "1.12.2": {
@@ -3472,7 +3472,7 @@
             "notAffected": 51,
             "falsePositive": 0,
             "resolved": 0,
-            "assessmentInProgress": false
+            "assessmentInProgress": true
           }
         },
         "1.12.3": {
@@ -3531,7 +3531,7 @@
             "notAffected": 33,
             "falsePositive": 0,
             "resolved": 0,
-            "assessmentInProgress": false
+            "assessmentInProgress": true
           }
         },
         "1.12.4": {
@@ -3590,7 +3590,7 @@
             "notAffected": 22,
             "falsePositive": 0,
             "resolved": 0,
-            "assessmentInProgress": false
+            "assessmentInProgress": true
           }
         },
         "1.13.0": {
@@ -3649,7 +3649,7 @@
             "notAffected": 12,
             "falsePositive": 0,
             "resolved": 0,
-            "assessmentInProgress": false
+            "assessmentInProgress": true
           }
         },
         "1.13.1": {
@@ -3684,7 +3684,7 @@
             "notAffected": 0,
             "falsePositive": 0,
             "resolved": 0,
-            "assessmentInProgress": false
+            "assessmentInProgress": true
           }
         },
         "1.13.2": {
@@ -3711,7 +3711,7 @@
             "notAffected": 0,
             "falsePositive": 0,
             "resolved": 0,
-            "assessmentInProgress": false
+            "assessmentInProgress": true
           }
         }
       }
@@ -3824,7 +3824,7 @@
             "notAffected": 118,
             "falsePositive": 1,
             "resolved": 0,
-            "assessmentInProgress": false
+            "assessmentInProgress": true
           }
         },
         "1.11.1": {
@@ -3931,7 +3931,7 @@
             "notAffected": 106,
             "falsePositive": 1,
             "resolved": 0,
-            "assessmentInProgress": false
+            "assessmentInProgress": true
           }
         },
         "1.11.2": {
@@ -4032,7 +4032,7 @@
             "notAffected": 106,
             "falsePositive": 1,
             "resolved": 0,
-            "assessmentInProgress": false
+            "assessmentInProgress": true
           }
         },
         "1.12.0": {
@@ -4109,7 +4109,7 @@
             "notAffected": 55,
             "falsePositive": 0,
             "resolved": 0,
-            "assessmentInProgress": false
+            "assessmentInProgress": true
           }
         },
         "1.12.1": {
@@ -4186,7 +4186,7 @@
             "notAffected": 52,
             "falsePositive": 0,
             "resolved": 0,
-            "assessmentInProgress": false
+            "assessmentInProgress": true
           }
         },
         "1.12.2": {
@@ -4263,7 +4263,7 @@
             "notAffected": 52,
             "falsePositive": 0,
             "resolved": 0,
-            "assessmentInProgress": false
+            "assessmentInProgress": true
           }
         },
         "1.12.3": {
@@ -4328,7 +4328,7 @@
             "notAffected": 33,
             "falsePositive": 0,
             "resolved": 0,
-            "assessmentInProgress": false
+            "assessmentInProgress": true
           }
         },
         "1.12.4": {
@@ -4393,7 +4393,7 @@
             "notAffected": 22,
             "falsePositive": 0,
             "resolved": 0,
-            "assessmentInProgress": false
+            "assessmentInProgress": true
           }
         },
         "1.13.0": {
@@ -4452,7 +4452,7 @@
             "notAffected": 12,
             "falsePositive": 0,
             "resolved": 0,
-            "assessmentInProgress": false
+            "assessmentInProgress": true
           }
         },
         "1.13.1": {
@@ -4487,7 +4487,7 @@
             "notAffected": 0,
             "falsePositive": 0,
             "resolved": 0,
-            "assessmentInProgress": false
+            "assessmentInProgress": true
           }
         },
         "1.13.1.1": {
@@ -4522,7 +4522,7 @@
             "notAffected": 0,
             "falsePositive": 0,
             "resolved": 0,
-            "assessmentInProgress": false
+            "assessmentInProgress": true
           }
         },
         "1.13.2": {
@@ -4549,7 +4549,7 @@
             "notAffected": 0,
             "falsePositive": 0,
             "resolved": 0,
-            "assessmentInProgress": false
+            "assessmentInProgress": true
           }
         }
       }
@@ -4656,7 +4656,7 @@
             "notAffected": 116,
             "falsePositive": 1,
             "resolved": 0,
-            "assessmentInProgress": false
+            "assessmentInProgress": true
           }
         },
         "1.11.1": {
@@ -4757,7 +4757,7 @@
             "notAffected": 104,
             "falsePositive": 1,
             "resolved": 0,
-            "assessmentInProgress": false
+            "assessmentInProgress": true
           }
         },
         "1.11.2": {
@@ -4852,7 +4852,7 @@
             "notAffected": 104,
             "falsePositive": 1,
             "resolved": 0,
-            "assessmentInProgress": false
+            "assessmentInProgress": true
           }
         },
         "1.12.0": {
@@ -4923,7 +4923,7 @@
             "notAffected": 54,
             "falsePositive": 0,
             "resolved": 0,
-            "assessmentInProgress": false
+            "assessmentInProgress": true
           }
         },
         "1.12.1": {
@@ -4994,7 +4994,7 @@
             "notAffected": 51,
             "falsePositive": 0,
             "resolved": 0,
-            "assessmentInProgress": false
+            "assessmentInProgress": true
           }
         },
         "1.12.2": {
@@ -5065,7 +5065,7 @@
             "notAffected": 51,
             "falsePositive": 0,
             "resolved": 0,
-            "assessmentInProgress": false
+            "assessmentInProgress": true
           }
         },
         "1.12.3": {
@@ -5124,7 +5124,7 @@
             "notAffected": 33,
             "falsePositive": 0,
             "resolved": 0,
-            "assessmentInProgress": false
+            "assessmentInProgress": true
           }
         },
         "1.12.4": {
@@ -5183,7 +5183,7 @@
             "notAffected": 22,
             "falsePositive": 0,
             "resolved": 0,
-            "assessmentInProgress": false
+            "assessmentInProgress": true
           }
         },
         "1.13.0": {
@@ -5242,7 +5242,7 @@
             "notAffected": 12,
             "falsePositive": 0,
             "resolved": 0,
-            "assessmentInProgress": false
+            "assessmentInProgress": true
           }
         },
         "1.13.1": {
@@ -5277,7 +5277,7 @@
             "notAffected": 0,
             "falsePositive": 0,
             "resolved": 0,
-            "assessmentInProgress": false
+            "assessmentInProgress": true
           }
         },
         "1.13.2": {
@@ -5304,7 +5304,7 @@
             "notAffected": 0,
             "falsePositive": 0,
             "resolved": 0,
-            "assessmentInProgress": false
+            "assessmentInProgress": true
           }
         }
       }

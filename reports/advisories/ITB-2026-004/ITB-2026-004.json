@@ -60,10 +60,11 @@
       ],
       "created": "2026-11-13T00:00:00Z",
       "published": "2026-11-13T00:00:00Z",
+      "updated": "2026-12-01T00:00:00Z",
       "properties": [
         {
           "name": "title",
-          "value": "Uncontrolled remote resource lookups in validation arteefacts"
+          "value": "Uncontrolled remote resource lookups in validation artefacts"
         }
       ],
       "affects": [

@@ -1,9 +1,10 @@
-# ITB-2026-004: Uncontrolled remote resource lookups in validation arteefacts
+# ITB-2026-004: Uncontrolled remote resource lookups in validation artefacts
 
 - **Severity:** medium (CVSS 4.3)
 - **CVSS vector:** `CVSS:3.1/AV:N/AC:L/PR:L/UI:N/S:U/C:N/I:N/A:L`
 - **Weakness:** [CWE-770](https://cwe.mitre.org/data/definitions/770.html)
 - **Published:** 2026-11-13T00:00:00Z
+- **Last updated:** 2026-12-01T00:00:00Z
 
 ## Description
 

@@ -1,10 +1,10 @@
 {
   "bomFormat": "CycloneDX",
   "specVersion": "1.5",
-  "serialNumber": "urn:uuid:567940c9-e78e-42a4-ae02-9e36bf3c9749",
+  "serialNumber": "urn:uuid:69c995d1-12a7-4ce6-9413-865a70ba680c",
   "version": 1,
   "metadata": {
-    "timestamp": "2026-11-18T16:38:32Z",
+    "timestamp": "2026-12-03T16:57:32Z",
     "tools": {
       "components": [
         {
@@ -13,7 +13,7 @@
             "name": "OWASP"
           },
           "name": "Dependency-Track",
-          "version": "5.2.1"
+          "version": "5.2.2"
         }
       ]
     },

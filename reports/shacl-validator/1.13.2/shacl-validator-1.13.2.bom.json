@@ -1,10 +1,10 @@
 {
   "bomFormat": "CycloneDX",
   "specVersion": "1.5",
-  "serialNumber": "urn:uuid:7c8db660-a428-4cf4-b06f-26a73d2b9bcc",
+  "serialNumber": "urn:uuid:17da3405-f84d-4b48-9fc6-2da21310bd04",
   "version": 1,
   "metadata": {
-    "timestamp": "2026-11-18T16:51:58Z",
+    "timestamp": "2026-12-03T16:57:29Z",
     "tools": {
       "components": [
         {
@@ -13,7 +13,7 @@
             "name": "OWASP"
           },
           "name": "Dependency-Track",
-          "version": "5.2.1"
+          "version": "5.2.2"
         }
       ]
     },
@@ -3850,67 +3850,6 @@
     },
     {
       "type": "library",
-      "bom-ref": "16e539d7-01a8-4828-abd4-2acb0fd6293f",
-      "group": "com.google.errorprone",
-      "name": "error_prone_annotations",
-      "version": "2.50.0",
-      "description": "Error Prone is a static analysis tool for Java that catches common programming mistakes at compile-time.",
-      "scope": "required",
-      "hashes": [
-        {
-          "alg": "MD5",
-          "content": "1ded1848cfd4f5167e00824faf9c4d3b"
-        },
-        {
-          "alg": "SHA-1",
-          "content": "74ba43e49ab1184d41634af2ef0047e82c4064b0"
-        },
-        {
-          "alg": "SHA-256",
-          "content": "4667724877f1d37a689202da191e23efa7657c62eef93ccdac406eccfe5cdd0a"
-        },
-        {
-          "alg": "SHA-384",
-          "content": "2986b161379c30e9805f3bcff197d7861b8c0690a021e2d7464707e57028b1953d24eefd1a36722f3c04665190b3cb48"
-        },
-        {
-          "alg": "SHA-512",
-          "content": "f867b1a1fbc057fcfc37c2fa86082f5965ad6a1c45373eac6cfa6ec058cedbf7b348ab4f3d4fea2d4d105ecc401c14f24d9b16f344507e126a221d50532cb8b2"
-        },
-        {
-          "alg": "SHA3-256",
-          "content": "5447d9786f79d7dc20e8f75ac93f3a05181f3707faf6e91696dd326cdd5f5754"
-        },
-        {
-          "alg": "SHA3-512",
-          "content": "b51065218c88f5ce0b94e6607dee42d6c01aeb69a87b6e1c656dd406f2196cc999150ce87f56fbeeecbed7e1e354ed285589fa560012e9fb5858a97dc17d2129"
-        },
-        {
-          "alg": "SHA3-384",
-          "content": "597fe452ff7e21149da3c537b61d8e1b17df792f67bcd80fbccd6647acca571a94fa8bbcf4840826a37814bb2ef0249a"
-        }
-      ],
-      "licenses": [
-        {
-          "license": {
-            "id": "Apache-2.0"
-          }
-        }
-      ],
-      "purl": "pkg:maven/com.google.errorprone/error_prone_annotations@2.50.0?type=jar",
-      "externalReferences": [
-        {
-          "type": "website",
-          "url": "https://errorprone.info/error_prone_annotations"
-        },
-        {
-          "type": "vcs",
-          "url": "https://github.com/google/error-prone/error_prone_annotations"
-        }
-      ]
-    },
-    {
-      "type": "library",
       "bom-ref": "2f8d5081-2693-4ad5-8cba-bb5cd53f9b67",
       "group": "com.google.errorprone",
       "name": "error_prone_annotations",
@@ -3959,6 +3898,67 @@
         }
       ],
       "purl": "pkg:maven/com.google.errorprone/error_prone_annotations@2.48.0?type=jar",
+      "externalReferences": [
+        {
+          "type": "website",
+          "url": "https://errorprone.info/error_prone_annotations"
+        },
+        {
+          "type": "vcs",
+          "url": "https://github.com/google/error-prone/error_prone_annotations"
+        }
+      ]
+    },
+    {
+      "type": "library",
+      "bom-ref": "16e539d7-01a8-4828-abd4-2acb0fd6293f",
+      "group": "com.google.errorprone",
+      "name": "error_prone_annotations",
+      "version": "2.50.0",
+      "description": "Error Prone is a static analysis tool for Java that catches common programming mistakes at compile-time.",
+      "scope": "required",
+      "hashes": [
+        {
+          "alg": "MD5",
+          "content": "1ded1848cfd4f5167e00824faf9c4d3b"
+        },
+        {
+          "alg": "SHA-1",
+          "content": "74ba43e49ab1184d41634af2ef0047e82c4064b0"
+        },
+        {
+          "alg": "SHA-256",
+          "content": "4667724877f1d37a689202da191e23efa7657c62eef93ccdac406eccfe5cdd0a"
+        },
+        {
+          "alg": "SHA-384",
+          "content": "2986b161379c30e9805f3bcff197d7861b8c0690a021e2d7464707e57028b1953d24eefd1a36722f3c04665190b3cb48"
+        },
+        {
+          "alg": "SHA-512",
+          "content": "f867b1a1fbc057fcfc37c2fa86082f5965ad6a1c45373eac6cfa6ec058cedbf7b348ab4f3d4fea2d4d105ecc401c14f24d9b16f344507e126a221d50532cb8b2"
+        },
+        {
+          "alg": "SHA3-256",
+          "content": "5447d9786f79d7dc20e8f75ac93f3a05181f3707faf6e91696dd326cdd5f5754"
+        },
+        {
+          "alg": "SHA3-512",
+          "content": "b51065218c88f5ce0b94e6607dee42d6c01aeb69a87b6e1c656dd406f2196cc999150ce87f56fbeeecbed7e1e354ed285589fa560012e9fb5858a97dc17d2129"
+        },
+        {
+          "alg": "SHA3-384",
+          "content": "597fe452ff7e21149da3c537b61d8e1b17df792f67bcd80fbccd6647acca571a94fa8bbcf4840826a37814bb2ef0249a"
+        }
+      ],
+      "licenses": [
+        {
+          "license": {
+            "id": "Apache-2.0"
+          }
+        }
+      ],
+      "purl": "pkg:maven/com.google.errorprone/error_prone_annotations@2.50.0?type=jar",
       "externalReferences": [
         {
           "type": "website",
@@ -13689,11 +13689,11 @@
       ]
     },
     {
-      "ref": "16e539d7-01a8-4828-abd4-2acb0fd6293f",
+      "ref": "2f8d5081-2693-4ad5-8cba-bb5cd53f9b67",
       "dependsOn": []
     },
     {
-      "ref": "2f8d5081-2693-4ad5-8cba-bb5cd53f9b67",
+      "ref": "16e539d7-01a8-4828-abd4-2acb0fd6293f",
       "dependsOn": []
     },
     {

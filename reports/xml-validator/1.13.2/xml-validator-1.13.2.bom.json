@@ -1,10 +1,10 @@
 {
   "bomFormat": "CycloneDX",
   "specVersion": "1.5",
-  "serialNumber": "urn:uuid:8e714bec-388c-4b71-b5ea-01d061f1d89b",
+  "serialNumber": "urn:uuid:29d3de74-93b7-42ed-aebb-303e9c92129e",
   "version": 1,
   "metadata": {
-    "timestamp": "2026-11-18T16:52:08Z",
+    "timestamp": "2026-12-03T16:57:43Z",
     "tools": {
       "components": [
         {
@@ -13,7 +13,7 @@
             "name": "OWASP"
           },
           "name": "Dependency-Track",
-          "version": "5.2.1"
+          "version": "5.2.2"
         }
       ]
     },
@@ -4309,71 +4309,6 @@
     },
     {
       "type": "library",
-      "bom-ref": "2f55ba19-f491-405a-9f6c-3cf73441fdeb",
-      "group": "com.fasterxml.jackson.core",
-      "name": "jackson-core",
-      "version": "2.22.4",
-      "description": "Core Jackson processing abstractions (aka Streaming API), implementation for JSON",
-      "scope": "required",
-      "hashes": [
-        {
-          "alg": "MD5",
-          "content": "fa9ba32880026c653cc151bed0c28498"
-        },
-        {
-          "alg": "SHA-1",
-          "content": "d753ae59bae7dcb183f856da541c5b27272088ce"
-        },
-        {
-          "alg": "SHA-256",
-          "content": "2d30c375cddea9657a1e1ef97547a2694b663b355facb4de53a097782b312d1a"
-        },
-        {
-          "alg": "SHA-384",
-          "content": "8b3beecfc5464c704601fe9cfe90ccabb7090381676da9d7514b27c979c4580baa1a343c9724146fc86c0568cad6d53c"
-        },
-        {
-          "alg": "SHA-512",
-          "content": "3b0d500043699ce40fc6befc04c9dbf3e8067de453098fba53d1891793bd3da80955e44536d113fac6fc8fb58264e47b265ab3466b3c6fd4bca111487ac24700"
-        },
-        {
-          "alg": "SHA3-256",
-          "content": "edc5681da0d239439298ed33621f4aa1991aeca9a29be0c1d6ba76036dd8dfdc"
-        },
-        {
-          "alg": "SHA3-512",
-          "content": "9e9e02839c0cbe5c5aafb5af23d25db2bc71754a10c18998aee1fe7d216fdf7dd6602859480d5e76991f9393587ac215633f9a1740329715db40904532aaf483"
-        },
-        {
-          "alg": "SHA3-384",
-          "content": "30e3394466b713fa98b37e6d98948d38b26e2be090f35902f3416fa93c69c78d7d5e69d035a8403d720bb7106f29e716"
-        }
-      ],
-      "licenses": [
-        {
-          "license": {
-            "id": "Apache-2.0"
-          }
-        }
-      ],
-      "purl": "pkg:maven/com.fasterxml.jackson.core/jackson-core@2.22.4?type=jar",
-      "externalReferences": [
-        {
-          "type": "website",
-          "url": "https://github.com/FasterXML/jackson-core"
-        },
-        {
-          "type": "issue-tracker",
-          "url": "https://github.com/FasterXML/jackson-core/issues"
-        },
-        {
-          "type": "vcs",
-          "url": "https://github.com/FasterXML/jackson-core"
-        }
-      ]
-    },
-    {
-      "type": "library",
       "bom-ref": "8c7ab033-555f-4359-be8a-815abe3c28a9",
       "group": "tools.jackson.core",
       "name": "jackson-core",
@@ -4434,6 +4369,71 @@
         {
           "type": "vcs",
           "url": "http://github.com/FasterXML/jackson-core"
+        }
+      ]
+    },
+    {
+      "type": "library",
+      "bom-ref": "2f55ba19-f491-405a-9f6c-3cf73441fdeb",
+      "group": "com.fasterxml.jackson.core",
+      "name": "jackson-core",
+      "version": "2.22.4",
+      "description": "Core Jackson processing abstractions (aka Streaming API), implementation for JSON",
+      "scope": "required",
+      "hashes": [
+        {
+          "alg": "MD5",
+          "content": "fa9ba32880026c653cc151bed0c28498"
+        },
+        {
+          "alg": "SHA-1",
+          "content": "d753ae59bae7dcb183f856da541c5b27272088ce"
+        },
+        {
+          "alg": "SHA-256",
+          "content": "2d30c375cddea9657a1e1ef97547a2694b663b355facb4de53a097782b312d1a"
+        },
+        {
+          "alg": "SHA-384",
+          "content": "8b3beecfc5464c704601fe9cfe90ccabb7090381676da9d7514b27c979c4580baa1a343c9724146fc86c0568cad6d53c"
+        },
+        {
+          "alg": "SHA-512",
+          "content": "3b0d500043699ce40fc6befc04c9dbf3e8067de453098fba53d1891793bd3da80955e44536d113fac6fc8fb58264e47b265ab3466b3c6fd4bca111487ac24700"
+        },
+        {
+          "alg": "SHA3-256",
+          "content": "edc5681da0d239439298ed33621f4aa1991aeca9a29be0c1d6ba76036dd8dfdc"
+        },
+        {
+          "alg": "SHA3-512",
+          "content": "9e9e02839c0cbe5c5aafb5af23d25db2bc71754a10c18998aee1fe7d216fdf7dd6602859480d5e76991f9393587ac215633f9a1740329715db40904532aaf483"
+        },
+        {
+          "alg": "SHA3-384",
+          "content": "30e3394466b713fa98b37e6d98948d38b26e2be090f35902f3416fa93c69c78d7d5e69d035a8403d720bb7106f29e716"
+        }
+      ],
+      "licenses": [
+        {
+          "license": {
+            "id": "Apache-2.0"
+          }
+        }
+      ],
+      "purl": "pkg:maven/com.fasterxml.jackson.core/jackson-core@2.22.4?type=jar",
+      "externalReferences": [
+        {
+          "type": "website",
+          "url": "https://github.com/FasterXML/jackson-core"
+        },
+        {
+          "type": "issue-tracker",
+          "url": "https://github.com/FasterXML/jackson-core/issues"
+        },
+        {
+          "type": "vcs",
+          "url": "https://github.com/FasterXML/jackson-core"
         }
       ]
     },
@@ -14174,11 +14174,11 @@
       "dependsOn": []
     },
     {
-      "ref": "2f55ba19-f491-405a-9f6c-3cf73441fdeb",
+      "ref": "8c7ab033-555f-4359-be8a-815abe3c28a9",
       "dependsOn": []
     },
     {
-      "ref": "8c7ab033-555f-4359-be8a-815abe3c28a9",
+      "ref": "2f55ba19-f491-405a-9f6c-3cf73441fdeb",
       "dependsOn": []
     },
     {

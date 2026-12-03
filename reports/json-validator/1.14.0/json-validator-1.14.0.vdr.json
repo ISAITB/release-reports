@@ -1,0 +1,41 @@
+{
+  "bomFormat": "CycloneDX",
+  "specVersion": "1.5",
+  "serialNumber": "urn:uuid:7b60820c-ec07-4225-b72d-17f705f6eb04",
+  "version": 1,
+  "metadata": {
+    "timestamp": "2026-12-03T16:57:14Z",
+    "tools": {
+      "components": [
+        {
+          "type": "application",
+          "supplier": {
+            "name": "OWASP"
+          },
+          "name": "Dependency-Track",
+          "version": "5.2.2"
+        }
+      ]
+    },
+    "component": {
+      "type": "application",
+      "bom-ref": "e07d4840-2327-45f1-8e42-f5ceb38b3cd2",
+      "publisher": "European Commission, DIGIT, Interoperable Europe Unit",
+      "name": "JSON validator",
+      "version": "1.14.0",
+      "purl": "pkg:maven/eu.europa.ec.itb.json/jsonvalidator@1.14.0-SNAPSHOT?type=pom",
+      "externalReferences": [
+        {
+          "type": "issue-tracker",
+          "url": "https://github.com/ISAITB/json-validator/issues"
+        }
+      ]
+    }
+  },
+  "dependencies": [
+    {
+      "ref": "e07d4840-2327-45f1-8e42-f5ceb38b3cd2",
+      "dependsOn": []
+    }
+  ]
+}

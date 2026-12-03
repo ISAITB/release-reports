@@ -1,10 +1,10 @@
 {
   "bomFormat": "CycloneDX",
   "specVersion": "1.5",
-  "serialNumber": "urn:uuid:7b49bf95-4db8-4f77-b23f-465791d7e585",
+  "serialNumber": "urn:uuid:77be83be-74ed-4add-86cc-cbca8b9488b0",
   "version": 1,
   "metadata": {
-    "timestamp": "2026-11-18T16:38:27Z",
+    "timestamp": "2026-12-03T16:57:23Z",
     "tools": {
       "components": [
         {
@@ -13,7 +13,7 @@
             "name": "OWASP"
           },
           "name": "Dependency-Track",
-          "version": "5.2.1"
+          "version": "5.2.2"
         }
       ]
     },
@@ -4753,71 +4753,6 @@
     },
     {
       "type": "library",
-      "bom-ref": "51dd5965-aeed-4e3e-b207-7ab413a3ab86",
-      "group": "com.fasterxml.jackson.core",
-      "name": "jackson-databind",
-      "version": "2.22.4",
-      "description": "General data-binding functionality for Jackson: works on core streaming API",
-      "scope": "required",
-      "hashes": [
-        {
-          "alg": "MD5",
-          "content": "e782b43929d9cb465924a105bdbf2db8"
-        },
-        {
-          "alg": "SHA-1",
-          "content": "1ff5a55d62432f57e8044394976e598af0c5b3b8"
-        },
-        {
-          "alg": "SHA-256",
-          "content": "d4cbf8947087f305869826801913abdc50735a1fab2074a1993e7bc67ca974a3"
-        },
-        {
-          "alg": "SHA-384",
-          "content": "82b6ee17013047935bf6da141a1084a625200883c04984c6d07b65ea41925b7eeee1674aeffcef37d1e724e6727951a6"
-        },
-        {
-          "alg": "SHA-512",
-          "content": "688ee3a248895070623288bbbd1050e1c14f54d24ddac9be1e624e264eed8d88a6ca07ae90af6056bed1e5f1d0c9ac9db503cbcaaa45db7ba8ca213d3387dde6"
-        },
-        {
-          "alg": "SHA3-256",
-          "content": "a7729d3990f1a7ca650383073604455f172d267b0152465880ad5bc0efa6741f"
-        },
-        {
-          "alg": "SHA3-512",
-          "content": "8f01016a09ec87f9d182f006026d3c14d7098b3548aa34501db40a3b823c933ac278b7148c96606c8c441a746ea63f0f8ceb6fa7067546649816c678ab4a5962"
-        },
-        {
-          "alg": "SHA3-384",
-          "content": "39acae150a64e2fead35eecc17bd17f3fae8c003ff493899da4e540cd6af292e883b5d71102066efff91b83c256fcc27"
-        }
-      ],
-      "licenses": [
-        {
-          "license": {
-            "id": "Apache-2.0"
-          }
-        }
-      ],
-      "purl": "pkg:maven/com.fasterxml.jackson.core/jackson-databind@2.22.4?type=jar",
-      "externalReferences": [
-        {
-          "type": "website",
-          "url": "https://github.com/FasterXML/jackson"
-        },
-        {
-          "type": "issue-tracker",
-          "url": "https://github.com/FasterXML/jackson-databind/issues"
-        },
-        {
-          "type": "vcs",
-          "url": "https://github.com/FasterXML/jackson-databind"
-        }
-      ]
-    },
-    {
-      "type": "library",
       "bom-ref": "7c62f5ed-5e1e-4aa7-815f-39b9d972d271",
       "group": "tools.jackson.core",
       "name": "jackson-databind",
@@ -4866,6 +4801,71 @@
         }
       ],
       "purl": "pkg:maven/tools.jackson.core/jackson-databind@3.2.4?type=jar",
+      "externalReferences": [
+        {
+          "type": "website",
+          "url": "https://github.com/FasterXML/jackson"
+        },
+        {
+          "type": "issue-tracker",
+          "url": "https://github.com/FasterXML/jackson-databind/issues"
+        },
+        {
+          "type": "vcs",
+          "url": "https://github.com/FasterXML/jackson-databind"
+        }
+      ]
+    },
+    {
+      "type": "library",
+      "bom-ref": "51dd5965-aeed-4e3e-b207-7ab413a3ab86",
+      "group": "com.fasterxml.jackson.core",
+      "name": "jackson-databind",
+      "version": "2.22.4",
+      "description": "General data-binding functionality for Jackson: works on core streaming API",
+      "scope": "required",
+      "hashes": [
+        {
+          "alg": "MD5",
+          "content": "e782b43929d9cb465924a105bdbf2db8"
+        },
+        {
+          "alg": "SHA-1",
+          "content": "1ff5a55d62432f57e8044394976e598af0c5b3b8"
+        },
+        {
+          "alg": "SHA-256",
+          "content": "d4cbf8947087f305869826801913abdc50735a1fab2074a1993e7bc67ca974a3"
+        },
+        {
+          "alg": "SHA-384",
+          "content": "82b6ee17013047935bf6da141a1084a625200883c04984c6d07b65ea41925b7eeee1674aeffcef37d1e724e6727951a6"
+        },
+        {
+          "alg": "SHA-512",
+          "content": "688ee3a248895070623288bbbd1050e1c14f54d24ddac9be1e624e264eed8d88a6ca07ae90af6056bed1e5f1d0c9ac9db503cbcaaa45db7ba8ca213d3387dde6"
+        },
+        {
+          "alg": "SHA3-256",
+          "content": "a7729d3990f1a7ca650383073604455f172d267b0152465880ad5bc0efa6741f"
+        },
+        {
+          "alg": "SHA3-512",
+          "content": "8f01016a09ec87f9d182f006026d3c14d7098b3548aa34501db40a3b823c933ac278b7148c96606c8c441a746ea63f0f8ceb6fa7067546649816c678ab4a5962"
+        },
+        {
+          "alg": "SHA3-384",
+          "content": "39acae150a64e2fead35eecc17bd17f3fae8c003ff493899da4e540cd6af292e883b5d71102066efff91b83c256fcc27"
+        }
+      ],
+      "licenses": [
+        {
+          "license": {
+            "id": "Apache-2.0"
+          }
+        }
+      ],
+      "purl": "pkg:maven/com.fasterxml.jackson.core/jackson-databind@2.22.4?type=jar",
       "externalReferences": [
         {
           "type": "website",
@@ -13566,17 +13566,17 @@
       "dependsOn": []
     },
     {
-      "ref": "51dd5965-aeed-4e3e-b207-7ab413a3ab86",
-      "dependsOn": [
-        "e6bbf23a-1a5b-4d73-8bab-648d31145839",
-        "d14de640-2f73-499b-a018-c8c16be9b519"
-      ]
-    },
-    {
       "ref": "7c62f5ed-5e1e-4aa7-815f-39b9d972d271",
       "dependsOn": [
         "e6bbf23a-1a5b-4d73-8bab-648d31145839",
         "4ec9a316-3ed6-4283-936f-fc56dd24e22b"
+      ]
+    },
+    {
+      "ref": "51dd5965-aeed-4e3e-b207-7ab413a3ab86",
+      "dependsOn": [
+        "e6bbf23a-1a5b-4d73-8bab-648d31145839",
+        "d14de640-2f73-499b-a018-c8c16be9b519"
       ]
     },
     {

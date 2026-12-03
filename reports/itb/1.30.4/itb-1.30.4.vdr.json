@@ -1,10 +1,10 @@
 {
   "bomFormat": "CycloneDX",
   "specVersion": "1.5",
-  "serialNumber": "urn:uuid:108a6fd9-798e-4273-b33e-8fb838064075",
+  "serialNumber": "urn:uuid:7b48e60a-c331-4ba3-9221-db0d0eefa467",
   "version": 1,
   "metadata": {
-    "timestamp": "2026-11-30T09:38:24Z",
+    "timestamp": "2026-12-03T16:56:54Z",
     "tools": {
       "components": [
         {
@@ -101,6 +101,584 @@
     },
     {
       "type": "library",
+      "bom-ref": "04b81e0b-7cbf-4c91-9775-de5da9cc4941",
+      "group": "org.apache.xmlgraphics",
+      "name": "batik-bridge",
+      "version": "1.17",
+      "description": "Batik bridge",
+      "scope": "required",
+      "hashes": [
+        {
+          "alg": "MD5",
+          "content": "500b1cd69e73cbd90a98d46477fecc0d"
+        },
+        {
+          "alg": "SHA-1",
+          "content": "d8246a26d8e0503fc30822fed2a8595b3659af90"
+        },
+        {
+          "alg": "SHA-256",
+          "content": "3bd027e19a0be2496c2c3950152525c91461a7d081edbd828bb3d2d269ec5870"
+        },
+        {
+          "alg": "SHA-384",
+          "content": "15904f806a9ed8e36d52344d1d5e62f3b345dddb50390600951f1442cb5481f76a1301a3e9b2707e817317ad44400921"
+        },
+        {
+          "alg": "SHA-512",
+          "content": "b218e2b7a14e0a8275a72705956b25788dd0191c4c951e730b7e750652305e6d592d0eb4f9e34c435f553f471458a03c935981abef01bc36d0c0172ebd1a6f12"
+        },
+        {
+          "alg": "SHA3-256",
+          "content": "bdab6966e07278f5d728708a773dc04fd14d36a701ad929e1f833ab3da285c62"
+        },
+        {
+          "alg": "SHA3-512",
+          "content": "1a934c7b78b3f472f1fad663628bcc57fc2a410e6285e4d711c0d9090600693cdc892b4964cd9dd0e4d04c227a9d318a95c3d01e78c1679a1d0292f3fb085d83"
+        },
+        {
+          "alg": "SHA3-384",
+          "content": "88944d5a82fb1bbe50c0cf7716f186131849a60e47912e03c62ca8339a79a85c5f25b25c65af17d572daf918e730f5ea"
+        }
+      ],
+      "licenses": [
+        {
+          "license": {
+            "id": "Apache-2.0"
+          }
+        }
+      ],
+      "purl": "pkg:maven/org.apache.xmlgraphics/batik-bridge@1.17?type=jar",
+      "externalReferences": [
+        {
+          "type": "website",
+          "url": "http://xmlgraphics.apache.org/batik/batik-bridge/"
+        },
+        {
+          "type": "mailing-list",
+          "url": "http://mail-archives.apache.org/mod_mbox/xmlgraphics-batik-users/"
+        },
+        {
+          "type": "vcs",
+          "url": "scm:svn:https://svn.apache.org/repos/asf/xmlgraphics/batik/trunk/batik-bridge/"
+        }
+      ]
+    },
+    {
+      "type": "library",
+      "bom-ref": "a17bf751-3f7a-4aee-b9ad-caabcfb5a944",
+      "group": "org.apache.xmlgraphics",
+      "name": "batik-bridge",
+      "version": "1.17",
+      "scope": "required",
+      "hashes": [
+        {
+          "alg": "MD5",
+          "content": "500b1cd69e73cbd90a98d46477fecc0d"
+        },
+        {
+          "alg": "SHA-1",
+          "content": "d8246a26d8e0503fc30822fed2a8595b3659af90"
+        },
+        {
+          "alg": "SHA-256",
+          "content": "3bd027e19a0be2496c2c3950152525c91461a7d081edbd828bb3d2d269ec5870"
+        },
+        {
+          "alg": "SHA-384",
+          "content": "15904f806a9ed8e36d52344d1d5e62f3b345dddb50390600951f1442cb5481f76a1301a3e9b2707e817317ad44400921"
+        },
+        {
+          "alg": "SHA-512",
+          "content": "b218e2b7a14e0a8275a72705956b25788dd0191c4c951e730b7e750652305e6d592d0eb4f9e34c435f553f471458a03c935981abef01bc36d0c0172ebd1a6f12"
+        },
+        {
+          "alg": "SHA3-256",
+          "content": "bdab6966e07278f5d728708a773dc04fd14d36a701ad929e1f833ab3da285c62"
+        },
+        {
+          "alg": "SHA3-512",
+          "content": "1a934c7b78b3f472f1fad663628bcc57fc2a410e6285e4d711c0d9090600693cdc892b4964cd9dd0e4d04c227a9d318a95c3d01e78c1679a1d0292f3fb085d83"
+        },
+        {
+          "alg": "SHA3-384",
+          "content": "88944d5a82fb1bbe50c0cf7716f186131849a60e47912e03c62ca8339a79a85c5f25b25c65af17d572daf918e730f5ea"
+        }
+      ],
+      "licenses": [
+        {
+          "license": {
+            "id": "Apache-2.0",
+            "url": "http://www.apache.org/licenses/LICENSE-2.0.txt"
+          }
+        }
+      ],
+      "purl": "pkg:maven/org.apache.xmlgraphics/batik-bridge@1.17"
+    },
+    {
+      "type": "library",
+      "bom-ref": "a192877e-6d1b-4dec-a443-514a56aaa6bc",
+      "group": "org.apache.xmlgraphics",
+      "name": "batik-dom",
+      "version": "1.17",
+      "description": "Batik DOM implementation",
+      "scope": "required",
+      "hashes": [
+        {
+          "alg": "MD5",
+          "content": "fbd60443aa1ab34d49c6aecefba03479"
+        },
+        {
+          "alg": "SHA-1",
+          "content": "efcb39f1007187565c264a5f1d12ebcf67efb761"
+        },
+        {
+          "alg": "SHA-256",
+          "content": "f242ddb05b268b15ff055d1d1aaf2dc9c3418e842ba806731408a984d4e3240c"
+        },
+        {
+          "alg": "SHA-384",
+          "content": "e097a48ab18de23fd930f35a7a5f20c50188f40c564974ccc68ac51d2226608f4cad6c6104abb4fd487172bafddc0f83"
+        },
+        {
+          "alg": "SHA-512",
+          "content": "05aa51f15ca4ddc20dec98c4c7df7308ec9ced6dc4deefb266ddc50d600acdd2a1601785016b411f34ad3ff628c2d502c0ad2954d1fe9986f6c6d9015f1df5e7"
+        },
+        {
+          "alg": "SHA3-256",
+          "content": "484a76ccb7d2f9f3359f1f389b50c80eaf1e3887548da24445ffc456fc93f49b"
+        },
+        {
+          "alg": "SHA3-512",
+          "content": "57afdc60633494786a869253c814f5611eba4b9ade86e60915844dfb2512bf3f96936299e8c0abbade455912e510fed65b7582b79e93b9a57cddd116d28d18cf"
+        },
+        {
+          "alg": "SHA3-384",
+          "content": "a1352b84471ad9d401a78977e147da0d016403dae51cf17ad0d3a210744341169a56910f4f2e309d74e4510ca9277903"
+        }
+      ],
+      "licenses": [
+        {
+          "license": {
+            "id": "Apache-2.0"
+          }
+        }
+      ],
+      "purl": "pkg:maven/org.apache.xmlgraphics/batik-dom@1.17?type=jar",
+      "externalReferences": [
+        {
+          "type": "website",
+          "url": "http://xmlgraphics.apache.org/batik/batik-dom/"
+        },
+        {
+          "type": "mailing-list",
+          "url": "http://mail-archives.apache.org/mod_mbox/xmlgraphics-batik-users/"
+        },
+        {
+          "type": "vcs",
+          "url": "scm:svn:https://svn.apache.org/repos/asf/xmlgraphics/batik/trunk/batik-dom/"
+        }
+      ]
+    },
+    {
+      "type": "library",
+      "bom-ref": "7a7a2078-df3f-4978-910e-940d4018961f",
+      "group": "org.apache.xmlgraphics",
+      "name": "batik-dom",
+      "version": "1.17",
+      "scope": "required",
+      "hashes": [
+        {
+          "alg": "MD5",
+          "content": "fbd60443aa1ab34d49c6aecefba03479"
+        },
+        {
+          "alg": "SHA-1",
+          "content": "efcb39f1007187565c264a5f1d12ebcf67efb761"
+        },
+        {
+          "alg": "SHA-256",
+          "content": "f242ddb05b268b15ff055d1d1aaf2dc9c3418e842ba806731408a984d4e3240c"
+        },
+        {
+          "alg": "SHA-384",
+          "content": "e097a48ab18de23fd930f35a7a5f20c50188f40c564974ccc68ac51d2226608f4cad6c6104abb4fd487172bafddc0f83"
+        },
+        {
+          "alg": "SHA-512",
+          "content": "05aa51f15ca4ddc20dec98c4c7df7308ec9ced6dc4deefb266ddc50d600acdd2a1601785016b411f34ad3ff628c2d502c0ad2954d1fe9986f6c6d9015f1df5e7"
+        },
+        {
+          "alg": "SHA3-256",
+          "content": "484a76ccb7d2f9f3359f1f389b50c80eaf1e3887548da24445ffc456fc93f49b"
+        },
+        {
+          "alg": "SHA3-512",
+          "content": "57afdc60633494786a869253c814f5611eba4b9ade86e60915844dfb2512bf3f96936299e8c0abbade455912e510fed65b7582b79e93b9a57cddd116d28d18cf"
+        },
+        {
+          "alg": "SHA3-384",
+          "content": "a1352b84471ad9d401a78977e147da0d016403dae51cf17ad0d3a210744341169a56910f4f2e309d74e4510ca9277903"
+        }
+      ],
+      "licenses": [
+        {
+          "license": {
+            "id": "Apache-2.0",
+            "url": "http://www.apache.org/licenses/LICENSE-2.0.txt"
+          }
+        }
+      ],
+      "purl": "pkg:maven/org.apache.xmlgraphics/batik-dom@1.17"
+    },
+    {
+      "type": "library",
+      "bom-ref": "a50dd6b7-9b01-4304-9e76-c844698a2fd9",
+      "group": "org.apache.xmlgraphics",
+      "name": "batik-svggen",
+      "version": "1.17",
+      "description": "Batik Java2D SVG generator",
+      "scope": "required",
+      "hashes": [
+        {
+          "alg": "MD5",
+          "content": "d046a35fe073d3fbf26ef8422d49941b"
+        },
+        {
+          "alg": "SHA-1",
+          "content": "2ecd4a5ab064e89172fbdd025c422e04a57a1024"
+        },
+        {
+          "alg": "SHA-256",
+          "content": "108f725ffe135dca566d925f3ace26a5f80399f288ca190561805dec28005d63"
+        },
+        {
+          "alg": "SHA-384",
+          "content": "60f1973c04e59003580ef772831840d15c8c8379d9911685d88467510aec7e1cd3ef01d9b7e32c4f52b2db7e96b183e3"
+        },
+        {
+          "alg": "SHA-512",
+          "content": "84460b0cb433dcd673c0373a0d19e09bdbce9320d393a3f65e4d2b50f933579a70c8d08a959347c53e36ce7516d18ae79ab3fcde019f2d840d3b0155ddcdc585"
+        },
+        {
+          "alg": "SHA3-256",
+          "content": "0e007b13d9b5448587b02cadc33a0fafed852669f8f436f840df4f551cf124a7"
+        },
+        {
+          "alg": "SHA3-512",
+          "content": "bc4fa94ea80f79e2d550697471d90e3788da622b8c2e7f28a16c8485b44741cd4d81be8822a54ffca0535810748c96b77fcbb69be64c83d8656f16427207aba7"
+        },
+        {
+          "alg": "SHA3-384",
+          "content": "4fd6ba13aef4368a4f057cf01f34d6acaa948d01eb7832607a4b633b87a884df6b4d216023e4999de341392eb7423c7f"
+        }
+      ],
+      "licenses": [
+        {
+          "license": {
+            "id": "Apache-2.0"
+          }
+        }
+      ],
+      "purl": "pkg:maven/org.apache.xmlgraphics/batik-svggen@1.17?type=jar",
+      "externalReferences": [
+        {
+          "type": "website",
+          "url": "http://xmlgraphics.apache.org/batik/batik-svggen/"
+        },
+        {
+          "type": "mailing-list",
+          "url": "http://mail-archives.apache.org/mod_mbox/xmlgraphics-batik-users/"
+        },
+        {
+          "type": "vcs",
+          "url": "scm:svn:https://svn.apache.org/repos/asf/xmlgraphics/batik/trunk/batik-svggen/"
+        }
+      ]
+    },
+    {
+      "type": "library",
+      "bom-ref": "0ea4760d-99e9-408e-9a95-fbd0daef1366",
+      "group": "org.apache.xmlgraphics",
+      "name": "batik-svggen",
+      "version": "1.17",
+      "scope": "required",
+      "hashes": [
+        {
+          "alg": "MD5",
+          "content": "d046a35fe073d3fbf26ef8422d49941b"
+        },
+        {
+          "alg": "SHA-1",
+          "content": "2ecd4a5ab064e89172fbdd025c422e04a57a1024"
+        },
+        {
+          "alg": "SHA-256",
+          "content": "108f725ffe135dca566d925f3ace26a5f80399f288ca190561805dec28005d63"
+        },
+        {
+          "alg": "SHA-384",
+          "content": "60f1973c04e59003580ef772831840d15c8c8379d9911685d88467510aec7e1cd3ef01d9b7e32c4f52b2db7e96b183e3"
+        },
+        {
+          "alg": "SHA-512",
+          "content": "84460b0cb433dcd673c0373a0d19e09bdbce9320d393a3f65e4d2b50f933579a70c8d08a959347c53e36ce7516d18ae79ab3fcde019f2d840d3b0155ddcdc585"
+        },
+        {
+          "alg": "SHA3-256",
+          "content": "0e007b13d9b5448587b02cadc33a0fafed852669f8f436f840df4f551cf124a7"
+        },
+        {
+          "alg": "SHA3-512",
+          "content": "bc4fa94ea80f79e2d550697471d90e3788da622b8c2e7f28a16c8485b44741cd4d81be8822a54ffca0535810748c96b77fcbb69be64c83d8656f16427207aba7"
+        },
+        {
+          "alg": "SHA3-384",
+          "content": "4fd6ba13aef4368a4f057cf01f34d6acaa948d01eb7832607a4b633b87a884df6b4d216023e4999de341392eb7423c7f"
+        }
+      ],
+      "licenses": [
+        {
+          "license": {
+            "id": "Apache-2.0",
+            "url": "http://www.apache.org/licenses/LICENSE-2.0.txt"
+          }
+        }
+      ],
+      "purl": "pkg:maven/org.apache.xmlgraphics/batik-svggen@1.17"
+    },
+    {
+      "type": "library",
+      "bom-ref": "9e3e217a-8b67-4dae-b007-58e9a844900f",
+      "group": "org.apache.xmlgraphics",
+      "name": "batik-util",
+      "version": "1.17",
+      "scope": "required",
+      "hashes": [
+        {
+          "alg": "MD5",
+          "content": "27e4b764585781f8d8db4ce2d617b143"
+        },
+        {
+          "alg": "SHA-1",
+          "content": "83ef2a8b449444a1d57e91e938522899317a8672"
+        },
+        {
+          "alg": "SHA-256",
+          "content": "a1e4f743c8b80ac682edd4b397faa4ac42de591343036324c80ee8f22973c976"
+        },
+        {
+          "alg": "SHA-384",
+          "content": "cd886db9f7efed4cbb70e022bcf670e3d11c5815094523f92bb43436a43a34de2c7b70266ceb4b51c977e087dcd07f27"
+        },
+        {
+          "alg": "SHA-512",
+          "content": "d18316d086042baa4f664ef635c7b8e6a376b5ef40fca2f5015d7ddac7b6873001d2d695f750cdba4287964f0a047c837ec716c07294295962dee8ed6e90c71e"
+        },
+        {
+          "alg": "SHA3-256",
+          "content": "d0c4a09755b50ceca68260eb7278b078a45e68174316a094440ea24738b3a6c4"
+        },
+        {
+          "alg": "SHA3-512",
+          "content": "2c51be3e86ba14ac549402dc01040b70d790f9b0240d7997439f2687bf702f6fcb174ca01b71200a45d5735a1ef428cf6ef9138f8c86c3ef5f6f748b5abc3408"
+        },
+        {
+          "alg": "SHA3-384",
+          "content": "6f2a47cf58bf589c67f091f3be0d3402fe4a887675a771f9d552034991030069f02df967f34da9bc7b73740db3f3ff2b"
+        }
+      ],
+      "licenses": [
+        {
+          "license": {
+            "id": "Apache-2.0",
+            "url": "http://www.apache.org/licenses/LICENSE-2.0.txt"
+          }
+        }
+      ],
+      "purl": "pkg:maven/org.apache.xmlgraphics/batik-util@1.17"
+    },
+    {
+      "type": "library",
+      "bom-ref": "362c65b0-b3d8-45ea-a915-cb85d67b907c",
+      "group": "org.apache.xmlgraphics",
+      "name": "batik-util",
+      "version": "1.17",
+      "description": "Batik utility library",
+      "scope": "required",
+      "hashes": [
+        {
+          "alg": "MD5",
+          "content": "27e4b764585781f8d8db4ce2d617b143"
+        },
+        {
+          "alg": "SHA-1",
+          "content": "83ef2a8b449444a1d57e91e938522899317a8672"
+        },
+        {
+          "alg": "SHA-256",
+          "content": "a1e4f743c8b80ac682edd4b397faa4ac42de591343036324c80ee8f22973c976"
+        },
+        {
+          "alg": "SHA-384",
+          "content": "cd886db9f7efed4cbb70e022bcf670e3d11c5815094523f92bb43436a43a34de2c7b70266ceb4b51c977e087dcd07f27"
+        },
+        {
+          "alg": "SHA-512",
+          "content": "d18316d086042baa4f664ef635c7b8e6a376b5ef40fca2f5015d7ddac7b6873001d2d695f750cdba4287964f0a047c837ec716c07294295962dee8ed6e90c71e"
+        },
+        {
+          "alg": "SHA3-256",
+          "content": "d0c4a09755b50ceca68260eb7278b078a45e68174316a094440ea24738b3a6c4"
+        },
+        {
+          "alg": "SHA3-512",
+          "content": "2c51be3e86ba14ac549402dc01040b70d790f9b0240d7997439f2687bf702f6fcb174ca01b71200a45d5735a1ef428cf6ef9138f8c86c3ef5f6f748b5abc3408"
+        },
+        {
+          "alg": "SHA3-384",
+          "content": "6f2a47cf58bf589c67f091f3be0d3402fe4a887675a771f9d552034991030069f02df967f34da9bc7b73740db3f3ff2b"
+        }
+      ],
+      "licenses": [
+        {
+          "license": {
+            "id": "Apache-2.0"
+          }
+        }
+      ],
+      "purl": "pkg:maven/org.apache.xmlgraphics/batik-util@1.17?type=jar",
+      "externalReferences": [
+        {
+          "type": "website",
+          "url": "http://xmlgraphics.apache.org/batik/batik-util/"
+        },
+        {
+          "type": "mailing-list",
+          "url": "http://mail-archives.apache.org/mod_mbox/xmlgraphics-batik-users/"
+        },
+        {
+          "type": "vcs",
+          "url": "scm:svn:https://svn.apache.org/repos/asf/xmlgraphics/batik/trunk/batik-util/"
+        }
+      ]
+    },
+    {
+      "type": "library",
+      "bom-ref": "8222de46-e1f3-4882-b551-0cfc079ae39b",
+      "group": "org.bouncycastle",
+      "name": "bcpkix-jdk18on",
+      "version": "1.86",
+      "scope": "required",
+      "hashes": [
+        {
+          "alg": "MD5",
+          "content": "f99f3ee0907b890a9c87411fd5a696db"
+        },
+        {
+          "alg": "SHA-1",
+          "content": "fb5ea65959db10fe5d61148bb2b77f6e231455b1"
+        },
+        {
+          "alg": "SHA-256",
+          "content": "8d8b41a4b149bdae8d331f059a578870954d1e3ff29f8269a9eb3ee19a7e4ef7"
+        },
+        {
+          "alg": "SHA-384",
+          "content": "a176fbe121a322d83017263c5e9e0d53383ad58a0c46dbd9e52c4862f2114f1f85db2b8b5f093ef6b0c00d8dea4578da"
+        },
+        {
+          "alg": "SHA-512",
+          "content": "2923c0da3848b47d1953bdba3ae50441f3a3416f3646a26244c080414f31fbde875e4e50619a0ef34670c877367a45438a346260fc8b047e753b553debd40b37"
+        },
+        {
+          "alg": "SHA3-256",
+          "content": "2784ec8965c90cb2c8da5669017f006be339972bda47c20921740159ce1eed16"
+        },
+        {
+          "alg": "SHA3-512",
+          "content": "7ac8aa04c956d7066b8161f177378c71cf3be58d35624d6567ffc7efb80a61365f0c02f1480861b7e25b818d823d184c9dfa23c0f3b94a5b81e0b087f69de7bd"
+        },
+        {
+          "alg": "SHA3-384",
+          "content": "7525c6ff2f539fecc61f380113bb1480d2bdf6de70786001f0641057b3328312f75246bc8faccd96fe5c048fb6943de2"
+        }
+      ],
+      "licenses": [
+        {
+          "license": {
+            "name": "Bouncy Castle Licence",
+            "url": "https://www.bouncycastle.org/licence.html"
+          }
+        }
+      ],
+      "purl": "pkg:maven/org.bouncycastle/bcpkix-jdk18on@1.86",
+      "externalReferences": [
+        {
+          "type": "website",
+          "url": "https://www.bouncycastle.org/download/bouncy-castle-java/"
+        }
+      ]
+    },
+    {
+      "type": "library",
+      "bom-ref": "4c4dbade-5739-4137-8ee2-e697fa27decd",
+      "group": "org.bouncycastle",
+      "name": "bcprov-jdk18on",
+      "version": "1.86",
+      "scope": "required",
+      "hashes": [
+        {
+          "alg": "MD5",
+          "content": "be1401108af4f440b82b47194c72506b"
+        },
+        {
+          "alg": "SHA-1",
+          "content": "830c8467bed8e4c1148262386b09fc42aedcf262"
+        },
+        {
+          "alg": "SHA-256",
+          "content": "2af190b300cbb0b35e248ccf5f4a06b6072030aeb3da7a98ec73abe5b4cb371f"
+        },
+        {
+          "alg": "SHA-384",
+          "content": "57247c80abb35a29f4f4e0b6d21fd842635a37be2275bb2759e5a10095a9864ee30310fe4b630e22ff786f325fb9d8d6"
+        },
+        {
+          "alg": "SHA-512",
+          "content": "4502851281929ef645316ae96ad7d6db6a54d11ce024a66bec654c2eef62b80f174b67a2a15de86b2698f33b696459e21ecfec4a846350f4297394e9a331c43b"
+        },
+        {
+          "alg": "SHA3-256",
+          "content": "0719f22928c6193425cb53e335dae9bf103c49425276aad6833f8e7131b615e1"
+        },
+        {
+          "alg": "SHA3-512",
+          "content": "a77e4e6333032744f390c63a0a48c366bc1e0bcd4b5755f4ba18549be761af8ebe37e6fd2c7bec0f0c85fd235150fb7d4c57f3518b500dbd079749646ed3654f"
+        },
+        {
+          "alg": "SHA3-384",
+          "content": "202f0933e870819363c1f189f5afe122ea5308994d2b8b5ce737fd5fd80880339eec4bb99579145b505728fda75a353e"
+        }
+      ],
+      "licenses": [
+        {
+          "license": {
+            "name": "Bouncy Castle Licence",
+            "url": "https://www.bouncycastle.org/licence.html"
+          }
+        }
+      ],
+      "purl": "pkg:maven/org.bouncycastle/bcprov-jdk18on@1.86",
+      "externalReferences": [
+        {
+          "type": "website",
+          "url": "https://www.bouncycastle.org/download/bouncy-castle-java/"
+        }
+      ]
+    },
+    {
+      "type": "library",
       "bom-ref": "da1a2242-5b16-4e90-8020-3028d2cf30d0",
       "author": "Andrey Sitnik",
       "name": "browserslist",
@@ -149,6 +727,93 @@
     },
     {
       "type": "library",
+      "bom-ref": "d16e543b-6c37-4ebf-a011-ce35db47bdbb",
+      "author": "Marijn Haverbeke",
+      "name": "codemirror",
+      "version": "5.65.20",
+      "description": "Full-featured in-browser code editor",
+      "licenses": [
+        {
+          "license": {
+            "id": "MIT"
+          }
+        }
+      ],
+      "purl": "pkg:npm/codemirror@5.65.20",
+      "externalReferences": [
+        {
+          "type": "distribution",
+          "url": "https://registry.npmjs.org/codemirror/-/codemirror-5.65.20.tgz",
+          "comment": "as detected from npm-ls property \"resolved\" and property \"integrity\""
+        },
+        {
+          "type": "issue-tracker",
+          "url": "http://github.com/codemirror/CodeMirror/issues",
+          "comment": "as detected from PackageJson property \"bugs.url\""
+        },
+        {
+          "type": "vcs",
+          "url": "git+https://github.com/codemirror/CodeMirror.git",
+          "comment": "as detected from PackageJson property \"repository.url\""
+        },
+        {
+          "type": "website",
+          "url": "https://codemirror.net/5/",
+          "comment": "as detected from PackageJson property \"homepage\""
+        }
+      ],
+      "properties": [
+        {
+          "name": "cdx:npm:package:path",
+          "value": "node_modules/codemirror"
+        }
+      ]
+    },
+    {
+      "type": "library",
+      "bom-ref": "ba42a77f-ae10-42c4-a0fc-e9fc7797d20e",
+      "name": "dagre-d3-es",
+      "version": "7.0.11",
+      "scope": "optional",
+      "licenses": [
+        {
+          "license": {
+            "id": "MIT"
+          }
+        }
+      ],
+      "purl": "pkg:npm/dagre-d3-es@7.0.11",
+      "externalReferences": [
+        {
+          "type": "distribution",
+          "url": "https://registry.npmjs.org/dagre-d3-es/-/dagre-d3-es-7.0.11.tgz",
+          "comment": "as detected from npm-ls property \"resolved\" and property \"integrity\""
+        },
+        {
+          "type": "issue-tracker",
+          "url": "https://github.com/tbo47/dagre-es/issues",
+          "comment": "as detected from PackageJson property \"bugs.url\""
+        },
+        {
+          "type": "vcs",
+          "url": "git+https://github.com/tbo47/dagre-es.git",
+          "comment": "as detected from PackageJson property \"repository.url\""
+        },
+        {
+          "type": "website",
+          "url": "https://github.com/tbo47/dagre-es#readme",
+          "comment": "as detected from PackageJson property \"homepage\""
+        }
+      ],
+      "properties": [
+        {
+          "name": "cdx:npm:package:path",
+          "value": "node_modules/dagre-d3-es"
+        }
+      ]
+    },
+    {
+      "type": "library",
       "bom-ref": "c936cbef-0e0e-4dbd-958f-ebbfe43d945d",
       "author": "Dr.-Ing. Mario Heiderich, Cure53",
       "name": "dompurify",
@@ -187,6 +852,445 @@
         {
           "name": "cdx:npm:package:path",
           "value": "node_modules/dompurify"
+        }
+      ]
+    },
+    {
+      "type": "library",
+      "bom-ref": "29c39660-5f9a-4e16-bee6-8dea9b75cba1",
+      "group": "com.google.guava",
+      "name": "guava",
+      "version": "33.7.2-jre",
+      "scope": "required",
+      "hashes": [
+        {
+          "alg": "MD5",
+          "content": "b07f61705f717d9ae7946c7fdb1efd7a"
+        },
+        {
+          "alg": "SHA-1",
+          "content": "e70def5b06cfb109ea050de99870e79c8ce80dbc"
+        },
+        {
+          "alg": "SHA-256",
+          "content": "b530942257fb935f8b2cfaa5f8eb5bd59c555fd8e8d01b8ce98912e077ea606c"
+        },
+        {
+          "alg": "SHA-384",
+          "content": "7c1d8db6504620e2feb70d56e4bffb479e5ba292c1d911da060cb66f2ac3d4050c718a72e6cfd6c82a36fd840c499942"
+        },
+        {
+          "alg": "SHA-512",
+          "content": "bd663dc02f2293a552d82829518435b8cfcd77b7c73eeb638aef93918ef7613ad2a869003b09d1afb4446fa74308041daa7a6aea85c1bedb17db1f5f0c2c5c0b"
+        },
+        {
+          "alg": "SHA3-256",
+          "content": "adee2b0b99a4777a1fb04eb1a26d6b44aa47457c850dbf43d743d17801615c18"
+        },
+        {
+          "alg": "SHA3-512",
+          "content": "5bff0e702aaa6bfbf3fdd8fb963b6242d5dbecd8b7601afc0bfe158314887352d48c79c4ef9e256a0510474ac39493c59ca277bd1989a04705a723c6045fe4b7"
+        },
+        {
+          "alg": "SHA3-384",
+          "content": "13dcb7e8318a75368b33e1abc3a5b9b674bed950d6cfe1e7ca8be8f42f642816e69ae5d39d5ddbe998fe2c9acbf6ee28"
+        }
+      ],
+      "licenses": [
+        {
+          "license": {
+            "id": "Apache-2.0",
+            "url": "http://www.apache.org/licenses/LICENSE-2.0.txt"
+          }
+        }
+      ],
+      "purl": "pkg:maven/com.google.guava/guava@33.7.2-jre?type=bundle",
+      "externalReferences": [
+        {
+          "type": "website",
+          "url": "https://github.com/google/guava"
+        }
+      ]
+    },
+    {
+      "type": "library",
+      "bom-ref": "e7831f91-96d4-49e4-bf15-51e24e09ef3d",
+      "group": "com.fasterxml.jackson.dataformat",
+      "name": "jackson-dataformat-cbor",
+      "version": "2.21.6",
+      "scope": "required",
+      "hashes": [
+        {
+          "alg": "MD5",
+          "content": "2599f602fa5c7af6698b582ee6af27a1"
+        },
+        {
+          "alg": "SHA-1",
+          "content": "874bf0fff4b3b1c227e9fc82a28e0c4d30d56eaf"
+        },
+        {
+          "alg": "SHA-256",
+          "content": "1682391f5deb36acbd34702eeeecd9f2f450c8e468504de05784a27aabdef5e3"
+        },
+        {
+          "alg": "SHA-384",
+          "content": "e606c49e8fa73e940680d403378851507af0e20fc61e41fddcf127a1265712b91beec0bfa90211531fa0c99ca50ec1c4"
+        },
+        {
+          "alg": "SHA-512",
+          "content": "1494a2c95f59977349b7e1c4c5a3831a99940c3c81ad5838345eaecfdaf2fb9fc1c51895147d3df4a1518171d76e6d357c983acccde43e3964bf36f6058a89f0"
+        },
+        {
+          "alg": "SHA3-256",
+          "content": "b3331a6f0aa2bb84c6991021f8d8ed863d2c10e657d99e37dc91b34d9ef8c2b2"
+        },
+        {
+          "alg": "SHA3-512",
+          "content": "64d0a6db0e9cfc2c64c007e00f4e6dd7efdc9ea3f44b32dbda2a0a455fe8238557ecfa49920f1877e87e625bf5c4213a1c29a41b10990b10e02287f393bc3ded"
+        },
+        {
+          "alg": "SHA3-384",
+          "content": "e9292a87b83eb0d73ddc95304913ea5574d9b60dd7f1eba9a05fca0ffcfcaa5d5aa634e2218383946c8f526fd6281838"
+        }
+      ],
+      "licenses": [
+        {
+          "license": {
+            "id": "Apache-2.0",
+            "url": "https://www.apache.org/licenses/LICENSE-2.0.txt"
+          }
+        }
+      ],
+      "purl": "pkg:maven/com.fasterxml.jackson.dataformat/jackson-dataformat-cbor@2.21.6",
+      "externalReferences": [
+        {
+          "type": "website",
+          "url": "https://github.com/FasterXML/jackson-dataformats-binary"
+        }
+      ]
+    },
+    {
+      "type": "library",
+      "bom-ref": "643112fb-eea0-46c0-9b60-bc9e80bd5b0c",
+      "group": "com.sun.xml.bind",
+      "name": "jaxb-core",
+      "version": "4.0.9",
+      "description": "Old JAXB Core module. Contains sources required by XJC, JXC and Runtime modules with dependencies.",
+      "scope": "required",
+      "hashes": [
+        {
+          "alg": "MD5",
+          "content": "d15119e433d52b4300fcf136daed2123"
+        },
+        {
+          "alg": "SHA-1",
+          "content": "47490683c5c3b01fab7718a77d929787eafa7dbf"
+        },
+        {
+          "alg": "SHA-256",
+          "content": "209eb94452d89644380e398e4ac126974718eeb3aa94ed1786654837ebcd3097"
+        },
+        {
+          "alg": "SHA-384",
+          "content": "d521d931e8b487fe2502e7aa62ccbdd0dfb73395ac00a8207d5238351eba8399aa7715eed6d2555e3ba3509df989cf81"
+        },
+        {
+          "alg": "SHA-512",
+          "content": "c6eea74690eebc507928e036a58f644f64d6bb0e141c3740a4e45ee380eae8bb04cbe965043197442e0880640615c2363344a68a44c90b48a77b3216f890efa5"
+        },
+        {
+          "alg": "SHA3-256",
+          "content": "2be9aef8fd058562a113f2b0180ba750a8090e59b930d286e7fde6bf4893e7be"
+        },
+        {
+          "alg": "SHA3-512",
+          "content": "38d160d7817685a9fd086d3fd86c57a65520fe9f29b1f35f13f70e01bda7163b8e781936b6d9dfcb8d6806eb096c26348e4df55092a0408ddd8374beb9bb2982"
+        },
+        {
+          "alg": "SHA3-384",
+          "content": "f41976f2cda5cee11c65a583f155578a288dd5ed0bb32a385c62d69299cec2a70b6d7c6bc2a71cdb14c25cf2b689cec1"
+        }
+      ],
+      "licenses": [
+        {
+          "license": {
+            "id": "BSD-3-Clause"
+          }
+        }
+      ],
+      "purl": "pkg:maven/com.sun.xml.bind/jaxb-core@4.0.9?type=jar",
+      "externalReferences": [
+        {
+          "type": "website",
+          "url": "https://eclipse-ee4j.github.io/jaxb-ri/"
+        },
+        {
+          "type": "issue-tracker",
+          "url": "https://github.com/eclipse-ee4j/jaxb-ri/issues"
+        },
+        {
+          "type": "mailing-list",
+          "url": "https://accounts.eclipse.org/mailing-list/jaxb-impl-dev"
+        },
+        {
+          "type": "vcs",
+          "url": "https://github.com/eclipse-ee4j/jaxb-ri.git/jaxb-bundles/jaxb-core"
+        }
+      ]
+    },
+    {
+      "type": "library",
+      "bom-ref": "1b5ae2d2-db0b-4319-9260-5b1f75887646",
+      "group": "com.sun.xml.bind",
+      "name": "jaxb-impl",
+      "version": "2.3.9",
+      "description": "Old JAXB Runtime module. Contains sources required for runtime processing.",
+      "scope": "required",
+      "hashes": [
+        {
+          "alg": "MD5",
+          "content": "f4530a59b9f0483413456195dcb3c88c"
+        },
+        {
+          "alg": "SHA-1",
+          "content": "95076261a51690f95b29e09fd6ff9f8a90381af0"
+        },
+        {
+          "alg": "SHA-256",
+          "content": "3ba42e1fe670bc9d04409f2493f5482dc96cac21caa11adb27b897e57386fef6"
+        },
+        {
+          "alg": "SHA-384",
+          "content": "d005c4756e9ca7664f99a8272eaa2853ad9db50b8c530f8c8d5514481681e730f88b15f00f9ec0bf5e07e96ef7b1ab1f"
+        },
+        {
+          "alg": "SHA-512",
+          "content": "6950248e205ad3eb232e99a30d3652ebfe9f4dd60fe4c0dc9f962e92756ed1accaa1dbc005e867067bc7e47c435d143468065af26de9e791a6a17fedc7c33061"
+        },
+        {
+          "alg": "SHA3-256",
+          "content": "4e3093552b5e88537af33c277fe101d3c1793499248421550b896bed045f239a"
+        },
+        {
+          "alg": "SHA3-512",
+          "content": "6c0e421e8aba1df6afab9adfbd0c85ca31e76cd8d6bffaec9f8086c290d8af50b42c0ceb005c8469175b748aebcfdbdfa4b37dbbb7be8d00ce05cdba3f75ba61"
+        },
+        {
+          "alg": "SHA3-384",
+          "content": "f99930d274bb8e02d4067def1c6b174d53d260b1fd45f03bc3808dc6ee5e8647c347ae62910ce29bb5d32854cd5a4930"
+        }
+      ],
+      "licenses": [
+        {
+          "license": {
+            "id": "BSD-3-Clause"
+          }
+        }
+      ],
+      "purl": "pkg:maven/com.sun.xml.bind/jaxb-impl@2.3.9?type=jar",
+      "externalReferences": [
+        {
+          "type": "website",
+          "url": "https://eclipse-ee4j.github.io/jaxb-ri/"
+        },
+        {
+          "type": "issue-tracker",
+          "url": "https://github.com/eclipse-ee4j/jaxb-ri/issues"
+        },
+        {
+          "type": "mailing-list",
+          "url": "https://accounts.eclipse.org/mailing-list/jaxb-impl-dev"
+        },
+        {
+          "type": "vcs",
+          "url": "https://github.com/eclipse-ee4j/jaxb-ri.git/jaxb-bundles/jaxb-impl"
+        }
+      ]
+    },
+    {
+      "type": "library",
+      "bom-ref": "d262439c-3b1a-4f12-a7ba-89e58f96f377",
+      "group": "org.apache.jena",
+      "name": "jena-arq",
+      "version": "6.2.0",
+      "description": "SPARQL 1.1 query engine and RDF parsers for Apache Jena",
+      "scope": "required",
+      "hashes": [
+        {
+          "alg": "MD5",
+          "content": "d3b9144251a9b79a05b3e4a4eba7d711"
+        },
+        {
+          "alg": "SHA-1",
+          "content": "983d7724ba4c99b7ffefbd203d44fae471255ea1"
+        },
+        {
+          "alg": "SHA-256",
+          "content": "154ec73b3a5a2b1e1a664d563b39d1674855c79553dd0da1a030de8128ee118e"
+        },
+        {
+          "alg": "SHA-384",
+          "content": "0f8ec4dff39378661fa2fcc55067817ef25619826e271ee95fb2e051185d895ba088d3175357e11cd32db763a5eca0f6"
+        },
+        {
+          "alg": "SHA-512",
+          "content": "901e37f3bf35f66125256166d5918d5e571bf5551c0b13ffbe18cd6785e8b1c7841a49d7dd5185a1b72f5f29b06a565ae1990bf28db48e4f91f50c4b1e12f191"
+        },
+        {
+          "alg": "SHA3-256",
+          "content": "9c5e885d9154b22b4b8e7755bc5fa751de98b4c72ba631ea47c865aa9f78ef6f"
+        },
+        {
+          "alg": "SHA3-512",
+          "content": "018deb342c87739ab61bd8cb74009458a4319728e41e31dd71828705d275c42224be2615592ac43d773b7b35692ced380f097ed5f7114791fc478fbc3a22d35b"
+        },
+        {
+          "alg": "SHA3-384",
+          "content": "1233528d03649cdcea46b10daaf12c9c432141d1203940d7c5318d82135e6b374d32ef58751e0e2cec9a6e52f276e0b9"
+        }
+      ],
+      "licenses": [
+        {
+          "license": {
+            "id": "Apache-2.0"
+          }
+        }
+      ],
+      "purl": "pkg:maven/org.apache.jena/jena-arq@6.2.0?type=jar",
+      "externalReferences": [
+        {
+          "type": "website",
+          "url": "https://jena.apache.org/jena-arq/"
+        },
+        {
+          "type": "issue-tracker",
+          "url": "https://issues.apache.org/jira/browse/JENA"
+        },
+        {
+          "type": "mailing-list",
+          "url": "https://lists.apache.org/list.html?users@jena.apache.org"
+        },
+        {
+          "type": "vcs",
+          "url": "https://gitbox.apache.org/repos/asf/jena.git/jena-arq"
+        }
+      ]
+    },
+    {
+      "type": "library",
+      "bom-ref": "61167102-d3cc-4222-81c8-3028bd7d421b",
+      "group": "net.minidev",
+      "name": "json-smart",
+      "version": "2.6.0",
+      "scope": "required",
+      "hashes": [
+        {
+          "alg": "MD5",
+          "content": "fde8981f31c3b972355a5adf26a9ec65"
+        },
+        {
+          "alg": "SHA-1",
+          "content": "5f858a43a325a8673da6869ab2bc787a1bcb2244"
+        },
+        {
+          "alg": "SHA-256",
+          "content": "1ae4b561458afb540be8ec5c6dbb4f2e715a319a7ae64854998aaf924770d61b"
+        },
+        {
+          "alg": "SHA-384",
+          "content": "13db694eb1f73778d628452b6840bff4c044101f2dcf7c3782f4bb48798fbae8b752cb8f7536b5173e896de4c225c3a6"
+        },
+        {
+          "alg": "SHA-512",
+          "content": "fc8269826394dbca52fa9366f28226e5e37bc64c1268d7a49e2dea7fb2c62da2be8c8bcf362da5561a3cf413816019d8c4f95199a585eb8b13e8a8b634259a00"
+        },
+        {
+          "alg": "SHA3-256",
+          "content": "edee009cc2977ff4c2aae9098d14e7e651168dca1735726772d6bda5b66e2e98"
+        },
+        {
+          "alg": "SHA3-512",
+          "content": "23f8d5a59cd7111680f65d9fc2ed80b9876ab3094a2048526b376ae16ad855680b1c90264c23c52468efe0646a30db8a22f6b279ec67e047f3951b55a6d0d104"
+        },
+        {
+          "alg": "SHA3-384",
+          "content": "86c0dc99d98a7c70015b6158f76253cd16a4b2bfb754ea6526991860e2536880b95130044cbe953865b284eebadad781"
+        }
+      ],
+      "licenses": [
+        {
+          "license": {
+            "id": "Apache-2.0",
+            "url": "http://www.apache.org/licenses/LICENSE-2.0.txt"
+          }
+        }
+      ],
+      "purl": "pkg:maven/net.minidev/json-smart@2.6.0?type=bundle",
+      "externalReferences": [
+        {
+          "type": "website",
+          "url": "https://urielch.github.io/"
+        }
+      ]
+    },
+    {
+      "type": "library",
+      "bom-ref": "62a87121-d182-4b35-8b2b-b4633efca458",
+      "group": "net.minidev",
+      "name": "json-smart",
+      "version": "2.6.0",
+      "description": "JSON (JavaScript Object Notation) is a lightweight data-interchange format. It is easy for humans to read and write. It is easy for machines to parse and generate. It is based on a subset of the JavaScript Programming Language, Standard ECMA-262 3rd Edition - December 1999. JSON is a text format that is completely language independent but uses conventions that are familiar to programmers of the C-family of languages, including C, C++, C#, Java, JavaScript, Perl, Python, and many others. These properties make JSON an ideal data-interchange language.",
+      "scope": "required",
+      "hashes": [
+        {
+          "alg": "MD5",
+          "content": "fde8981f31c3b972355a5adf26a9ec65"
+        },
+        {
+          "alg": "SHA-1",
+          "content": "5f858a43a325a8673da6869ab2bc787a1bcb2244"
+        },
+        {
+          "alg": "SHA-256",
+          "content": "1ae4b561458afb540be8ec5c6dbb4f2e715a319a7ae64854998aaf924770d61b"
+        },
+        {
+          "alg": "SHA-384",
+          "content": "13db694eb1f73778d628452b6840bff4c044101f2dcf7c3782f4bb48798fbae8b752cb8f7536b5173e896de4c225c3a6"
+        },
+        {
+          "alg": "SHA-512",
+          "content": "fc8269826394dbca52fa9366f28226e5e37bc64c1268d7a49e2dea7fb2c62da2be8c8bcf362da5561a3cf413816019d8c4f95199a585eb8b13e8a8b634259a00"
+        },
+        {
+          "alg": "SHA3-256",
+          "content": "edee009cc2977ff4c2aae9098d14e7e651168dca1735726772d6bda5b66e2e98"
+        },
+        {
+          "alg": "SHA3-512",
+          "content": "23f8d5a59cd7111680f65d9fc2ed80b9876ab3094a2048526b376ae16ad855680b1c90264c23c52468efe0646a30db8a22f6b279ec67e047f3951b55a6d0d104"
+        },
+        {
+          "alg": "SHA3-384",
+          "content": "86c0dc99d98a7c70015b6158f76253cd16a4b2bfb754ea6526991860e2536880b95130044cbe953865b284eebadad781"
+        }
+      ],
+      "licenses": [
+        {
+          "license": {
+            "id": "Apache-2.0"
+          }
+        }
+      ],
+      "purl": "pkg:maven/net.minidev/json-smart@2.6.0?type=jar",
+      "externalReferences": [
+        {
+          "type": "website",
+          "url": "https://urielch.github.io/"
+        },
+        {
+          "type": "vcs",
+          "url": "https://github.com/netplex/json-smart-v2"
         }
       ]
     },
@@ -231,6 +1335,116 @@
         {
           "name": "cdx:npm:package:path",
           "value": "node_modules/katex"
+        }
+      ]
+    },
+    {
+      "type": "library",
+      "bom-ref": "69b839e1-1994-43b8-b669-200d6f6715a8",
+      "author": "TypeFox",
+      "name": "langium",
+      "version": "3.3.1",
+      "description": "A language engineering tool for the Language Server Protocol",
+      "scope": "optional",
+      "licenses": [
+        {
+          "license": {
+            "id": "MIT"
+          }
+        }
+      ],
+      "purl": "pkg:npm/langium@3.3.1",
+      "externalReferences": [
+        {
+          "type": "distribution",
+          "url": "https://registry.npmjs.org/langium/-/langium-3.3.1.tgz",
+          "comment": "as detected from npm-ls property \"resolved\" and property \"integrity\""
+        },
+        {
+          "type": "issue-tracker",
+          "url": "https://github.com/eclipse-langium/langium/issues",
+          "comment": "as detected from PackageJson property \"bugs.url\""
+        },
+        {
+          "type": "vcs",
+          "url": "git+https://github.com/eclipse-langium/langium.git#packages/langium",
+          "comment": "as detected from PackageJson property \"repository.url\" and \"repository.directory\""
+        },
+        {
+          "type": "website",
+          "url": "https://langium.org",
+          "comment": "as detected from PackageJson property \"homepage\""
+        }
+      ],
+      "properties": [
+        {
+          "name": "cdx:npm:package:constraint:engine:node",
+          "value": ">=16.0.0"
+        },
+        {
+          "name": "cdx:npm:package:path",
+          "value": "node_modules/langium"
+        }
+      ]
+    },
+    {
+      "type": "library",
+      "bom-ref": "61f05aa9-10f2-489d-b95f-e037d32cddd2",
+      "group": "org.apache.thrift",
+      "name": "libthrift",
+      "version": "0.24.0",
+      "description": "Thrift is a software framework for scalable cross-language services development.",
+      "scope": "required",
+      "hashes": [
+        {
+          "alg": "MD5",
+          "content": "d1b4907bbe0b7a8d91c1e78f403a66e8"
+        },
+        {
+          "alg": "SHA-1",
+          "content": "c33207007e07e60c8ee6dfa1b1680d99816f11cc"
+        },
+        {
+          "alg": "SHA-256",
+          "content": "b72e321ff144e3e5211964764bd45794b96fdf250085f153c44416b35df89a07"
+        },
+        {
+          "alg": "SHA-384",
+          "content": "109b7fc11bddcc8db8cd04294ee4ab78cdb356d0f1b9392808096ed15e9b2b5f8517d45a142b47e7fa4498f81179c22d"
+        },
+        {
+          "alg": "SHA-512",
+          "content": "f57fe9e787a7e3bfa65f5fb9f973c14fe3861b15c011a48daa3a90f152053cd6f5e053ea086ef7205e773f5e13c8ddcde90cc2d6cdacb181968f12445361e841"
+        },
+        {
+          "alg": "SHA3-256",
+          "content": "0d3da3f2c74a33aa7d124a71494eddb78fd7061d7ca971bc9b26c035518b6380"
+        },
+        {
+          "alg": "SHA3-512",
+          "content": "ed6df33d6500ff733cf3d01b4877d87009b5e18ce0628a91fb2bd1fef6648731f4e0fab453f616089dcb250428d943aa02733cc83c4be3fc09cd942f21d1e825"
+        },
+        {
+          "alg": "SHA3-384",
+          "content": "cadc78b446819bd4e15d1c57b55bedc23f2d84897c2449cba7c6b8762d71db574b855605d075cdc09d290dcebb4d544b"
+        }
+      ],
+      "licenses": [
+        {
+          "license": {
+            "id": "Apache-2.0"
+          }
+        }
+      ],
+      "purl": "pkg:maven/org.apache.thrift/libthrift@0.24.0?type=jar",
+      "externalReferences": [
+        {
+          "type": "website",
+          "url": "http://thrift.apache.org"
+        },
+        {
+          "type": "vcs",
+          "url": "https://github.com/apache/thrift"
         }
       ]
     },
@@ -281,6 +1495,119 @@
     },
     {
       "type": "library",
+      "bom-ref": "96fcdd46-ea19-4f07-b98e-39e9ad9ac293",
+      "group": "ch.qos.logback",
+      "name": "logback-classic",
+      "version": "1.6.4",
+      "scope": "required",
+      "hashes": [
+        {
+          "alg": "MD5",
+          "content": "0d8af78d22a485a930b0eedc039fbd4b"
+        },
+        {
+          "alg": "SHA-1",
+          "content": "f244bc79f26869efa8a4efc6d40fae6b48edd4ce"
+        },
+        {
+          "alg": "SHA-256",
+          "content": "16ccdfd1847eca169d5651c5f799ea990472350e0c38f68fd6bc47d705ef4a0a"
+        },
+        {
+          "alg": "SHA-384",
+          "content": "7ff8f67fdf6a90902319fe4415619b230dd6399fff5e2db78d08cbd1d59f742b4aaa7d1c78cdc5d9d5926e52cbc2b5a6"
+        },
+        {
+          "alg": "SHA-512",
+          "content": "4ea2274ac2701219db54a4447bfe22de39784ee8b8b8412b6567942a28223752086f0aefaf470b20366353d7f77df136a8b3c5565ddc2579e6bdaefddd1e7166"
+        },
+        {
+          "alg": "SHA3-256",
+          "content": "dec4db2ba36b1489ef0df8492451561167401ec7a0cdf7cf750822fda0c293d7"
+        },
+        {
+          "alg": "SHA3-512",
+          "content": "214c766495312c6a4eebd98365d9ce0c5d16c6bffed8f44ed520af5dacc4e4aaeb7844251e87110b7a1de3d08238c1206d233cc3b0d95d2003935a409b75aa49"
+        },
+        {
+          "alg": "SHA3-384",
+          "content": "e43ff8901207a457bafbc2ca08bd3a7474544dc9ebc1d8a67d6049b4b0b8aba77b758b72c853e439960bcefeabe9db25"
+        }
+      ],
+      "licenses": [
+        {
+          "license": {
+            "id": "EPL-2.0",
+            "url": "https://www.eclipse.org/legal/epl-v20.html"
+          }
+        }
+      ],
+      "purl": "pkg:maven/ch.qos.logback/logback-classic@1.6.4"
+    },
+    {
+      "type": "library",
+      "bom-ref": "343d8c24-7f43-41e5-897a-5f6b9c631174",
+      "group": "ch.qos.logback",
+      "name": "logback-classic",
+      "version": "1.5.38",
+      "description": "logback-classic module",
+      "scope": "required",
+      "hashes": [
+        {
+          "alg": "MD5",
+          "content": "558314a8784c6dd39cc18670303457cf"
+        },
+        {
+          "alg": "SHA-1",
+          "content": "bc5873cb4a7f502ce18ce2977d98ad26b9f96444"
+        },
+        {
+          "alg": "SHA-256",
+          "content": "afb439c61fa287c9e1925523b13baab03617e724406a389d48b61c2c3e46b700"
+        },
+        {
+          "alg": "SHA-384",
+          "content": "21fe0b5a9c06635d0dae42ec40483e3b290d92a7e5199a31296e505b811effa8fc23abc84c9d7ad7d3e98916d03648d4"
+        },
+        {
+          "alg": "SHA-512",
+          "content": "89e69701388d5c859ab2216d240f13afdf502268dfc54782b183b38cb43e34d65657cb7f8d12d269dd351488ce7c59783d6c463fee84b11737a5b886c71b5858"
+        },
+        {
+          "alg": "SHA3-256",
+          "content": "cbacc14a951204dc09684db550a86ee7e543845a35e7c65fb16bccef078df81f"
+        },
+        {
+          "alg": "SHA3-512",
+          "content": "25e5f44f13c7b240fa5acb8e3fb396590b29ed5e287f97586ba5c832f71251cb6787cd902abf6a081616a11af886439b6d9e9239583ff58914b54848e230bd33"
+        },
+        {
+          "alg": "SHA3-384",
+          "content": "3ebbf60b1411f4cd1b5118c24dd7dc8cf74c98532bd2ba7c56e711aac6e4be0ff031c1dbd29d940eb44e9ff8ebccd18c"
+        }
+      ],
+      "licenses": [
+        {
+          "license": {
+            "id": "EPL-2.0",
+            "url": "https://www.eclipse.org/legal/epl-2.0"
+          }
+        }
+      ],
+      "purl": "pkg:maven/ch.qos.logback/logback-classic@1.5.38?type=jar",
+      "externalReferences": [
+        {
+          "type": "website",
+          "url": "http://logback.qos.ch/logback-classic"
+        },
+        {
+          "type": "vcs",
+          "url": "https://github.com/qos-ch/logback/logback-classic"
+        }
+      ]
+    },
+    {
+      "type": "library",
       "bom-ref": "12a2bc05-c7de-4d14-9781-47c0b386c760",
       "author": "Knut Sveidqvist",
       "name": "mermaid",
@@ -321,6 +1648,602 @@
         {
           "name": "cdx:npm:package:path",
           "value": "node_modules/mermaid"
+        }
+      ]
+    },
+    {
+      "type": "library",
+      "bom-ref": "1e84a698-a0cb-4870-be88-a233605f4278",
+      "author": "Ivan Nikulin",
+      "name": "parse5",
+      "version": "8.0.0",
+      "description": "HTML parser and serializer.",
+      "licenses": [
+        {
+          "license": {
+            "id": "MIT"
+          }
+        }
+      ],
+      "purl": "pkg:npm/parse5@8.0.0",
+      "externalReferences": [
+        {
+          "type": "distribution",
+          "url": "https://registry.npmjs.org/parse5/-/parse5-8.0.0.tgz",
+          "comment": "as detected from npm-ls property \"resolved\" and property \"integrity\""
+        },
+        {
+          "type": "issue-tracker",
+          "url": "https://github.com/inikulin/parse5/issues",
+          "comment": "as detected from PackageJson property \"bugs.url\""
+        },
+        {
+          "type": "vcs",
+          "url": "git://github.com/inikulin/parse5.git",
+          "comment": "as detected from PackageJson property \"repository.url\""
+        },
+        {
+          "type": "website",
+          "url": "https://parse5.js.org",
+          "comment": "as detected from PackageJson property \"homepage\""
+        }
+      ],
+      "properties": [
+        {
+          "name": "cdx:npm:package:path",
+          "value": "node_modules/parse5"
+        }
+      ]
+    },
+    {
+      "type": "library",
+      "bom-ref": "c4b148ac-1bfc-4525-82a3-221d431f1f3b",
+      "author": "Jon Schlinkert",
+      "name": "picomatch",
+      "version": "4.0.4",
+      "description": "Blazing fast and accurate glob matcher written in JavaScript, with no dependencies and full support for standard and extended Bash glob features, including braces, extglobs, POSIX brackets, and regular expressions.",
+      "licenses": [
+        {
+          "license": {
+            "id": "MIT"
+          }
+        }
+      ],
+      "purl": "pkg:npm/picomatch@4.0.4",
+      "externalReferences": [
+        {
+          "type": "distribution",
+          "url": "https://registry.npmjs.org/picomatch/-/picomatch-4.0.4.tgz",
+          "comment": "as detected from npm-ls property \"resolved\" and property \"integrity\""
+        },
+        {
+          "type": "issue-tracker",
+          "url": "https://github.com/micromatch/picomatch/issues",
+          "comment": "as detected from PackageJson property \"bugs.url\""
+        },
+        {
+          "type": "vcs",
+          "url": "git+https://github.com/micromatch/picomatch.git",
+          "comment": "as detected from PackageJson property \"repository.url\""
+        },
+        {
+          "type": "website",
+          "url": "https://github.com/micromatch/picomatch",
+          "comment": "as detected from PackageJson property \"homepage\""
+        }
+      ],
+      "properties": [
+        {
+          "name": "cdx:npm:package:constraint:engine:node",
+          "value": ">=12"
+        },
+        {
+          "name": "cdx:npm:package:path",
+          "value": "node_modules/picomatch"
+        }
+      ]
+    },
+    {
+      "type": "library",
+      "bom-ref": "e5c12f08-1a73-4b8e-b644-0ad7768c4230",
+      "group": "org.springframework",
+      "name": "spring-beans",
+      "version": "7.0.10",
+      "description": "Spring Beans",
+      "scope": "required",
+      "hashes": [
+        {
+          "alg": "MD5",
+          "content": "3ad5531cabea3d24ecd883aab0c9e122"
+        },
+        {
+          "alg": "SHA-1",
+          "content": "ce7f7a9662191a18a4ce8abd40c604e98a2ebdc3"
+        },
+        {
+          "alg": "SHA-256",
+          "content": "bd67c6fc887afa30cbcb489ff4f82bf19f818e79ab1cf1bef98dff8a289108ec"
+        },
+        {
+          "alg": "SHA-384",
+          "content": "e7c8c3a9bc4959d7306fa81f045d876a246add2196e2eefbaec7632f634f36a7faf1474cdbafa8c6c1650bf37c766040"
+        },
+        {
+          "alg": "SHA-512",
+          "content": "24649cd2045cb6f3b00db31bc83b19758ec5d6a759424f7d7e4d1cd821e37613bc5f6006581ca70f3d81044d17b551aaae0c12dc58b5bec489c94140bdd331bf"
+        },
+        {
+          "alg": "SHA3-256",
+          "content": "99412bfa5b4134eb7f0de7427092ad98ae173684e576a088395062f3905b08e2"
+        },
+        {
+          "alg": "SHA3-512",
+          "content": "8299685b86003e4a8d4eab5c1269c6b4e17878b55e9d1924f8a69373ced9c3340fcd53f13a2b7d4936a7555efe451fa0f39d648283e52dd2f747ceac8990907d"
+        },
+        {
+          "alg": "SHA3-384",
+          "content": "0e8ff460ef25c38b38b8d412b2dd07bbd13acddc2b6b9f5d6bfdfa4037bd36bf204ab7f10076c7b91d61e3c463eaf753"
+        }
+      ],
+      "licenses": [
+        {
+          "license": {
+            "id": "Apache-2.0"
+          }
+        }
+      ],
+      "purl": "pkg:maven/org.springframework/spring-beans@7.0.10?type=jar",
+      "externalReferences": [
+        {
+          "type": "website",
+          "url": "https://github.com/spring-projects/spring-framework"
+        },
+        {
+          "type": "issue-tracker",
+          "url": "https://github.com/spring-projects/spring-framework/issues"
+        },
+        {
+          "type": "vcs",
+          "url": "https://github.com/spring-projects/spring-framework"
+        }
+      ]
+    },
+    {
+      "type": "library",
+      "bom-ref": "775eebb5-4635-459d-a83d-5fe795a89b34",
+      "group": "org.springframework.boot",
+      "name": "spring-boot",
+      "version": "4.1.2",
+      "description": "Spring Boot",
+      "scope": "required",
+      "hashes": [
+        {
+          "alg": "MD5",
+          "content": "a325f7da9a3c0e95cad4c215478b3856"
+        },
+        {
+          "alg": "SHA-1",
+          "content": "747ac0cfd18ae2741029d5dc24ccefedbf4b38a7"
+        },
+        {
+          "alg": "SHA-256",
+          "content": "1fbf6443a301eb9a098bd024149c0edc6578b073f75da8c98bc1af84c43a8f59"
+        },
+        {
+          "alg": "SHA-384",
+          "content": "6ef4e26cc7ff31d1d5cec09b2b3559ec71698ac616ee72f596fc3245ad0d0660ff327e3b4182e27890d6067c37732a2f"
+        },
+        {
+          "alg": "SHA-512",
+          "content": "f0b29356fe2cf6d318fd00683e3c10baf1614d129c9ef6bc6ffe4dfba4467ab964076b600ed1145a74ebd8ba82411ca0da5a49f37c3a4ffbfee9ac4ef10f617d"
+        },
+        {
+          "alg": "SHA3-256",
+          "content": "2d250382dade37fdd176fb4b7cc151cc2d007f506b40bbd022d878ffb460b3c3"
+        },
+        {
+          "alg": "SHA3-512",
+          "content": "f30e879f0e2d33e51ec143bab1d5a4e3d68495468e96c8a5a2c65065c968753d9bb615c5b9db77ef742499cf14bd15b1dcab5c79a500d9a52f1419898c9c63b9"
+        },
+        {
+          "alg": "SHA3-384",
+          "content": "df69ef2fadd272c53b5b96adc75792bb4685aa1cf94075efd86de8cae6251dd48b32257f9eb2f3d410cdfa76f2068992"
+        }
+      ],
+      "licenses": [
+        {
+          "license": {
+            "id": "Apache-2.0"
+          }
+        }
+      ],
+      "purl": "pkg:maven/org.springframework.boot/spring-boot@4.1.2?type=jar",
+      "externalReferences": [
+        {
+          "type": "website",
+          "url": "https://spring.io/projects/spring-boot"
+        },
+        {
+          "type": "issue-tracker",
+          "url": "https://github.com/spring-projects/spring-boot/issues"
+        },
+        {
+          "type": "vcs",
+          "url": "https://github.com/spring-projects/spring-boot"
+        }
+      ]
+    },
+    {
+      "type": "library",
+      "bom-ref": "b2d8a59b-a2a1-40ee-9d08-d31d43e79fd6",
+      "group": "org.springframework.boot",
+      "name": "spring-boot-webmvc",
+      "version": "4.1.2",
+      "description": "Spring Boot Web MVC",
+      "scope": "required",
+      "hashes": [
+        {
+          "alg": "MD5",
+          "content": "a1ebda6c36f5cadf017503eaa9b603a0"
+        },
+        {
+          "alg": "SHA-1",
+          "content": "d03a1bd89669e811b6b5b61aa9d7be12907801c8"
+        },
+        {
+          "alg": "SHA-256",
+          "content": "3c39a0578d1e66b5b5371641790a66c89b14f8099731987a7dd6502e2fdd32b5"
+        },
+        {
+          "alg": "SHA-384",
+          "content": "aa33fc7d0f42ccc35d7ea28d26cf9df35e13276e0253398901c35f6e5b1496d9836e75bcbec1d9662d6cce1cad843033"
+        },
+        {
+          "alg": "SHA-512",
+          "content": "1e1c05848aec0af80d8e7b5f04900feda776bd16715fc4212aba1751a1571de2a3331bda6ec0d8ffa10003d2ce7b79c8736e735336e45259d64acdeca4045067"
+        },
+        {
+          "alg": "SHA3-256",
+          "content": "b51527c765389eb089f7339723beef88fe840b54ec8f5f01ae21350f6c995dd6"
+        },
+        {
+          "alg": "SHA3-512",
+          "content": "9623ae4658947a9200e11720953c0cc22172de3ccac35591bcb08858f4f24a2ca0aa764ccde0586394025c34d288c2669cc634908882953d8488767d749dd7b7"
+        },
+        {
+          "alg": "SHA3-384",
+          "content": "c09495922136bf79ff94dac25c0a0b9b56782fea44f45c25ccf53744655b2f44d91b77427df758298a2885faab9a2686"
+        }
+      ],
+      "licenses": [
+        {
+          "license": {
+            "id": "Apache-2.0"
+          }
+        }
+      ],
+      "purl": "pkg:maven/org.springframework.boot/spring-boot-webmvc@4.1.2?type=jar",
+      "externalReferences": [
+        {
+          "type": "website",
+          "url": "https://spring.io/projects/spring-boot"
+        },
+        {
+          "type": "issue-tracker",
+          "url": "https://github.com/spring-projects/spring-boot/issues"
+        },
+        {
+          "type": "vcs",
+          "url": "https://github.com/spring-projects/spring-boot"
+        }
+      ]
+    },
+    {
+      "type": "library",
+      "bom-ref": "6cc7c617-3cc1-439e-bda7-4b2015fc3b08",
+      "group": "org.springframework",
+      "name": "spring-core",
+      "version": "7.0.9",
+      "scope": "required",
+      "hashes": [
+        {
+          "alg": "MD5",
+          "content": "f87ba857b1fb00b125568d966aa66058"
+        },
+        {
+          "alg": "SHA-1",
+          "content": "e03c619fc5b26931973277f5ba65ae47967a20e3"
+        },
+        {
+          "alg": "SHA-256",
+          "content": "5195f4722699b39878d99a832549fe65df2890b159d063b88fff31b1ca65ae36"
+        },
+        {
+          "alg": "SHA-384",
+          "content": "68ec7ff70b8156ac3c395084f2a6f1b562daabe5c35f4dd51b4ff6c60dc8a50c0629daf933be33d44340d9dfb09193db"
+        },
+        {
+          "alg": "SHA-512",
+          "content": "d7056bd34cd838e559143b8bebd596be7573cef260d725d48d860a2522b54018ff2947c48552ff8dfd0666e627da153a552ca19f3890e6c71614c316fd2c6dd5"
+        },
+        {
+          "alg": "SHA3-256",
+          "content": "5eeeef7fb4def9345e9e6eef8c17aaa6abaa819ea25a79856db52a95ad30039d"
+        },
+        {
+          "alg": "SHA3-512",
+          "content": "40e6e3c6bc339a51a5bd5dc83839f2f0198ef01e1f72b940b90eaf5ee0b7c15f7171a50ea315c14afac0fd2978a03c033769d7a109a0ed753c10859ca304b3d0"
+        },
+        {
+          "alg": "SHA3-384",
+          "content": "3367b728870f18430f4ebf56d5e06b460e822d2782682cc0db59ce26e7b8fd84eaecb216f96ac59dd91f49f8aa1dd40b"
+        }
+      ],
+      "licenses": [
+        {
+          "license": {
+            "id": "Apache-2.0",
+            "url": "https://www.apache.org/licenses/LICENSE-2.0"
+          }
+        }
+      ],
+      "purl": "pkg:maven/org.springframework/spring-core@7.0.9",
+      "externalReferences": [
+        {
+          "type": "website",
+          "url": "https://github.com/spring-projects/spring-framework"
+        }
+      ]
+    },
+    {
+      "type": "library",
+      "bom-ref": "2bd765b6-805f-4fd4-a48b-b206748495a5",
+      "group": "org.springframework",
+      "name": "spring-core",
+      "version": "7.0.10",
+      "description": "Spring Core",
+      "scope": "required",
+      "hashes": [
+        {
+          "alg": "MD5",
+          "content": "d0f471a1d80bd6dfffefe621b2e56755"
+        },
+        {
+          "alg": "SHA-1",
+          "content": "0746da81d290cf89a64b9659596cc851af34f60a"
+        },
+        {
+          "alg": "SHA-256",
+          "content": "a236f31a7c07e3a1a8e7839ec5c0d47b5cc75709132db50416d5dad320341f12"
+        },
+        {
+          "alg": "SHA-384",
+          "content": "5bc05aa25d620783cdf388779dddb7c4e32ed33b4ced1613d0f5a1415d3517d2534e4c7b9b2a2ec2d183f9b4e7635a2a"
+        },
+        {
+          "alg": "SHA-512",
+          "content": "72954550c5ccb9b656875a2d58d445a444bd5bda21cae84be4a136984125d18aeab1e9acf49b1a3fb0aa546cc22d889fda331c7410e33cfcf743a6634aaa72c9"
+        },
+        {
+          "alg": "SHA3-256",
+          "content": "553b15940861853f84eb5b7185fe6fb2b75cb9ba9d53b658fb3354d0c4b1ef24"
+        },
+        {
+          "alg": "SHA3-512",
+          "content": "9a43505a77949d46d9c9637d1eb9bee28119ac0ba72bc0289c8efc23b1830a4a10934166414e75d4082aee56c14f164aced5570a59bb81e9328970076aa6ef3c"
+        },
+        {
+          "alg": "SHA3-384",
+          "content": "9218a76322d7f349c478e4fe41cfe43fb0a0019a3e45da2423ecbd84cae0f46c8ce77f1c278b2c7a5eb8c0905a51ff21"
+        }
+      ],
+      "licenses": [
+        {
+          "license": {
+            "id": "Apache-2.0"
+          }
+        }
+      ],
+      "purl": "pkg:maven/org.springframework/spring-core@7.0.10?type=jar",
+      "externalReferences": [
+        {
+          "type": "website",
+          "url": "https://github.com/spring-projects/spring-framework"
+        },
+        {
+          "type": "issue-tracker",
+          "url": "https://github.com/spring-projects/spring-framework/issues"
+        },
+        {
+          "type": "vcs",
+          "url": "https://github.com/spring-projects/spring-framework"
+        }
+      ]
+    },
+    {
+      "type": "library",
+      "bom-ref": "241c0c34-817a-4335-b9e0-5890233df396",
+      "group": "org.springframework",
+      "name": "spring-expression",
+      "version": "7.0.10",
+      "description": "Spring Expression Language (SpEL)",
+      "scope": "required",
+      "hashes": [
+        {
+          "alg": "MD5",
+          "content": "0ea71236844f7d2548889556d1b162e6"
+        },
+        {
+          "alg": "SHA-1",
+          "content": "0cd3ae7f5f9e6c6a3ea4b1721f5cfa92949af1bb"
+        },
+        {
+          "alg": "SHA-256",
+          "content": "12067b66548f7613fa8938ca6051a6d1dd8c397bf478e0bb1adb9936358ec81d"
+        },
+        {
+          "alg": "SHA-384",
+          "content": "cb7a462596283b5d3062d57945a650d90b94aa320e291010151c75b589051374d3b2a64de35816821a362b230d514d84"
+        },
+        {
+          "alg": "SHA-512",
+          "content": "c47bbfa124353723f43ac096e09c85d4f608430034d635401f5fcef6ac35b308f2b11a5cfc7843eb16a3cf6204b973e245aa14fb32704c56c16b00dccac3e942"
+        },
+        {
+          "alg": "SHA3-256",
+          "content": "09dd3aa68a9c16f62e9891193cc28fb5117ff737ea577d3dbc7d2c33d6dca230"
+        },
+        {
+          "alg": "SHA3-512",
+          "content": "b31bc9111371ffad4dcc3858da7c8ddebc16ea15e51a604f882a4234e44e5f33b1a945363513f99f2b5f65aa450777727aba4d24da17d258ec72f21904037054"
+        },
+        {
+          "alg": "SHA3-384",
+          "content": "d9ed4c889e934f6a71d54141dcf7b4e15c3e5b656af5bc9182723e68c5019d62a7b8fe33ea3fdba7541ce9227e141933"
+        }
+      ],
+      "licenses": [
+        {
+          "license": {
+            "id": "Apache-2.0"
+          }
+        }
+      ],
+      "purl": "pkg:maven/org.springframework/spring-expression@7.0.10?type=jar",
+      "externalReferences": [
+        {
+          "type": "website",
+          "url": "https://github.com/spring-projects/spring-framework"
+        },
+        {
+          "type": "issue-tracker",
+          "url": "https://github.com/spring-projects/spring-framework/issues"
+        },
+        {
+          "type": "vcs",
+          "url": "https://github.com/spring-projects/spring-framework"
+        }
+      ]
+    },
+    {
+      "type": "library",
+      "bom-ref": "d7a72179-22a8-46d3-ac74-75864434c4d4",
+      "group": "org.springframework",
+      "name": "spring-web",
+      "version": "7.0.10",
+      "description": "Spring Web",
+      "scope": "required",
+      "hashes": [
+        {
+          "alg": "MD5",
+          "content": "b378481a10aad2fed0b11802c87a962c"
+        },
+        {
+          "alg": "SHA-1",
+          "content": "0148e4d1a46b72daabe3e2d227b3e6f1d37e9574"
+        },
+        {
+          "alg": "SHA-256",
+          "content": "76ddb03d236547f6852def8cb303e1cf2cd2c1954dec5bf2abd87d11b89dfee7"
+        },
+        {
+          "alg": "SHA-384",
+          "content": "21dc1ed9c0c85dc7f0b18b06e79c43b7929a4406f8fe711dcbafba337a05181b0fcd88fa6a04f9ce0c54ed9ae5a3c3f2"
+        },
+        {
+          "alg": "SHA-512",
+          "content": "4d05e6945e3a854930cf06392583ae623d49ae0847386d885718305ceaf26b06c49b2ef5b2f9b2feb2d8b0c254c582fb6de0ac5ac8733a459492fa43d5be73c5"
+        },
+        {
+          "alg": "SHA3-256",
+          "content": "bec0a9163f9749409439bd2b992261afba32f5d6e0f1231c561ca708cd365472"
+        },
+        {
+          "alg": "SHA3-512",
+          "content": "72e494c863b30a0cc129d2ddea29c728a9a28445e10f20bac8d9522c3b3e55fbc8d185b0dc993c602d0dc71d15eccecdcb65c6b354caf84e476e583541ac97d8"
+        },
+        {
+          "alg": "SHA3-384",
+          "content": "c66ffce7de6d2d331a2422fcf91f9672710c0680385cd74e7895eab84a0c185c1cd92c7ab3dafcda5cd34ccfe094a95a"
+        }
+      ],
+      "licenses": [
+        {
+          "license": {
+            "id": "Apache-2.0"
+          }
+        }
+      ],
+      "purl": "pkg:maven/org.springframework/spring-web@7.0.10?type=jar",
+      "externalReferences": [
+        {
+          "type": "website",
+          "url": "https://github.com/spring-projects/spring-framework"
+        },
+        {
+          "type": "issue-tracker",
+          "url": "https://github.com/spring-projects/spring-framework/issues"
+        },
+        {
+          "type": "vcs",
+          "url": "https://github.com/spring-projects/spring-framework"
+        }
+      ]
+    },
+    {
+      "type": "library",
+      "bom-ref": "ecd01838-eb3e-48b9-a3e5-8e0b1acbed25",
+      "group": "org.apache.tomcat.embed",
+      "name": "tomcat-embed-core",
+      "version": "11.0.27",
+      "description": "Core Tomcat implementation",
+      "scope": "required",
+      "hashes": [
+        {
+          "alg": "MD5",
+          "content": "b09b9d7fab37407966200c29e4c79468"
+        },
+        {
+          "alg": "SHA-1",
+          "content": "30cc98777f843d290bbca645f15c54864cc64491"
+        },
+        {
+          "alg": "SHA-256",
+          "content": "b71785ff101c0df501064b3e3b8c4a02e4f9cc3047a7fa686c41fc4edc2f0cb4"
+        },
+        {
+          "alg": "SHA-384",
+          "content": "a82d44c54d8590a1e8d1a5ccb4ce9d862f3dcd4666a354d135dca0ca0e384b959ea23f1aad83c8568393356fe5ee4301"
+        },
+        {
+          "alg": "SHA-512",
+          "content": "89cf58c4d201db13b97dde21a76a524b1470cd79e7197a43b1b62d4debf17a9f549d4e33f78501331a216bc223ffa32be3f2e7d0dd2021e5b87c771011a70eba"
+        },
+        {
+          "alg": "SHA3-256",
+          "content": "212fae90bb3fa2d8a16bb6f9a27d8c155c645d4751245ca9d82545fd2645b0a7"
+        },
+        {
+          "alg": "SHA3-512",
+          "content": "e1e7473a902966e8d1638b955dfe57b8d46cc6468ce29d31b430f194916c7b0cb3a1bec5f0be5222667ea64f7238bb794eb79b2a6b2fa6dbd583160de031e939"
+        },
+        {
+          "alg": "SHA3-384",
+          "content": "ef898a1ec2b03737e542fbddbd8d7adbe62c7fd732fe26f82022b7b5081f3cd8dd0ca6f6fe3c33fe254cb77a3bec4a23"
+        }
+      ],
+      "licenses": [
+        {
+          "license": {
+            "id": "Apache-2.0"
+          }
+        }
+      ],
+      "purl": "pkg:maven/org.apache.tomcat.embed/tomcat-embed-core@11.0.27?type=jar",
+      "externalReferences": [
+        {
+          "type": "website",
+          "url": "https://tomcat.apache.org/"
         }
       ]
     },
@@ -385,9 +2308,73 @@
       "dependsOn": []
     },
     {
+      "ref": "04b81e0b-7cbf-4c91-9775-de5da9cc4941",
+      "dependsOn": [
+        "a192877e-6d1b-4dec-a443-514a56aaa6bc",
+        "362c65b0-b3d8-45ea-a915-cb85d67b907c"
+      ]
+    },
+    {
+      "ref": "a17bf751-3f7a-4aee-b9ad-caabcfb5a944",
+      "dependsOn": [
+        "7a7a2078-df3f-4978-910e-940d4018961f",
+        "9e3e217a-8b67-4dae-b007-58e9a844900f"
+      ]
+    },
+    {
+      "ref": "a192877e-6d1b-4dec-a443-514a56aaa6bc",
+      "dependsOn": [
+        "362c65b0-b3d8-45ea-a915-cb85d67b907c"
+      ]
+    },
+    {
+      "ref": "7a7a2078-df3f-4978-910e-940d4018961f",
+      "dependsOn": [
+        "9e3e217a-8b67-4dae-b007-58e9a844900f"
+      ]
+    },
+    {
+      "ref": "a50dd6b7-9b01-4304-9e76-c844698a2fd9",
+      "dependsOn": [
+        "362c65b0-b3d8-45ea-a915-cb85d67b907c"
+      ]
+    },
+    {
+      "ref": "0ea4760d-99e9-408e-9a95-fbd0daef1366",
+      "dependsOn": [
+        "9e3e217a-8b67-4dae-b007-58e9a844900f"
+      ]
+    },
+    {
+      "ref": "9e3e217a-8b67-4dae-b007-58e9a844900f",
+      "dependsOn": []
+    },
+    {
+      "ref": "362c65b0-b3d8-45ea-a915-cb85d67b907c",
+      "dependsOn": []
+    },
+    {
+      "ref": "8222de46-e1f3-4882-b551-0cfc079ae39b",
+      "dependsOn": []
+    },
+    {
+      "ref": "4c4dbade-5739-4137-8ee2-e697fa27decd",
+      "dependsOn": []
+    },
+    {
       "ref": "da1a2242-5b16-4e90-8020-3028d2cf30d0",
       "dependsOn": [
         "3082462a-0479-4460-b35e-44b4ee4da5cc"
+      ]
+    },
+    {
+      "ref": "d16e543b-6c37-4ebf-a011-ce35db47bdbb",
+      "dependsOn": []
+    },
+    {
+      "ref": "ba42a77f-ae10-42c4-a0fc-e9fc7797d20e",
+      "dependsOn": [
+        "04c24c51-54ac-4475-9b76-69edefcf501f"
       ]
     },
     {
@@ -395,7 +2382,45 @@
       "dependsOn": []
     },
     {
+      "ref": "29c39660-5f9a-4e16-bee6-8dea9b75cba1",
+      "dependsOn": []
+    },
+    {
+      "ref": "e7831f91-96d4-49e4-bf15-51e24e09ef3d",
+      "dependsOn": []
+    },
+    {
+      "ref": "643112fb-eea0-46c0-9b60-bc9e80bd5b0c",
+      "dependsOn": []
+    },
+    {
+      "ref": "1b5ae2d2-db0b-4319-9260-5b1f75887646",
+      "dependsOn": []
+    },
+    {
+      "ref": "d262439c-3b1a-4f12-a7ba-89e58f96f377",
+      "dependsOn": [
+        "61f05aa9-10f2-489d-b95f-e037d32cddd2"
+      ]
+    },
+    {
+      "ref": "61167102-d3cc-4222-81c8-3028bd7d421b",
+      "dependsOn": []
+    },
+    {
+      "ref": "62a87121-d182-4b35-8b2b-b4633efca458",
+      "dependsOn": []
+    },
+    {
       "ref": "b1f7226f-761d-4e7f-b614-a971a9b226b4",
+      "dependsOn": []
+    },
+    {
+      "ref": "69b839e1-1994-43b8-b669-200d6f6715a8",
+      "dependsOn": []
+    },
+    {
+      "ref": "61f05aa9-10f2-489d-b95f-e037d32cddd2",
       "dependsOn": []
     },
     {
@@ -403,8 +2428,17 @@
       "dependsOn": []
     },
     {
+      "ref": "96fcdd46-ea19-4f07-b98e-39e9ad9ac293",
+      "dependsOn": []
+    },
+    {
+      "ref": "343d8c24-7f43-41e5-897a-5f6b9c631174",
+      "dependsOn": []
+    },
+    {
       "ref": "12a2bc05-c7de-4d14-9781-47c0b386c760",
       "dependsOn": [
+        "ba42a77f-ae10-42c4-a0fc-e9fc7797d20e",
         "c936cbef-0e0e-4dbd-958f-ebbfe43d945d",
         "b1f7226f-761d-4e7f-b614-a971a9b226b4",
         "04c24c51-54ac-4475-9b76-69edefcf501f",
@@ -412,11 +2446,196 @@
       ]
     },
     {
+      "ref": "1e84a698-a0cb-4870-be88-a233605f4278",
+      "dependsOn": []
+    },
+    {
+      "ref": "c4b148ac-1bfc-4525-82a3-221d431f1f3b",
+      "dependsOn": []
+    },
+    {
+      "ref": "e5c12f08-1a73-4b8e-b644-0ad7768c4230",
+      "dependsOn": [
+        "2bd765b6-805f-4fd4-a48b-b206748495a5"
+      ]
+    },
+    {
+      "ref": "775eebb5-4635-459d-a83d-5fe795a89b34",
+      "dependsOn": [
+        "2bd765b6-805f-4fd4-a48b-b206748495a5"
+      ]
+    },
+    {
+      "ref": "b2d8a59b-a2a1-40ee-9d08-d31d43e79fd6",
+      "dependsOn": [
+        "d7a72179-22a8-46d3-ac74-75864434c4d4"
+      ]
+    },
+    {
+      "ref": "6cc7c617-3cc1-439e-bda7-4b2015fc3b08",
+      "dependsOn": []
+    },
+    {
+      "ref": "2bd765b6-805f-4fd4-a48b-b206748495a5",
+      "dependsOn": []
+    },
+    {
+      "ref": "241c0c34-817a-4335-b9e0-5890233df396",
+      "dependsOn": [
+        "2bd765b6-805f-4fd4-a48b-b206748495a5"
+      ]
+    },
+    {
+      "ref": "d7a72179-22a8-46d3-ac74-75864434c4d4",
+      "dependsOn": [
+        "e5c12f08-1a73-4b8e-b644-0ad7768c4230",
+        "2bd765b6-805f-4fd4-a48b-b206748495a5"
+      ]
+    },
+    {
+      "ref": "ecd01838-eb3e-48b9-a3e5-8e0b1acbed25",
+      "dependsOn": []
+    },
+    {
       "ref": "3470f8c1-f2b8-4b25-bf83-b18749a7c5f8",
       "dependsOn": []
     }
   ],
   "vulnerabilities": [
+    {
+      "id": "CVE-2025-6493",
+      "source": {
+        "name": "NVD",
+        "url": "https://nvd.nist.gov/"
+      },
+      "ratings": [
+        {
+          "source": {
+            "name": "NVD",
+            "url": "https://nvd.nist.gov/"
+          },
+          "score": 5.0,
+          "severity": "medium",
+          "method": "CVSSv2",
+          "vector": "AV:N/AC:L/Au:N/C:N/I:N/A:P"
+        },
+        {
+          "source": {
+            "name": "NVD",
+            "url": "https://nvd.nist.gov/"
+          },
+          "score": 5.3,
+          "severity": "medium",
+          "method": "CVSSv31",
+          "vector": "CVSS:3.1/AV:N/AC:L/PR:N/UI:N/S:U/C:N/I:N/A:L"
+        },
+        {
+          "source": {
+            "name": "NVD",
+            "url": "https://nvd.nist.gov/"
+          },
+          "score": 5.5,
+          "severity": "medium",
+          "vector": "CVSS:4.0/AV:N/AC:L/AT:N/PR:N/UI:N/VC:N/VI:N/VA:L/SC:N/SI:N/SA:N/E:P/CR:X/IR:X/AR:X/MAV:X/MAC:X/MAT:X/MPR:X/MUI:X/MVC:X/MVI:X/MVA:X/MSC:X/MSI:X/MSA:X/S:X/AU:X/R:X/V:X/RE:X/U:X"
+        }
+      ],
+      "cwes": [
+        400,
+        1333
+      ],
+      "description": "A weakness has been identified in CodeMirror up to 5.65.20. Affected is an unknown function of the file mode/markdown/markdown.js of the component Markdown Mode. This manipulation causes inefficient regular expression complexity. It is possible to initiate the attack remotely. The exploit has been made available to the public and could be exploited. Upgrading to version 6.0 is able to address this issue. You should upgrade the affected component. Not all code samples mentioned in the GitHub issue can be found. The repository mentions, that \"CodeMirror 6 exists, and is [...] much more actively maintained.\"",
+      "published": "2025-06-22T22:15:22Z",
+      "updated": "2026-06-17T10:02:00Z",
+      "analysis": {
+        "state": "not_affected",
+        "justification": "code_not_present",
+        "detail": "Not applicable: vulnerable code/feature is not used in this product."
+      },
+      "affects": [
+        {
+          "ref": "d16e543b-6c37-4ebf-a011-ce35db47bdbb"
+        }
+      ]
+    },
+    {
+      "id": "CVE-2026-138148",
+      "source": {
+        "name": "NVD",
+        "url": "https://nvd.nist.gov/"
+      },
+      "ratings": [
+        {
+          "source": {
+            "name": "NVD",
+            "url": "https://nvd.nist.gov/"
+          },
+          "score": 5.3,
+          "severity": "medium",
+          "method": "CVSSv31",
+          "vector": "CVSS:3.1/AV:N/AC:L/PR:N/UI:N/S:U/C:L/I:N/A:N"
+        },
+        {
+          "source": {
+            "name": "NVD",
+            "url": "https://nvd.nist.gov/"
+          },
+          "score": 6.9,
+          "severity": "medium",
+          "vector": "CVSS:4.0/AV:N/AC:L/AT:N/PR:N/UI:N/VC:L/VI:N/VA:N/SC:N/SI:N/SA:N/E:X/CR:X/IR:X/AR:X/MAV:X/MAC:X/MAT:X/MPR:X/MUI:X/MVC:X/MVI:X/MVA:X/MSC:X/MSI:X/MSA:X/S:X/AU:X/R:X/V:X/RE:X/U:X"
+        }
+      ],
+      "cwes": [
+        185
+      ],
+      "description": "picomatch through 4.0.7 contains a glob filter bypass vulnerability because globstar (**) patterns are compiled without the dotAll flag and fail to match line terminators. Attackers who control file, object key or archive entry names containing newline characters can evade ** deny patterns, causing excluded resources to be included and exposed.",
+      "published": "2026-11-28T02:17:34Z",
+      "updated": "2026-11-30T19:17:57Z",
+      "analysis": {
+        "state": "not_affected",
+        "justification": "code_not_present",
+        "detail": "Not applicable. Relates to feature that is not used."
+      },
+      "affects": [
+        {
+          "ref": "c4b148ac-1bfc-4525-82a3-221d431f1f3b"
+        }
+      ]
+    },
+    {
+      "id": "CVE-2026-45819",
+      "source": {
+        "name": "NVD",
+        "url": "https://nvd.nist.gov/"
+      },
+      "ratings": [
+        {
+          "source": {
+            "name": "NVD",
+            "url": "https://nvd.nist.gov/"
+          },
+          "score": 6.6,
+          "severity": "medium",
+          "vector": "CVSS:4.0/AV:N/AC:L/AT:N/PR:N/UI:N/VC:N/VI:N/VA:H/SC:N/SI:N/SA:N/E:U/CR:X/IR:X/AR:X/MAV:X/MAC:X/MAT:X/MPR:X/MUI:X/MVC:X/MVI:X/MVA:X/MSC:X/MSI:X/MSA:X/S:N/AU:Y/R:U/V:D/RE:M/U:Amber"
+        }
+      ],
+      "cwes": [
+        705,
+        755
+      ],
+      "description": "baseline-browser-mapping 2.x before 2.11.0 calls process.exit() instead of throwing on invalid or conflicting input parameters, and can trigger immediate process termination, causing denial of service.",
+      "published": "2026-08-13T12:17:23Z",
+      "updated": "2026-10-23T19:10:00Z",
+      "analysis": {
+        "state": "not_affected",
+        "justification": "code_not_present",
+        "detail": "Not applicable: vulnerable code/feature is not used in this product."
+      },
+      "affects": [
+        {
+          "ref": "3082462a-0479-4460-b35e-44b4ee4da5cc"
+        }
+      ]
+    },
     {
       "id": "GHSA-w5vr-8v7q-w6rv",
       "source": {
@@ -448,6 +2667,42 @@
       "affects": [
         {
           "ref": "3082462a-0479-4460-b35e-44b4ee4da5cc"
+        }
+      ]
+    },
+    {
+      "id": "CVE-2026-73088",
+      "source": {
+        "name": "NVD",
+        "url": "https://nvd.nist.gov/"
+      },
+      "ratings": [
+        {
+          "source": {
+            "name": "NVD",
+            "url": "https://nvd.nist.gov/"
+          },
+          "score": 7.5,
+          "severity": "high",
+          "method": "CVSSv31",
+          "vector": "CVSS:3.1/AV:N/AC:L/PR:N/UI:N/S:U/C:N/I:N/A:H"
+        }
+      ],
+      "cwes": [
+        248,
+        1321
+      ],
+      "description": "Browserslist is a configuration tool for sharing target browsers and Node.js versions between front-end tools. Prior to 4.28.7, normalizeStats() in node.js, reached unconditionally through getStat() and loadStat() on every browserslist() call, processes untrusted browserslist-stats.json, opts.stats, and CLI --stats data with an unguarded for...in loop and plain-object bracket access and assignment, allowing inherited Object.prototype keys including __proto__, toString, valueOf, constructor, hasOwnProperty, and isPrototypeOf to cause an uncaught TypeError or modify the prototype of the returned normalized object. This issue is fixed in version 4.28.7.",
+      "published": "2026-08-11T17:19:16Z",
+      "updated": "2026-09-09T20:44:04Z",
+      "analysis": {
+        "state": "not_affected",
+        "justification": "code_not_present",
+        "detail": "Not applicable: vulnerable code/feature is not used in this product."
+      },
+      "affects": [
+        {
+          "ref": "da1a2242-5b16-4e90-8020-3028d2cf30d0"
         }
       ]
     },
@@ -523,6 +2778,1321 @@
       ]
     },
     {
+      "id": "CVE-2026-133245",
+      "source": {
+        "name": "NVD",
+        "url": "https://nvd.nist.gov/"
+      },
+      "ratings": [
+        {
+          "source": {
+            "name": "NVD",
+            "url": "https://nvd.nist.gov/"
+          },
+          "score": 7.5,
+          "severity": "high",
+          "method": "CVSSv31",
+          "vector": "CVSS:3.1/AV:N/AC:L/PR:N/UI:N/S:U/C:N/I:N/A:H"
+        },
+        {
+          "source": {
+            "name": "NVD",
+            "url": "https://nvd.nist.gov/"
+          },
+          "score": 8.7,
+          "severity": "high",
+          "vector": "CVSS:4.0/AV:N/AC:L/AT:N/PR:N/UI:N/VC:N/VI:N/VA:H/SC:N/SI:N/SA:N/E:X/CR:X/IR:X/AR:X/MAV:X/MAC:X/MAT:X/MPR:X/MUI:X/MVC:X/MVI:X/MVA:X/MSC:X/MSI:X/MSA:X/S:X/AU:X/R:X/V:X/RE:X/U:X"
+        }
+      ],
+      "cwes": [
+        248
+      ],
+      "description": "parse5 7.0.0 before 8.1.1 contains an uncaught exception vulnerability in Preprocessor#_processSurrogate that allows remote attackers to crash applications by supplying two consecutive low surrogates. Attackers can submit input such as U+DC00 U+DC00, which decodes to out-of-range code point 0x110000 and throws a RangeError from parse, parseFragment, or streaming parsers, crashing Node.js processes.",
+      "published": "2026-11-19T16:21:28Z",
+      "updated": "2026-11-24T20:38:28Z",
+      "analysis": {
+        "state": "not_affected",
+        "justification": "code_not_present",
+        "detail": "Not applicable. Relates to feature that is not used."
+      },
+      "affects": [
+        {
+          "ref": "1e84a698-a0cb-4870-be88-a233605f4278"
+        }
+      ]
+    },
+    {
+      "id": "CVE-2026-19880",
+      "source": {
+        "name": "NVD",
+        "url": "https://nvd.nist.gov/"
+      },
+      "ratings": [
+        {
+          "source": {
+            "name": "NVD",
+            "url": "https://nvd.nist.gov/"
+          },
+          "score": 6.3,
+          "severity": "medium",
+          "vector": "CVSS:4.0/AV:N/AC:L/AT:P/PR:N/UI:N/VC:L/VI:L/VA:L/SC:N/SI:N/SA:N/E:X/CR:X/IR:X/AR:X/MAV:X/MAC:X/MAT:X/MPR:X/MUI:X/MVC:X/MVI:X/MVA:X/MSC:X/MSI:X/MSA:X/S:P/AU:N/R:X/V:X/RE:M/U:Green"
+        }
+      ],
+      "cwes": [
+        22
+      ],
+      "description": "Path-traversal vulnerability in QOS.CH Sarl Logback-classic on Java (logback-classic module) allows path-traversal vulnerability. More specifically, an \nMDC-based discriminator value flows unsanitized into a nested \nFileAppender path, letting an attacker who influences that MDC value \n(e.g. via an HTTP header)\n create and append log files outside the intended directory. \n\n\nThis issue affects Logback-classic: from 0.9.14 through 1.6.2.",
+      "published": "2026-08-14T15:17:09Z",
+      "updated": "2026-08-26T16:39:50Z",
+      "analysis": {
+        "state": "not_affected",
+        "justification": "code_not_present",
+        "detail": "Not applicable: vulnerable code/feature is not used in this product."
+      },
+      "affects": [
+        {
+          "ref": "343d8c24-7f43-41e5-897a-5f6b9c631174"
+        }
+      ]
+    },
+    {
+      "id": "CVE-2026-104721",
+      "source": {
+        "name": "NVD",
+        "url": "https://nvd.nist.gov/"
+      },
+      "ratings": [
+        {
+          "source": {
+            "name": "NVD",
+            "url": "https://nvd.nist.gov/"
+          },
+          "score": 6.3,
+          "severity": "medium",
+          "vector": "CVSS:4.0/AV:N/AC:L/AT:P/PR:N/UI:N/VC:L/VI:L/VA:L/SC:N/SI:N/SA:N/E:X/CR:X/IR:X/AR:X/MAV:X/MAC:X/MAT:X/MPR:X/MUI:X/MVC:X/MVI:X/MVA:X/MSC:X/MSI:X/MSA:X/S:P/AU:N/R:X/V:X/RE:M/U:Green"
+        }
+      ],
+      "cwes": [
+        22
+      ],
+      "description": "Path-traversal vulnerability in QOS.CH Sarl Logback-classic on Java (logback-classic module) allows path-traversal vulnerability. More specifically, an \nMDC-based discriminator value flows unsanitized into a nested \nFileAppender path, letting an attacker who influences that MDC value \n(e.g. via an HTTP header)\n create and append log files outside the intended directory. \n\n\nThis issue affects Logback-classic: from 0.9.14 through 1.6.4.  This vulnerability is similar to CVE-2026-19880 but involves other attack techniques.",
+      "published": "2026-10-02T14:17:10Z",
+      "updated": "2026-11-13T17:17:15Z",
+      "analysis": {
+        "state": "not_affected",
+        "justification": "code_not_present",
+        "detail": "Not applicable. Relates to features that are not enabled or not in place."
+      },
+      "affects": [
+        {
+          "ref": "343d8c24-7f43-41e5-897a-5f6b9c631174"
+        },
+        {
+          "ref": "96fcdd46-ea19-4f07-b98e-39e9ad9ac293"
+        }
+      ]
+    },
+    {
+      "id": "CVE-2026-59373",
+      "source": {
+        "name": "NVD",
+        "url": "https://nvd.nist.gov/"
+      },
+      "ratings": [
+        {
+          "source": {
+            "name": "NVD",
+            "url": "https://nvd.nist.gov/"
+          },
+          "score": 5.0,
+          "severity": "medium",
+          "method": "CVSSv31",
+          "vector": "CVSS:3.1/AV:A/AC:H/PR:N/UI:N/S:U/C:L/I:L/A:L"
+        }
+      ],
+      "description": "Spring Boot's Redis auto-configuration does not perform hostname verification when\nestablishing an SSL connection to Redis.",
+      "published": "2026-12-02T08:17:41Z",
+      "updated": "2026-12-02T19:26:40Z",
+      "analysis": {
+        "state": "not_affected",
+        "justification": "code_not_present",
+        "detail": "Not applicable. Relates to features that are not present or not enabled."
+      },
+      "affects": [
+        {
+          "ref": "775eebb5-4635-459d-a83d-5fe795a89b34"
+        }
+      ]
+    },
+    {
+      "id": "CVE-2026-59410",
+      "source": {
+        "name": "NVD",
+        "url": "https://nvd.nist.gov/"
+      },
+      "ratings": [
+        {
+          "source": {
+            "name": "NVD",
+            "url": "https://nvd.nist.gov/"
+          },
+          "score": 6.8,
+          "severity": "medium",
+          "method": "CVSSv31",
+          "vector": "CVSS:3.1/AV:N/AC:H/PR:N/UI:N/S:C/C:H/I:N/A:N"
+        }
+      ],
+      "description": "When an InetAddressFilter is used with the JDK HttpClient factory filtering only applies to the initial request.\nRedirect targets are never filtered and one request to an attacker-supplied URL that answers 302 to an internal address returns the internal response body to the caller.",
+      "published": "2026-12-02T08:17:44Z",
+      "updated": "2026-12-02T19:26:40Z",
+      "analysis": {
+        "state": "not_affected",
+        "justification": "code_not_present",
+        "detail": "Not applicable. Relates to features that are not present or not in use."
+      },
+      "affects": [
+        {
+          "ref": "775eebb5-4635-459d-a83d-5fe795a89b34"
+        }
+      ]
+    },
+    {
+      "id": "CVE-2026-59418",
+      "source": {
+        "name": "NVD",
+        "url": "https://nvd.nist.gov/"
+      },
+      "ratings": [
+        {
+          "source": {
+            "name": "NVD",
+            "url": "https://nvd.nist.gov/"
+          },
+          "score": 5.9,
+          "severity": "medium",
+          "method": "CVSSv31",
+          "vector": "CVSS:3.1/AV:N/AC:H/PR:N/UI:N/S:U/C:N/I:N/A:H"
+        }
+      ],
+      "description": "Spring WebFlux applications that decode a request body as a stream of text lines\nmay be vulnerable to a denial of service attack.\n\n Specifically, an application is vulnerable when all the following conditions are met:\n\n \n The application is using Spring WebFlux on Reactor Netty \n The application decodes request bodies as a stream of String values, for example with bodyToFlux(String.class) \nor a Flux<String> request body \n The application configures a maxInMemorySize codec limit that is lower than the size of buffers\nproduced by the server (8KB by default with HTTP/1.1) \n \n When all conditions are met, an attacker can send crafted requests that exceed the configured limit\nand cause the application to leak pooled memory, eventually leading to a denial of service.\nApplications using the default maxInMemorySize of 256KB with default server settings are not affected.",
+      "published": "2026-12-02T08:17:45Z",
+      "updated": "2026-12-02T19:26:40Z",
+      "analysis": {
+        "state": "not_affected",
+        "justification": "code_not_present",
+        "detail": "Not applicable. Relates to features that are not present or not in use."
+      },
+      "affects": [
+        {
+          "ref": "2bd765b6-805f-4fd4-a48b-b206748495a5"
+        },
+        {
+          "ref": "6cc7c617-3cc1-439e-bda7-4b2015fc3b08"
+        }
+      ]
+    },
+    {
+      "id": "CVE-2026-116830",
+      "source": {
+        "name": "NVD",
+        "url": "https://nvd.nist.gov/"
+      },
+      "ratings": [
+        {
+          "source": {
+            "name": "NVD",
+            "url": "https://nvd.nist.gov/"
+          },
+          "score": 7.5,
+          "severity": "high",
+          "method": "CVSSv31",
+          "vector": "CVSS:3.1/AV:N/AC:L/PR:N/UI:N/S:U/C:N/I:N/A:H"
+        }
+      ],
+      "cwes": [
+        772
+      ],
+      "description": "Missing release of resource after effective lifetime vulnerability in Apache Tomcat's HTTP/2 initial connection handling leads to DoS.\n\n\n\nThis issue affects Apache Tomcat: from 11.0.0-M1 through 11.0.27, from 10.1.0-M1 through 10.1.61, from 9.0.20 through 9.0.123.\n\n\n\nUsers are recommended to upgrade to version 11.0.29, 10.1.62 or 9.0.124, which fix the issue.\nNote: Tomcat 11.0.28 was not released",
+      "published": "2026-11-19T22:17:58Z",
+      "updated": "2026-11-20T19:18:36Z",
+      "analysis": {
+        "state": "not_affected",
+        "justification": "code_not_reachable",
+        "detail": "Not applicable. Tomcat runs in embedded mode and the relevant feature is not active."
+      },
+      "affects": [
+        {
+          "ref": "ecd01838-eb3e-48b9-a3e5-8e0b1acbed25"
+        }
+      ]
+    },
+    {
+      "id": "CVE-2026-59389",
+      "source": {
+        "name": "NVD",
+        "url": "https://nvd.nist.gov/"
+      },
+      "ratings": [
+        {
+          "source": {
+            "name": "NVD",
+            "url": "https://nvd.nist.gov/"
+          },
+          "score": 5.3,
+          "severity": "medium",
+          "method": "CVSSv31",
+          "vector": "CVSS:3.1/AV:N/AC:L/PR:N/UI:N/S:U/C:N/I:L/A:N"
+        }
+      ],
+      "description": "Spring WebFlux applications that parse multipart request are vulnerable to part smuggling when relaying multipart to downstream services.\n\n Specifically, an application is vulnerable when all the following conditions are met:\n\n \n The application is using Spring WebFlux \n The application is receiving multipart requests from untrusted sources \n The application is performing checks against the multipart content \n The application is relaying those multipart requests to downstream services \n \n When all conditions are met, an attacker can send a malicious multipart request that works around application checks\nand triggers unwanted behavior on the downstream service.",
+      "published": "2026-12-02T08:17:42Z",
+      "updated": "2026-12-02T19:26:40Z",
+      "analysis": {
+        "state": "not_affected",
+        "justification": "code_not_present",
+        "detail": "Not applicable. Relates to feature that is not used."
+      },
+      "affects": [
+        {
+          "ref": "d7a72179-22a8-46d3-ac74-75864434c4d4"
+        }
+      ]
+    },
+    {
+      "id": "CVE-2026-59394",
+      "source": {
+        "name": "NVD",
+        "url": "https://nvd.nist.gov/"
+      },
+      "ratings": [
+        {
+          "source": {
+            "name": "NVD",
+            "url": "https://nvd.nist.gov/"
+          },
+          "score": 5.4,
+          "severity": "medium",
+          "method": "CVSSv31",
+          "vector": "CVSS:3.1/AV:N/AC:L/PR:N/UI:R/S:U/C:L/I:L/A:N"
+        }
+      ],
+      "description": "Spring Framework's UrlHandlerFilter can be used to issue redirects that send users\nto an unintended, attacker-chosen location. This is a follow-up to CVE-2026-47883.\n\n An application is affected if it uses UrlHandlerFilter to redirect requests to remove\ntrailing slashes. In that case, a specially crafted request URL can cause the filter to\ngenerate a redirect response that browsers interpret as pointing to a different origin.",
+      "published": "2026-12-02T08:17:43Z",
+      "updated": "2026-12-02T19:26:40Z",
+      "analysis": {
+        "state": "not_affected",
+        "justification": "code_not_present",
+        "detail": "Not applicable. Relates to features that are not present or not in use."
+      },
+      "affects": [
+        {
+          "ref": "d7a72179-22a8-46d3-ac74-75864434c4d4"
+        }
+      ]
+    },
+    {
+      "id": "CVE-2026-59398",
+      "source": {
+        "name": "NVD",
+        "url": "https://nvd.nist.gov/"
+      },
+      "ratings": [
+        {
+          "source": {
+            "name": "NVD",
+            "url": "https://nvd.nist.gov/"
+          },
+          "score": 5.3,
+          "severity": "medium",
+          "method": "CVSSv31",
+          "vector": "CVSS:3.1/AV:N/AC:L/PR:N/UI:N/S:U/C:N/I:N/A:L"
+        }
+      ],
+      "description": "Spring MVC and Spring WebFlux applications that resolve the requested media type from a query parameter\nmay be vulnerable to a denial of service attack.\n\n Specifically, an application is vulnerable when all the following conditions are met:\n\n \n The application is using Spring MVC or Spring WebFlux \n The application enables parameter-based content negotiation (for example, the format query parameter) \n For Spring MVC applications, content negotiation is not restricted to registered extensions only ( useRegisteredExtensionsOnly ) \n \n When all conditions are met, an attacker can send crafted requests that cause the application to consume\nmemory without limit, eventually leading to a denial of service.",
+      "published": "2026-12-02T08:17:43Z",
+      "updated": "2026-12-02T19:26:40Z",
+      "analysis": {
+        "state": "not_affected",
+        "justification": "code_not_present",
+        "detail": "Not applicable. Relates to features that are not present or not in use."
+      },
+      "affects": [
+        {
+          "ref": "d7a72179-22a8-46d3-ac74-75864434c4d4"
+        }
+      ]
+    },
+    {
+      "id": "CVE-2026-59419",
+      "source": {
+        "name": "NVD",
+        "url": "https://nvd.nist.gov/"
+      },
+      "ratings": [
+        {
+          "source": {
+            "name": "NVD",
+            "url": "https://nvd.nist.gov/"
+          },
+          "score": 5.9,
+          "severity": "medium",
+          "method": "CVSSv31",
+          "vector": "CVSS:3.1/AV:N/AC:H/PR:N/UI:N/S:U/C:N/I:N/A:H"
+        }
+      ],
+      "description": "Spring applications that send HTTP client requests with an HTTP method derived from untrusted input\nmay be vulnerable to a denial of service attack.\n\n Specifically, an application is vulnerable when all the following conditions are met:\n\n \n The application is using RestClient , RestTemplate or WebClient with an ObservationRegistry configured\nand Micrometer metrics enabled \n The application uses the default ClientRequestObservationConvention \n The application sends HTTP client requests with an HTTP method chosen by a remote user,\nfor example by forwarding the method of an incoming request to a downstream service \n The configured ClientHttpRequestFactory or ClientHttpConnector accepts non-standard HTTP methods \n \n When all conditions are met, an attacker can send many requests with distinct HTTP methods\nthat each create a new http.client.requests metric, eventually exhausting the application memory.",
+      "published": "2026-12-02T08:17:45Z",
+      "updated": "2026-12-02T19:26:40Z",
+      "analysis": {
+        "state": "not_affected",
+        "justification": "code_not_present",
+        "detail": "Not applicable. Relates to features that are not present or not in use."
+      },
+      "affects": [
+        {
+          "ref": "d7a72179-22a8-46d3-ac74-75864434c4d4"
+        }
+      ]
+    },
+    {
+      "id": "CVE-2026-59429",
+      "source": {
+        "name": "NVD",
+        "url": "https://nvd.nist.gov/"
+      },
+      "ratings": [
+        {
+          "source": {
+            "name": "NVD",
+            "url": "https://nvd.nist.gov/"
+          },
+          "score": 3.7,
+          "severity": "low",
+          "method": "CVSSv31",
+          "vector": "CVSS:3.1/AV:N/AC:H/PR:N/UI:N/S:U/C:N/I:N/A:L"
+        }
+      ],
+      "cwes": [
+        770
+      ],
+      "description": "Applications may be vulnerable to a Regular Expression Denial of Service (ReDoS) attack\nif they use PathPattern with a pattern that contains a {name:regex} variable,\nand that regular expression is prone to excessive backtracking.\n\n This applies to request mappings in Spring MVC and Spring WebFlux applications, as well as\n PathPatternParser being used directly by applications.\n\n When those conditions are met, an attacker can send crafted request paths that consume\nexcessive CPU time during request matching.",
+      "published": "2026-12-02T08:17:46Z",
+      "updated": "2026-12-02T19:26:40Z",
+      "analysis": {
+        "state": "not_affected",
+        "justification": "code_not_present",
+        "detail": "Not applicable. Relates to features that are not present or not in use."
+      },
+      "affects": [
+        {
+          "ref": "d7a72179-22a8-46d3-ac74-75864434c4d4"
+        }
+      ]
+    },
+    {
+      "id": "CVE-2026-59374",
+      "source": {
+        "name": "NVD",
+        "url": "https://nvd.nist.gov/"
+      },
+      "ratings": [
+        {
+          "source": {
+            "name": "NVD",
+            "url": "https://nvd.nist.gov/"
+          },
+          "score": 7.5,
+          "severity": "high",
+          "method": "CVSSv31",
+          "vector": "CVSS:3.1/AV:N/AC:L/PR:N/UI:N/S:U/C:N/I:H/A:N"
+        }
+      ],
+      "description": "Spring Framework applications that use DataBinder 's allowedFields / disallowedFields \nmechanism to restrict which properties may be set through data binding may be vulnerable to\na data binding rules bypass when targeting indexed data types.\n\n Specifically, an application is vulnerable when all the following conditions are met:\n\n \n The application uses Spring's data binding infrastructure to bind user-supplied request parameters onto a target object. \n The application configures an exact disallowedFields pattern (or a restrictive\n allowedFields pattern) to exclude one or more nested, map-keyed, or list-indexed properties\nfrom binding. \n The application does not configure any wildcard disallowedFields pattern, or no stricter allowedFields pattern. \n \n When all conditions are met, an attacker can submit malicious form fields that will write\ndata on fields that are explicitly excluded from data binding by the application configuration.",
+      "published": "2026-12-02T08:17:41Z",
+      "updated": "2026-12-02T19:26:40Z",
+      "analysis": {
+        "state": "not_affected",
+        "justification": "code_not_present",
+        "detail": "Not applicable. Relates to features that are not present or not enabled."
+      },
+      "affects": [
+        {
+          "ref": "e5c12f08-1a73-4b8e-b644-0ad7768c4230"
+        }
+      ]
+    },
+    {
+      "id": "CVE-2026-59413",
+      "source": {
+        "name": "NVD",
+        "url": "https://nvd.nist.gov/"
+      },
+      "ratings": [
+        {
+          "source": {
+            "name": "NVD",
+            "url": "https://nvd.nist.gov/"
+          },
+          "score": 5.3,
+          "severity": "medium",
+          "method": "CVSSv31",
+          "vector": "CVSS:3.1/AV:N/AC:L/PR:N/UI:N/S:U/C:L/I:N/A:N"
+        }
+      ],
+      "description": "When accessing an actuator endpoint over HTTP that includes a @Selector method parameter it possible to set the value using a query parameter rather than the path.\nThis may allow security matching rules to be bypassed.",
+      "published": "2026-12-02T08:17:45Z",
+      "updated": "2026-12-02T19:26:40Z",
+      "analysis": {
+        "state": "not_affected",
+        "justification": "code_not_present",
+        "detail": "Not applicable. Relates to features that are not present or not in use."
+      },
+      "affects": [
+        {
+          "ref": "b2d8a59b-a2a1-40ee-9d08-d31d43e79fd6"
+        }
+      ]
+    },
+    {
+      "id": "CVE-2026-59430",
+      "source": {
+        "name": "NVD",
+        "url": "https://nvd.nist.gov/"
+      },
+      "ratings": [
+        {
+          "source": {
+            "name": "NVD",
+            "url": "https://nvd.nist.gov/"
+          },
+          "score": 5.6,
+          "severity": "medium",
+          "method": "CVSSv31",
+          "vector": "CVSS:3.1/AV:N/AC:H/PR:N/UI:N/S:U/C:L/I:L/A:L"
+        }
+      ],
+      "cwes": [
+        917
+      ],
+      "description": "Applications which accept user-supplied Spring Expression Language (SpEL) expressions\nand evaluate them with a SimpleEvaluationContext may be vulnerable to the invocation of\nconstructors or methods through implicit type conversion, bypassing the restrictions on\nconstructor and method invocations.\n\n Specifically, an application is vulnerable when all the following conditions are met:\n\n \n The application accepts and evaluates untrusted or user-controlled SpEL expressions using\n SimpleEvaluationContext . \n The SimpleEvaluationContext uses its default type converter, or it is configured with a\n TypeConverter or ConversionService that includes the default converters of\n DefaultConversionService — for example, a DefaultConversionService or a\n ConversionService populated via DefaultConversionService.addDefaultConverters() .",
+      "published": "2026-12-02T08:17:46Z",
+      "updated": "2026-12-02T19:26:40Z",
+      "analysis": {
+        "state": "not_affected",
+        "justification": "code_not_present",
+        "detail": "Not applicable. Relates to features that are not present or not in use."
+      },
+      "affects": [
+        {
+          "ref": "241c0c34-817a-4335-b9e0-5890233df396"
+        }
+      ]
+    },
+    {
+      "id": "CVE-2026-103333",
+      "source": {
+        "name": "NVD",
+        "url": "https://nvd.nist.gov/"
+      },
+      "ratings": [
+        {
+          "source": {
+            "name": "NVD",
+            "url": "https://nvd.nist.gov/"
+          },
+          "score": 7.7,
+          "severity": "high",
+          "vector": "CVSS:4.0/AV:N/AC:L/AT:N/PR:N/UI:N/VC:N/VI:N/VA:H/SC:N/SI:N/SA:H/E:U/CR:X/IR:X/AR:X/MAV:X/MAC:X/MAT:X/MPR:X/MUI:X/MVC:X/MVI:X/MVA:X/MSC:X/MSI:X/MSA:X/S:N/AU:Y/R:U/V:D/RE:L/U:Red"
+        }
+      ],
+      "cwes": [
+        20
+      ],
+      "description": "Improper input validation in some SPARQL functions available in Apache Jena ARQ allows users to submit SPARQL queries that cause excessive CPU and/or memory usage.  This may be the result of intentionally malicious inputs in the query itself, or an expression applied over data that has been insufficiently validated/sanitised\n\nUsers are recommended to upgrade to version 6.3.0, which fixes this issue.",
+      "published": "2026-11-24T12:17:13Z",
+      "updated": "2026-12-01T20:17:43Z",
+      "analysis": {
+        "state": "exploitable",
+        "detail": "Exploitable. It is most likely that this vulnerability does not affect most users as it requires test cases to be defined (by an administrator) that would use the RdfUtils processing handler to run SPARQL queries using user-provided, untrusted queries. Nonetheless, users are advised to upgrade to v1.30.7+ which includes the patched Jena library from where the vulnerability originates."
+      },
+      "affects": [
+        {
+          "ref": "d262439c-3b1a-4f12-a7ba-89e58f96f377"
+        }
+      ]
+    },
+    {
+      "id": "CVE-2026-97893",
+      "source": {
+        "name": "NVD",
+        "url": "https://nvd.nist.gov/"
+      },
+      "ratings": [
+        {
+          "source": {
+            "name": "NVD",
+            "url": "https://nvd.nist.gov/"
+          },
+          "score": 7.5,
+          "severity": "high",
+          "method": "CVSSv31",
+          "vector": "CVSS:3.1/AV:N/AC:L/PR:N/UI:N/S:U/C:N/I:N/A:H"
+        },
+        {
+          "source": {
+            "name": "NVD",
+            "url": "https://nvd.nist.gov/"
+          },
+          "score": 6.6,
+          "severity": "medium",
+          "vector": "CVSS:4.0/AV:N/AC:L/AT:N/PR:N/UI:N/VC:N/VI:N/VA:H/SC:N/SI:N/SA:N/E:U/CR:X/IR:X/AR:X/MAV:X/MAC:X/MAT:X/MPR:X/MUI:X/MVC:X/MVI:X/MVA:X/MSC:X/MSI:X/MSA:X/S:N/AU:Y/R:U/V:D/RE:M/U:Red"
+        }
+      ],
+      "cwes": [
+        20
+      ],
+      "description": "A Denial of Service (DoS) vulnerability exists in the ARQ SPARQL Query Optimiser in Apache Jena ARQ prior to version 6.3.0 that allows a SPARQL query to use that cause excessive memory usage.\nUsers are recommended to upgrade to version 6.3.0, which fixes this issue.\n\n\n\n\n\n\nUsers who are unable to upgrade immediately, especially those who operate a public facing SPARQL service/application backed by Apache Jena are recommended to configure the ARQ symbol arq:optPathFlatten=false in their SPARQL execution context which disables the problematic optimisation.",
+      "published": "2026-11-24T11:17:22Z",
+      "updated": "2026-11-30T15:17:31Z",
+      "analysis": {
+        "state": "exploitable",
+        "detail": "Exploitable. It is most likely that this vulnerability does not affect most users as it requires test cases to be defined (by an administrator) that would use the RdfUtils processing handler to run SPARQL queries using user-provided, untrusted queries. Nonetheless, users are advised to upgrade to v1.30.7+ which includes the patched Jena library from where the vulnerability originates."
+      },
+      "affects": [
+        {
+          "ref": "d262439c-3b1a-4f12-a7ba-89e58f96f377"
+        }
+      ]
+    },
+    {
+      "id": "CVE-2026-120502",
+      "source": {
+        "name": "NVD",
+        "url": "https://nvd.nist.gov/"
+      },
+      "ratings": [
+        {
+          "source": {
+            "name": "NVD",
+            "url": "https://nvd.nist.gov/"
+          },
+          "score": 7.5,
+          "severity": "high",
+          "method": "CVSSv31",
+          "vector": "CVSS:3.1/AV:N/AC:L/PR:N/UI:N/S:U/C:N/I:N/A:H"
+        }
+      ],
+      "cwes": [
+        502
+      ],
+      "description": "A vulnerability in Apache Jena can cause excess memory allocation from malicious Thrift data.\n\n\n\nThis issue affects Apache Jena: through 6.2.0.\n\n\n\nUsers are recommended to upgrade to version 6.3.0, which fixes the issue.",
+      "published": "2026-11-24T19:17:51Z",
+      "updated": "2026-11-30T15:17:15Z",
+      "analysis": {
+        "state": "exploitable",
+        "detail": "Exploitable. It is most likely that this vulnerability does not affect most users as it requires test cases to be defined (by an administrator) that would use the RdfUtils processing handler to run SPARQL queries using user-provided, untrusted queries. Nonetheless, users are advised to upgrade to v1.30.7+ which includes the patched Jena library from where the vulnerability originates."
+      },
+      "affects": [
+        {
+          "ref": "d262439c-3b1a-4f12-a7ba-89e58f96f377"
+        }
+      ]
+    },
+    {
+      "id": "CVE-2026-85483",
+      "source": {
+        "name": "NVD",
+        "url": "https://nvd.nist.gov/"
+      },
+      "ratings": [
+        {
+          "source": {
+            "name": "NVD",
+            "url": "https://nvd.nist.gov/"
+          },
+          "score": 6.3,
+          "severity": "medium",
+          "vector": "CVSS:4.0/AV:N/AC:L/AT:P/PR:N/UI:N/VC:L/VI:N/VA:L/SC:N/SI:N/SA:N/E:X/CR:X/IR:X/AR:X/MAV:X/MAC:X/MAT:X/MPR:X/MUI:X/MVC:X/MVI:X/MVA:X/MSC:X/MSI:X/MSA:X/S:X/AU:X/R:X/V:X/RE:X/U:X"
+        }
+      ],
+      "cwes": [
+        393,
+        908
+      ],
+      "description": "Use of uninitialized resource, Return of wrong status code vulnerability in Apache Thrift c_glib bindings.\n\n\n\nThis issue affects Apache Thrift: before 0.25.0.\n\n\n\nUsers are recommended to upgrade to version 0.25.0, which fixes the issue.",
+      "published": "2026-10-02T11:17:35Z",
+      "updated": "2026-10-02T17:17:07Z",
+      "analysis": {
+        "state": "not_affected",
+        "justification": "code_not_reachable",
+        "detail": "Not applicable. Relates to a feature that is not enabled or not exploitable."
+      },
+      "affects": [
+        {
+          "ref": "61f05aa9-10f2-489d-b95f-e037d32cddd2"
+        }
+      ]
+    },
+    {
+      "id": "CVE-2026-94639",
+      "source": {
+        "name": "NVD",
+        "url": "https://nvd.nist.gov/"
+      },
+      "ratings": [
+        {
+          "source": {
+            "name": "NVD",
+            "url": "https://nvd.nist.gov/"
+          },
+          "score": 8.2,
+          "severity": "high",
+          "vector": "CVSS:4.0/AV:N/AC:L/AT:P/PR:N/UI:N/VC:N/VI:N/VA:H/SC:N/SI:N/SA:N/E:X/CR:X/IR:X/AR:X/MAV:X/MAC:X/MAT:X/MPR:X/MUI:X/MVC:X/MVI:X/MVA:X/MSC:X/MSI:X/MSA:X/S:X/AU:X/R:X/V:X/RE:X/U:X"
+        }
+      ],
+      "cwes": [
+        248,
+        755,
+        770
+      ],
+      "description": "improper handling of exceptional conditions, Allocation of resources without limits or throttling, Uncaught exception vulnerability in Apache Thrift Java bindings.\n\n\n\nThis issue affects Apache Thrift: before 0.25.0.\n\n\n\nUsers are recommended to upgrade to version 0.25.0, which fixes the issue.",
+      "published": "2026-10-02T10:17:09Z",
+      "updated": "2026-10-05T17:17:17Z",
+      "analysis": {
+        "state": "not_affected",
+        "justification": "code_not_reachable",
+        "detail": "Not applicable. Relates to a feature that is not enabled or not exploitable."
+      },
+      "affects": [
+        {
+          "ref": "61f05aa9-10f2-489d-b95f-e037d32cddd2"
+        }
+      ]
+    },
+    {
+      "id": "CVE-2026-94651",
+      "source": {
+        "name": "NVD",
+        "url": "https://nvd.nist.gov/"
+      },
+      "ratings": [
+        {
+          "source": {
+            "name": "NVD",
+            "url": "https://nvd.nist.gov/"
+          },
+          "score": 7.5,
+          "severity": "high",
+          "method": "CVSSv31",
+          "vector": "CVSS:3.1/AV:N/AC:L/PR:N/UI:N/S:U/C:N/I:N/A:H"
+        },
+        {
+          "source": {
+            "name": "NVD",
+            "url": "https://nvd.nist.gov/"
+          },
+          "score": 8.2,
+          "severity": "high",
+          "vector": "CVSS:4.0/AV:N/AC:L/AT:P/PR:N/UI:N/VC:N/VI:N/VA:H/SC:N/SI:N/SA:N/E:X/CR:X/IR:X/AR:X/MAV:X/MAC:X/MAT:X/MPR:X/MUI:X/MVC:X/MVI:X/MVA:X/MSC:X/MSI:X/MSA:X/S:X/AU:X/R:X/V:X/RE:X/U:X"
+        }
+      ],
+      "cwes": [
+        755,
+        772
+      ],
+      "description": "improper handling of exceptional conditions, Missing release of resource after effective lifetime vulnerability in Apache Thrift java bindings.\n\n\n\nThis issue affects Apache Thrift: before 0.25.0.\n\n\n\nUsers are recommended to upgrade to version 0.25.0, which fixes the issue.",
+      "published": "2026-10-02T11:17:38Z",
+      "updated": "2026-10-07T23:17:01Z",
+      "analysis": {
+        "state": "not_affected",
+        "justification": "code_not_reachable",
+        "detail": "Not applicable. Relates to a feature that is not enabled or not exploitable."
+      },
+      "affects": [
+        {
+          "ref": "61f05aa9-10f2-489d-b95f-e037d32cddd2"
+        }
+      ]
+    },
+    {
+      "id": "CVE-2026-61373",
+      "source": {
+        "name": "NVD",
+        "url": "https://nvd.nist.gov/"
+      },
+      "ratings": [
+        {
+          "source": {
+            "name": "NVD",
+            "url": "https://nvd.nist.gov/"
+          },
+          "score": 8.7,
+          "severity": "high",
+          "vector": "CVSS:4.0/AV:N/AC:L/AT:N/PR:N/UI:N/VC:N/VI:N/VA:H/SC:N/SI:N/SA:N/E:X/CR:X/IR:X/AR:X/MAV:X/MAC:X/MAT:X/MPR:X/MUI:X/MVC:X/MVI:X/MVA:X/MSC:X/MSI:X/MSA:X/S:X/AU:X/R:X/V:X/RE:X/U:X"
+        }
+      ],
+      "cwes": [
+        770
+      ],
+      "description": "Allocation of Resources Without Limits or Throttling vulnerability in Apache Thrift Java TSaslNonblockingServer.\n\n\n\nThis issue affects Apache Thrift: before 0.25.0.\n\n\n\nUsers are recommended to upgrade to version 0.25.0, which fixes the issue.",
+      "published": "2026-10-02T12:17:20Z",
+      "updated": "2026-10-05T17:17:15Z",
+      "analysis": {
+        "state": "not_affected",
+        "justification": "code_not_present",
+        "detail": "Not applicable. Relates to features that are not present or not in use."
+      },
+      "affects": [
+        {
+          "ref": "61f05aa9-10f2-489d-b95f-e037d32cddd2"
+        }
+      ]
+    },
+    {
+      "id": "CVE-2026-61374",
+      "source": {
+        "name": "NVD",
+        "url": "https://nvd.nist.gov/"
+      },
+      "ratings": [
+        {
+          "source": {
+            "name": "NVD",
+            "url": "https://nvd.nist.gov/"
+          },
+          "score": 7.1,
+          "severity": "high",
+          "vector": "CVSS:4.0/AV:N/AC:L/AT:N/PR:L/UI:N/VC:N/VI:N/VA:H/SC:N/SI:N/SA:N/E:X/CR:X/IR:X/AR:X/MAV:X/MAC:X/MAT:X/MPR:X/MUI:X/MVC:X/MVI:X/MVA:X/MSC:X/MSI:X/MSA:X/S:X/AU:X/R:X/V:X/RE:X/U:X"
+        }
+      ],
+      "cwes": [
+        770
+      ],
+      "description": "Allocation of Resources Without Limits or Throttling vulnerability in Apache Thrift Java bindings.\n\n\n\nThis issue affects Apache Thrift: before 0.25.0.\n\n\n\nUsers are recommended to upgrade to version 0.25.0, which fixes the issue.",
+      "published": "2026-10-02T13:17:52Z",
+      "updated": "2026-10-03T16:16:37Z",
+      "analysis": {
+        "state": "not_affected",
+        "justification": "code_not_present",
+        "detail": "Not applicable. Relates to features that are not present or not in use."
+      },
+      "affects": [
+        {
+          "ref": "61f05aa9-10f2-489d-b95f-e037d32cddd2"
+        }
+      ]
+    },
+    {
+      "id": "CVE-2026-66054",
+      "source": {
+        "name": "NVD",
+        "url": "https://nvd.nist.gov/"
+      },
+      "ratings": [
+        {
+          "source": {
+            "name": "NVD",
+            "url": "https://nvd.nist.gov/"
+          },
+          "score": 6.9,
+          "severity": "medium",
+          "vector": "CVSS:4.0/AV:N/AC:L/AT:N/PR:N/UI:N/VC:N/VI:N/VA:L/SC:N/SI:N/SA:N/E:X/CR:X/IR:X/AR:X/MAV:X/MAC:X/MAT:X/MPR:X/MUI:X/MVC:X/MVI:X/MVA:X/MSC:X/MSI:X/MSA:X/S:X/AU:X/R:X/V:X/RE:X/U:X"
+        }
+      ],
+      "cwes": [
+        409,
+        770
+      ],
+      "description": "Allocation of Resources Without Limits or Throttling, Improper Handling of Highly Compressed Data (Data Amplification) vulnerability in Apache Thrift C++ bindings.\n\n\n\nThis issue affects Apache Thrift: before 0.25.0.\n\n\n\nUsers are recommended to upgrade to version 0.25.0, which fixes the issue.",
+      "published": "2026-10-02T13:17:52Z",
+      "updated": "2026-10-03T16:16:37Z",
+      "analysis": {
+        "state": "not_affected",
+        "justification": "code_not_present",
+        "detail": "Not applicable. Relates to features that are not present or not in use."
+      },
+      "affects": [
+        {
+          "ref": "61f05aa9-10f2-489d-b95f-e037d32cddd2"
+        }
+      ]
+    },
+    {
+      "id": "CVE-2026-66055",
+      "source": {
+        "name": "NVD",
+        "url": "https://nvd.nist.gov/"
+      },
+      "ratings": [
+        {
+          "source": {
+            "name": "NVD",
+            "url": "https://nvd.nist.gov/"
+          },
+          "score": 8.2,
+          "severity": "high",
+          "vector": "CVSS:4.0/AV:N/AC:L/AT:P/PR:N/UI:N/VC:N/VI:N/VA:H/SC:N/SI:N/SA:N/E:X/CR:X/IR:X/AR:X/MAV:X/MAC:X/MAT:X/MPR:X/MUI:X/MVC:X/MVI:X/MVA:X/MSC:X/MSI:X/MSA:X/S:X/AU:X/R:X/V:X/RE:X/U:X"
+        }
+      ],
+      "cwes": [
+        770
+      ],
+      "description": "Allocation of Resources Without Limits or Throttling vulnerability in Apache Thrift C++, Java, Go, netstd, Python and Delphi bindings.\n\n\n\nThis issue affects Apache Thrift: before 0.25.0.\n\n\n\nUsers are recommended to upgrade to version 0.25.0, which fixes the issue.",
+      "published": "2026-10-02T13:17:52Z",
+      "updated": "2026-10-03T16:16:37Z",
+      "analysis": {
+        "state": "not_affected",
+        "justification": "code_not_present",
+        "detail": "Not applicable. Relates to features that are not present or not in use."
+      },
+      "affects": [
+        {
+          "ref": "61f05aa9-10f2-489d-b95f-e037d32cddd2"
+        }
+      ]
+    },
+    {
+      "id": "CVE-2026-82458",
+      "source": {
+        "name": "NVD",
+        "url": "https://nvd.nist.gov/"
+      },
+      "ratings": [
+        {
+          "source": {
+            "name": "NVD",
+            "url": "https://nvd.nist.gov/"
+          },
+          "score": 8.7,
+          "severity": "high",
+          "vector": "CVSS:4.0/AV:N/AC:L/AT:N/PR:N/UI:N/VC:N/VI:N/VA:H/SC:N/SI:N/SA:N/E:X/CR:X/IR:X/AR:X/MAV:X/MAC:X/MAT:X/MPR:X/MUI:X/MVC:X/MVI:X/MVA:X/MSC:X/MSI:X/MSA:X/S:X/AU:X/R:X/V:X/RE:X/U:X"
+        }
+      ],
+      "cwes": [
+        770,
+        789
+      ],
+      "description": "Memory allocation with excessive size value, Allocation of resources without limits or throttling vulnerability in Apache Thrift Go, netstd, OCaml, Erlang, JavaME, Rust, C++, Java, Kotlin and D language bindings.\n\n\n\n\nThis issue affects Apache Thrift: before 0.25.0.\n\n\n\nUsers are recommended to upgrade to version 0.25.0, which fixes the issue.",
+      "published": "2026-10-02T12:17:21Z",
+      "updated": "2026-10-02T18:17:05Z",
+      "analysis": {
+        "state": "not_affected",
+        "justification": "code_not_present",
+        "detail": "Not applicable. Relates to features that are not present or not in use."
+      },
+      "affects": [
+        {
+          "ref": "61f05aa9-10f2-489d-b95f-e037d32cddd2"
+        }
+      ]
+    },
+    {
+      "id": "CVE-2026-85476",
+      "source": {
+        "name": "NVD",
+        "url": "https://nvd.nist.gov/"
+      },
+      "ratings": [
+        {
+          "source": {
+            "name": "NVD",
+            "url": "https://nvd.nist.gov/"
+          },
+          "score": 8.2,
+          "severity": "high",
+          "vector": "CVSS:4.0/AV:N/AC:L/AT:P/PR:N/UI:N/VC:N/VI:N/VA:H/SC:N/SI:N/SA:N/E:X/CR:X/IR:X/AR:X/MAV:X/MAC:X/MAT:X/MPR:X/MUI:X/MVC:X/MVI:X/MVA:X/MSC:X/MSI:X/MSA:X/S:X/AU:X/R:X/V:X/RE:X/U:X"
+        }
+      ],
+      "cwes": [
+        835
+      ],
+      "description": "Loop with unreachable exit condition ('infinite loop') vulnerability in Apache Thrift c_glib bindings.\n\n\n\nThis issue affects Apache Thrift: before 0.25.0.\n\n\n\nUsers are recommended to upgrade to version 0.25.0, which fixes the issue.",
+      "published": "2026-10-02T13:17:59Z",
+      "updated": "2026-10-02T18:17:06Z",
+      "analysis": {
+        "state": "not_affected",
+        "justification": "code_not_present",
+        "detail": "Not applicable. Relates to features that are not present or not in use."
+      },
+      "affects": [
+        {
+          "ref": "61f05aa9-10f2-489d-b95f-e037d32cddd2"
+        }
+      ]
+    },
+    {
+      "id": "CVE-2026-96292",
+      "source": {
+        "name": "NVD",
+        "url": "https://nvd.nist.gov/"
+      },
+      "ratings": [
+        {
+          "source": {
+            "name": "NVD",
+            "url": "https://nvd.nist.gov/"
+          },
+          "score": 8.2,
+          "severity": "high",
+          "vector": "CVSS:4.0/AV:N/AC:L/AT:P/PR:N/UI:N/VC:N/VI:N/VA:H/SC:N/SI:N/SA:N/E:X/CR:X/IR:X/AR:X/MAV:X/MAC:X/MAT:X/MPR:X/MUI:X/MVC:X/MVI:X/MVA:X/MSC:X/MSI:X/MSA:X/S:X/AU:X/R:X/V:X/RE:X/U:X"
+        }
+      ],
+      "cwes": [
+        407,
+        1333
+      ],
+      "description": "Inefficient regular expression complexity, Inefficient Algorithmic Complexity vulnerability in Apache Thrift Lua bindings.\n\n\n\nThis issue affects Apache Thrift: before 0.25.0.\n\n\n\nUsers are recommended to upgrade to version 0.25.0, which fixes the issue.",
+      "published": "2026-10-02T12:17:24Z",
+      "updated": "2026-10-02T18:17:09Z",
+      "analysis": {
+        "state": "not_affected",
+        "justification": "code_not_reachable",
+        "detail": "Not applicable. Relates to a feature that is not enabled or not exploitable."
+      },
+      "affects": [
+        {
+          "ref": "61f05aa9-10f2-489d-b95f-e037d32cddd2"
+        }
+      ]
+    },
+    {
+      "id": "CVE-2026-94657",
+      "source": {
+        "name": "NVD",
+        "url": "https://nvd.nist.gov/"
+      },
+      "ratings": [
+        {
+          "source": {
+            "name": "NVD",
+            "url": "https://nvd.nist.gov/"
+          },
+          "score": 8.2,
+          "severity": "high",
+          "vector": "CVSS:4.0/AV:N/AC:L/AT:P/PR:N/UI:N/VC:N/VI:N/VA:H/SC:N/SI:N/SA:N/E:X/CR:X/IR:X/AR:X/MAV:X/MAC:X/MAT:X/MPR:X/MUI:X/MVC:X/MVI:X/MVA:X/MSC:X/MSI:X/MSA:X/S:X/AU:X/R:X/V:X/RE:X/U:X"
+        }
+      ],
+      "cwes": [
+        770
+      ],
+      "description": "Allocation of resources without limits or throttling vulnerability in Apache Thrift JavaME bindings.\n\n\n\nThis issue affects Apache Thrift: before 0.25.0.\n\n\n\nUsers are recommended to upgrade to version 0.25.0, which fixes the issue.",
+      "published": "2026-10-02T13:18:02Z",
+      "updated": "2026-10-02T18:17:08Z",
+      "analysis": {
+        "state": "not_affected",
+        "justification": "code_not_reachable",
+        "detail": "Not applicable. Relates to a feature that is not enabled or not exploitable."
+      },
+      "affects": [
+        {
+          "ref": "61f05aa9-10f2-489d-b95f-e037d32cddd2"
+        }
+      ]
+    },
+    {
+      "id": "CVE-2026-96286",
+      "source": {
+        "name": "NVD",
+        "url": "https://nvd.nist.gov/"
+      },
+      "ratings": [
+        {
+          "source": {
+            "name": "NVD",
+            "url": "https://nvd.nist.gov/"
+          },
+          "score": 8.2,
+          "severity": "high",
+          "vector": "CVSS:4.0/AV:N/AC:L/AT:P/PR:N/UI:N/VC:N/VI:N/VA:H/SC:N/SI:N/SA:N/E:X/CR:X/IR:X/AR:X/MAV:X/MAC:X/MAT:X/MPR:X/MUI:X/MVC:X/MVI:X/MVA:X/MSC:X/MSI:X/MSA:X/S:X/AU:X/R:X/V:X/RE:X/U:X"
+        }
+      ],
+      "cwes": [
+        248
+      ],
+      "description": "Uncaught exception vulnerability in Apache Thrift Perl bindings.\n\n\n\nThis issue affects Apache Thrift: before 0.25.0.\n\n\n\nUsers are recommended to upgrade to version 0.25.0, which fixes the issue.",
+      "published": "2026-10-02T13:18:05Z",
+      "updated": "2026-10-02T14:30:28Z",
+      "analysis": {
+        "state": "not_affected",
+        "justification": "code_not_reachable",
+        "detail": "Not applicable. Relates to a feature that is not enabled or not exploitable."
+      },
+      "affects": [
+        {
+          "ref": "61f05aa9-10f2-489d-b95f-e037d32cddd2"
+        }
+      ]
+    },
+    {
+      "id": "CVE-2026-113602",
+      "source": {
+        "name": "NVD",
+        "url": "https://nvd.nist.gov/"
+      },
+      "ratings": [
+        {
+          "source": {
+            "name": "NVD",
+            "url": "https://nvd.nist.gov/"
+          },
+          "score": 5.3,
+          "severity": "medium",
+          "method": "CVSSv31",
+          "vector": "CVSS:3.1/AV:N/AC:L/PR:N/UI:N/S:U/C:N/I:L/A:N"
+        },
+        {
+          "source": {
+            "name": "NVD",
+            "url": "https://nvd.nist.gov/"
+          },
+          "score": 6.9,
+          "severity": "medium",
+          "vector": "CVSS:4.0/AV:N/AC:L/AT:N/PR:N/UI:N/VC:N/VI:L/VA:N/SC:N/SI:N/SA:N/E:X/CR:X/IR:X/AR:X/MAV:X/MAC:X/MAT:X/MPR:X/MUI:X/MVC:X/MVI:X/MVA:X/MSC:X/MSI:X/MSA:X/S:X/AU:X/R:X/V:X/RE:X/U:X"
+        }
+      ],
+      "cwes": [
+        147
+      ],
+      "description": "json-smart through 2.6.0 contains an input validation bypass vulnerability that allows attackers to evade strict-mode trailing-data checks by inserting a literal 0x1A character. Attackers can append 0x1A and malformed content to pass JSONValue.parseStrict or isValidJsonStrict validation, creating parser differentials with downstream parsers like Jackson or Gson.",
+      "published": "2026-10-20T16:17:09Z",
+      "updated": "2026-10-20T20:06:37Z",
+      "analysis": {
+        "state": "not_affected",
+        "justification": "code_not_reachable",
+        "detail": "Not applicable. Feature not directly used."
+      },
+      "affects": [
+        {
+          "ref": "61167102-d3cc-4222-81c8-3028bd7d421b"
+        },
+        {
+          "ref": "62a87121-d182-4b35-8b2b-b4633efca458"
+        }
+      ]
+    },
+    {
+      "id": "CVE-2026-92877",
+      "source": {
+        "name": "NVD",
+        "url": "https://nvd.nist.gov/"
+      },
+      "ratings": [
+        {
+          "source": {
+            "name": "NVD",
+            "url": "https://nvd.nist.gov/"
+          },
+          "score": 8.3,
+          "severity": "high",
+          "vector": "CVSS:4.0/AV:N/AC:H/AT:N/PR:N/UI:N/VC:H/VI:N/VA:L/SC:N/SI:N/SA:N/E:X/CR:X/IR:X/AR:X/MAV:X/MAC:X/MAT:X/MPR:X/MUI:X/MVC:X/MVI:X/MVA:X/MSC:X/MSI:X/MSA:X/S:X/AU:X/R:X/V:X/RE:X/U:X"
+        }
+      ],
+      "cwes": [
+        611
+      ],
+      "description": "The JAXB factory methods historically relied solely on `FEATURE_SECURE_PROCESSING` to prevent XML External Entity (XXE) resolution. On JAXP implementations where that feature alone does not block external entity resolution, an attacker who can get untrusted XML unmarshalled through JAXB can read local files via out-of-band XXE.",
+      "published": "2026-10-12T15:17:09Z",
+      "updated": "2026-10-16T18:19:44Z",
+      "analysis": {
+        "state": "not_affected",
+        "justification": "code_not_present",
+        "detail": "Not applicable. Relates to features that are not in use."
+      },
+      "affects": [
+        {
+          "ref": "1b5ae2d2-db0b-4319-9260-5b1f75887646"
+        },
+        {
+          "ref": "643112fb-eea0-46c0-9b60-bc9e80bd5b0c"
+        }
+      ]
+    },
+    {
+      "id": "CVE-2026-49236",
+      "source": {
+        "name": "NVD",
+        "url": "https://nvd.nist.gov/"
+      },
+      "ratings": [
+        {
+          "source": {
+            "name": "NVD",
+            "url": "https://nvd.nist.gov/"
+          },
+          "score": 5.3,
+          "severity": "medium",
+          "method": "CVSSv31",
+          "vector": "CVSS:3.1/AV:N/AC:L/PR:N/UI:N/S:U/C:L/I:N/A:N"
+        }
+      ],
+      "cwes": [
+        918
+      ],
+      "description": "Server-Side Request Forgery (SSRF) vulnerability in Apache XML Graphics Batik. SVG color-profile xml:base bypasses Batik external resource same-origin checks\n\n\n\nThis issue affects Apache XML Graphics Batik: through 1.19.\n\n\n\nUsers are recommended to upgrade to version 1.20, which fixes the issue.",
+      "published": "2026-11-11T14:17:43Z",
+      "updated": "2026-11-17T16:17:51Z",
+      "analysis": {
+        "state": "exploitable",
+        "detail": "Exploitable. Generating PDF reports that include malicious SVG images can lead to the exploit. This is a low severity risk however, given that such images can only be configured by administrators."
+      },
+      "affects": [
+        {
+          "ref": "04b81e0b-7cbf-4c91-9775-de5da9cc4941"
+        },
+        {
+          "ref": "a17bf751-3f7a-4aee-b9ad-caabcfb5a944"
+        }
+      ]
+    },
+    {
+      "id": "CVE-2026-89326",
+      "source": {
+        "name": "NVD",
+        "url": "https://nvd.nist.gov/"
+      },
+      "ratings": [
+        {
+          "source": {
+            "name": "NVD",
+            "url": "https://nvd.nist.gov/"
+          },
+          "score": 5.3,
+          "severity": "medium",
+          "method": "CVSSv31",
+          "vector": "CVSS:3.1/AV:N/AC:L/PR:N/UI:N/S:U/C:L/I:N/A:N"
+        }
+      ],
+      "cwes": [
+        346
+      ],
+      "description": "Origin Validation Error vulnerability in Apache XML Graphics Batik: the external resource same-origin check does not compare the URL protocol\n\n\n\nThis issue affects Apache XML Graphics Batik: through 1.19.\n\n\n\nUsers are recommended to upgrade to version 1.20, which fixes the issue.",
+      "published": "2026-11-11T15:17:25Z",
+      "updated": "2026-11-17T17:18:10Z",
+      "analysis": {
+        "state": "exploitable",
+        "detail": "Exploitable. Generating PDF reports that include malicious SVG images can lead to the exploit. This is a low severity risk however, given that such images can only be configured by administrators."
+      },
+      "affects": [
+        {
+          "ref": "04b81e0b-7cbf-4c91-9775-de5da9cc4941"
+        },
+        {
+          "ref": "a17bf751-3f7a-4aee-b9ad-caabcfb5a944"
+        }
+      ]
+    },
+    {
+      "id": "CVE-2026-90993",
+      "source": {
+        "name": "NVD",
+        "url": "https://nvd.nist.gov/"
+      },
+      "ratings": [
+        {
+          "source": {
+            "name": "NVD",
+            "url": "https://nvd.nist.gov/"
+          },
+          "score": 7.5,
+          "severity": "high",
+          "method": "CVSSv31",
+          "vector": "CVSS:3.1/AV:N/AC:L/PR:N/UI:N/S:U/C:H/I:N/A:N"
+        }
+      ],
+      "cwes": [
+        611
+      ],
+      "description": "XXE vulnerability in Apache XML Graphics Batik.\n\n\n\nThis issue affects Apache XML Graphics Batik: through 1.19.\n\n\n\nUsers are recommended to upgrade to version 1.20, which fixes the issue.",
+      "published": "2026-11-11T11:17:22Z",
+      "updated": "2026-11-17T16:17:55Z",
+      "analysis": {
+        "state": "exploitable",
+        "detail": "Exploitable. Generating PDF reports that include malicious SVG images can lead to the exploit. This is a low severity risk however, given that such images can only be configured by administrators."
+      },
+      "affects": [
+        {
+          "ref": "7a7a2078-df3f-4978-910e-940d4018961f"
+        },
+        {
+          "ref": "a192877e-6d1b-4dec-a443-514a56aaa6bc"
+        }
+      ]
+    },
+    {
+      "id": "CVE-2026-40853",
+      "source": {
+        "name": "NVD",
+        "url": "https://nvd.nist.gov/"
+      },
+      "ratings": [
+        {
+          "source": {
+            "name": "NVD",
+            "url": "https://nvd.nist.gov/"
+          },
+          "score": 5.4,
+          "severity": "medium",
+          "method": "CVSSv31",
+          "vector": "CVSS:3.1/AV:N/AC:L/PR:L/UI:R/S:C/C:L/I:L/A:N"
+        }
+      ],
+      "cwes": [
+        79
+      ],
+      "description": "A Cross-Site Scripting via Unencoded Font Metadata in Apache Batik SVGFont.\n\n\n\nThis issue affects Apache XML Graphics Batik: through 1.19.\n\n\n\nUsers are recommended to upgrade to version 1.20, which fixes the issue.",
+      "published": "2026-11-11T14:17:40Z",
+      "updated": "2026-11-17T16:17:51Z",
+      "analysis": {
+        "state": "exploitable",
+        "detail": "Exploitable. Generating PDF reports that include malicious SVG images can lead to the exploit. This is a low severity risk however, given that such images can only be configured by administrators."
+      },
+      "affects": [
+        {
+          "ref": "0ea4760d-99e9-408e-9a95-fbd0daef1366"
+        },
+        {
+          "ref": "a50dd6b7-9b01-4304-9e76-c844698a2fd9"
+        }
+      ]
+    },
+    {
+      "id": "CVE-2026-44929",
+      "source": {
+        "name": "NVD",
+        "url": "https://nvd.nist.gov/"
+      },
+      "ratings": [
+        {
+          "source": {
+            "name": "NVD",
+            "url": "https://nvd.nist.gov/"
+          },
+          "score": 7.5,
+          "severity": "high",
+          "method": "CVSSv31",
+          "vector": "CVSS:3.1/AV:N/AC:L/PR:N/UI:N/S:U/C:H/I:N/A:N"
+        }
+      ],
+      "cwes": [
+        918
+      ],
+      "description": "Server-Side Request Forgery (SSRF) vulnerability in Apache XML Graphics Batik.\n\n\n\nThis issue affects Apache XML Graphics Batik: through 1.19.\n\n\n\nUsers are recommended to upgrade to version 1.20, which fixes the issue.",
+      "published": "2026-11-11T15:17:23Z",
+      "updated": "2026-11-17T17:18:08Z",
+      "analysis": {
+        "state": "exploitable",
+        "detail": "Exploitable. Generating PDF reports that include malicious SVG images can lead to the exploit. This is a low severity risk however, given that such images can only be configured by administrators."
+      },
+      "affects": [
+        {
+          "ref": "362c65b0-b3d8-45ea-a915-cb85d67b907c"
+        },
+        {
+          "ref": "9e3e217a-8b67-4dae-b007-58e9a844900f"
+        }
+      ]
+    },
+    {
       "id": "ITB-2026-007",
       "source": {
         "name": "ITB",
@@ -570,6 +4140,807 @@
       "advisories": [
         {
           "url": "https://www.itb.ec.europa.eu/release-reports/reports/advisories/ITB-2026-007/ITB-2026-007.json"
+        }
+      ]
+    },
+    {
+      "id": "CVE-2026-106554",
+      "source": {
+        "name": "NVD",
+        "url": "https://nvd.nist.gov/"
+      },
+      "ratings": [
+        {
+          "source": {
+            "name": "NVD",
+            "url": "https://nvd.nist.gov/"
+          },
+          "score": 7.5,
+          "severity": "high",
+          "method": "CVSSv31",
+          "vector": "CVSS:3.1/AV:N/AC:L/PR:N/UI:N/S:U/C:N/I:N/A:H"
+        }
+      ],
+      "cwes": [
+        407
+      ],
+      "description": "One CBOR-parsing issue in jackson-dataformats-binary's CBOR module: an unbounded run of CBOR tags drives quadratic-time TagList growth (CPU/GC-exhaustion DoS, PoC-proven).\n\n\n\nPoC executed against com.fasterxml.jackson.dataformat:jackson-dataformat-cbor:2.18.2; present in current 2.x and 3.x (tools.jackson.dataformat.cbor) HEAD. Distinct from the Avro and Smile/Protobuf advisories for this repo.\n\n\n\nQuadratic CPU/GC DoS from an unbounded chain of CBOR tags (PoC-proven). File: cbor/src/main/java/.../cbor/CBORParser.java (tag handling -> TagList).\n\n\n\nCBOR permits a data item to be preceded by any number of semantic tags. The CBOR parser accumulates them in a TagList whose backing array grows by a fixed increment (+8), not by doubling, and re-scans/copies on each growth. An attacker sends a value preceded by a long run of tag bytes; the fixed-increment growth makes accumulating N tags O(N^2) in time (plus GC pressure), with no cap on the number of stacked tags.\n\n\n\nPoC (executed, JDK 17): feeding a CBOR stream consisting of a long run of tag bytes (e.g. tag 0xC0+) before a trivial value forces quadratic CPU/GC; parse time grows super-linearly with the tag count, pinning a request thread with no configurable limit.\n\n\n\nImpact. Algorithmic-complexity denial of service (CWE-407): a modest input of stacked tags consumes quadratic CPU/GC, pinning a request thread; concurrent requests exhaust the pool.\n\n\n\nFix. Grow TagList by doubling and/or cap the number of stacked tags (StreamReadConstraints-style).",
+      "published": "2026-11-04T16:17:32Z",
+      "updated": "2026-11-12T22:09:39Z",
+      "analysis": {
+        "state": "not_affected",
+        "justification": "code_not_present",
+        "detail": "Not applicable. Relates to features that are not enabled or not in place."
+      },
+      "affects": [
+        {
+          "ref": "e7831f91-96d4-49e4-bf15-51e24e09ef3d"
+        }
+      ]
+    },
+    {
+      "id": "CVE-2026-118042",
+      "source": {
+        "name": "NVD",
+        "url": "https://nvd.nist.gov/"
+      },
+      "ratings": [
+        {
+          "source": {
+            "name": "NVD",
+            "url": "https://nvd.nist.gov/"
+          },
+          "score": 8.7,
+          "severity": "high",
+          "vector": "CVSS:4.0/AV:N/AC:L/AT:N/PR:N/UI:N/VC:N/VI:N/VA:H/SC:N/SI:N/SA:N"
+        }
+      ],
+      "cwes": [
+        407
+      ],
+      "description": "Google Guava - Hash flooding vulnerability in HashBiMap and LinkedHashMultimap\n\nSonatype's research suggests that this CVE's details differ from those defined at NVD. See https://guide.sonatype.com/vulnerability/CVE-2026-118042 for details",
+      "analysis": {
+        "state": "not_affected",
+        "justification": "code_not_present",
+        "detail": "Not applicable. The related feature is not used."
+      },
+      "affects": [
+        {
+          "ref": "29c39660-5f9a-4e16-bee6-8dea9b75cba1"
+        }
+      ]
+    },
+    {
+      "id": "CVE-2026-103606",
+      "source": {
+        "name": "NVD",
+        "url": "https://nvd.nist.gov/"
+      },
+      "ratings": [
+        {
+          "source": {
+            "name": "NVD",
+            "url": "https://nvd.nist.gov/"
+          },
+          "score": 6.3,
+          "severity": "medium",
+          "vector": "CVSS:4.0/AV:N/AC:H/AT:P/PR:N/UI:N/VC:N/VI:L/VA:N/SC:N/SI:N/SA:N"
+        }
+      ],
+      "cwes": [
+        328
+      ],
+      "description": "org.bouncycastle:bcpkix - Use of Weak Hash",
+      "analysis": {
+        "state": "not_affected",
+        "justification": "code_not_present",
+        "detail": "Not applicable. Relates to features that are not enabled or not in place."
+      },
+      "affects": [
+        {
+          "ref": "8222de46-e1f3-4882-b551-0cfc079ae39b"
+        }
+      ]
+    },
+    {
+      "id": "CVE-2026-103610",
+      "source": {
+        "name": "NVD",
+        "url": "https://nvd.nist.gov/"
+      },
+      "ratings": [
+        {
+          "source": {
+            "name": "NVD",
+            "url": "https://nvd.nist.gov/"
+          },
+          "score": 6.9,
+          "severity": "medium",
+          "vector": "CVSS:4.0/AV:N/AC:L/AT:N/PR:N/UI:N/VC:N/VI:N/VA:L/SC:N/SI:N/SA:N"
+        }
+      ],
+      "cwes": [
+        407
+      ],
+      "description": "org.bouncycastle:bcpkix - Inefficient Algorithmic Complexity",
+      "analysis": {
+        "state": "not_affected",
+        "justification": "code_not_present",
+        "detail": "Not applicable. Relates to features that are not enabled or not in place."
+      },
+      "affects": [
+        {
+          "ref": "8222de46-e1f3-4882-b551-0cfc079ae39b"
+        }
+      ]
+    },
+    {
+      "id": "CVE-2026-103615",
+      "source": {
+        "name": "NVD",
+        "url": "https://nvd.nist.gov/"
+      },
+      "ratings": [
+        {
+          "source": {
+            "name": "NVD",
+            "url": "https://nvd.nist.gov/"
+          },
+          "score": 6.3,
+          "severity": "medium",
+          "vector": "CVSS:4.0/AV:N/AC:L/AT:P/PR:N/UI:N/VC:N/VI:L/VA:N/SC:N/SI:N/SA:N"
+        }
+      ],
+      "cwes": [
+        1288
+      ],
+      "description": "org.bouncycastle:bcpkix - Improper Validation of Consistency within Input",
+      "analysis": {
+        "state": "not_affected",
+        "justification": "code_not_present",
+        "detail": "Not applicable. Relates to features that are not enabled or not in place."
+      },
+      "affects": [
+        {
+          "ref": "8222de46-e1f3-4882-b551-0cfc079ae39b"
+        }
+      ]
+    },
+    {
+      "id": "CVE-2026-103617",
+      "source": {
+        "name": "NVD",
+        "url": "https://nvd.nist.gov/"
+      },
+      "ratings": [
+        {
+          "source": {
+            "name": "NVD",
+            "url": "https://nvd.nist.gov/"
+          },
+          "score": 8.2,
+          "severity": "high",
+          "vector": "CVSS:4.0/AV:N/AC:L/AT:P/PR:N/UI:N/VC:N/VI:H/VA:N/SC:N/SI:N/SA:N"
+        }
+      ],
+      "cwes": [
+        299
+      ],
+      "description": "Bouncy Castle - Improper Check for Certificate Revocation",
+      "analysis": {
+        "state": "not_affected",
+        "justification": "code_not_present",
+        "detail": "Not applicable. Relates to features that are not enabled or not in place."
+      },
+      "affects": [
+        {
+          "ref": "4c4dbade-5739-4137-8ee2-e697fa27decd"
+        },
+        {
+          "ref": "8222de46-e1f3-4882-b551-0cfc079ae39b"
+        }
+      ]
+    },
+    {
+      "id": "CVE-2026-103611",
+      "source": {
+        "name": "NVD",
+        "url": "https://nvd.nist.gov/"
+      },
+      "ratings": [
+        {
+          "source": {
+            "name": "NVD",
+            "url": "https://nvd.nist.gov/"
+          },
+          "score": 6.9,
+          "severity": "medium",
+          "vector": "CVSS:4.0/AV:N/AC:L/AT:N/PR:N/UI:N/VC:N/VI:N/VA:L/SC:N/SI:N/SA:N"
+        }
+      ],
+      "cwes": [
+        407
+      ],
+      "description": "org.bouncycastle:bcprov - Inefficient Algorithmic Complexity",
+      "analysis": {
+        "state": "not_affected",
+        "justification": "code_not_present",
+        "detail": "Not applicable. Relates to features that are not enabled or not in place."
+      },
+      "affects": [
+        {
+          "ref": "4c4dbade-5739-4137-8ee2-e697fa27decd"
+        }
+      ]
+    },
+    {
+      "id": "CVE-2026-103612",
+      "source": {
+        "name": "NVD",
+        "url": "https://nvd.nist.gov/"
+      },
+      "ratings": [
+        {
+          "source": {
+            "name": "NVD",
+            "url": "https://nvd.nist.gov/"
+          },
+          "score": 8.2,
+          "severity": "high",
+          "vector": "CVSS:4.0/AV:N/AC:L/AT:P/PR:N/UI:N/VC:N/VI:H/VA:N/SC:N/SI:N/SA:N"
+        }
+      ],
+      "cwes": [
+        347
+      ],
+      "description": "org.bouncycastle:bcprov - Improper Verification of Cryptographic Signature",
+      "analysis": {
+        "state": "not_affected",
+        "justification": "code_not_present",
+        "detail": "Not applicable. Relates to features that are not enabled or not in place."
+      },
+      "affects": [
+        {
+          "ref": "4c4dbade-5739-4137-8ee2-e697fa27decd"
+        }
+      ]
+    },
+    {
+      "id": "CVE-2026-103613",
+      "source": {
+        "name": "NVD",
+        "url": "https://nvd.nist.gov/"
+      },
+      "ratings": [
+        {
+          "source": {
+            "name": "NVD",
+            "url": "https://nvd.nist.gov/"
+          },
+          "score": 6.3,
+          "severity": "medium",
+          "vector": "CVSS:4.0/AV:N/AC:L/AT:P/PR:N/UI:N/VC:N/VI:L/VA:N/SC:N/SI:N/SA:N"
+        }
+      ],
+      "cwes": [
+        459
+      ],
+      "description": "org.bouncycastle:bcprov - Incomplete Cleanup",
+      "analysis": {
+        "state": "not_affected",
+        "justification": "code_not_present",
+        "detail": "Not applicable. Relates to features that are not enabled or not in place."
+      },
+      "affects": [
+        {
+          "ref": "4c4dbade-5739-4137-8ee2-e697fa27decd"
+        }
+      ]
+    },
+    {
+      "id": "CVE-2026-103614",
+      "source": {
+        "name": "NVD",
+        "url": "https://nvd.nist.gov/"
+      },
+      "ratings": [
+        {
+          "source": {
+            "name": "NVD",
+            "url": "https://nvd.nist.gov/"
+          },
+          "score": 8.2,
+          "severity": "high",
+          "vector": "CVSS:4.0/AV:N/AC:H/AT:P/PR:N/UI:N/VC:H/VI:N/VA:N/SC:N/SI:N/SA:N"
+        }
+      ],
+      "cwes": [
+        203
+      ],
+      "description": "org.bouncycastle:bcprov - Observable Discrepancy",
+      "analysis": {
+        "state": "not_affected",
+        "justification": "code_not_present",
+        "detail": "Not applicable. Relates to features that are not enabled or not in place."
+      },
+      "affects": [
+        {
+          "ref": "4c4dbade-5739-4137-8ee2-e697fa27decd"
+        }
+      ]
+    },
+    {
+      "id": "CVE-2026-103616",
+      "source": {
+        "name": "NVD",
+        "url": "https://nvd.nist.gov/"
+      },
+      "ratings": [
+        {
+          "source": {
+            "name": "NVD",
+            "url": "https://nvd.nist.gov/"
+          },
+          "score": 8.2,
+          "severity": "high",
+          "vector": "CVSS:4.0/AV:N/AC:H/AT:P/PR:N/UI:N/VC:H/VI:N/VA:N/SC:N/SI:N/SA:N"
+        }
+      ],
+      "cwes": [
+        203
+      ],
+      "description": "org.bouncycastle:bcprov - Observable Discrepancy",
+      "analysis": {
+        "state": "not_affected",
+        "justification": "code_not_present",
+        "detail": "Not applicable. Relates to features that are not enabled or not in place."
+      },
+      "affects": [
+        {
+          "ref": "4c4dbade-5739-4137-8ee2-e697fa27decd"
+        }
+      ]
+    },
+    {
+      "id": "CVE-2025-57347",
+      "source": {
+        "name": "NVD",
+        "url": "https://nvd.nist.gov/"
+      },
+      "ratings": [
+        {
+          "source": {
+            "name": "NVD",
+            "url": "https://nvd.nist.gov/"
+          },
+          "score": 9.8,
+          "severity": "critical",
+          "method": "CVSSv31",
+          "vector": "CVSS:3.1/AV:N/AC:L/PR:N/UI:N/S:U/C:H/I:H/A:H"
+        }
+      ],
+      "cwes": [
+        1321
+      ],
+      "description": "A vulnerability exists in the 'dagre-d3-es' Node.js package version 7.0.9, specifically within the 'bk' module's addConflict function, which fails to properly sanitize user-supplied input during property assignment operations. This flaw allows attackers to exploit prototype pollution vulnerabilities by injecting malicious input values (e.g., \"__proto__\"), enabling unauthorized modification of the JavaScript Object prototype chain. Successful exploitation could lead to denial of service conditions, unexpected application behavior, or potential execution of arbitrary code in contexts where polluted properties are later accessed or executed. The issue affects versions prior to 7.0.11 and remains unpatched at the time of disclosure.",
+      "published": "2025-09-24T19:15:39Z",
+      "updated": "2026-06-17T09:43:02Z",
+      "analysis": {
+        "state": "not_affected",
+        "justification": "code_not_present",
+        "detail": "Not applicable: vulnerable code/feature is not used in this product."
+      },
+      "affects": [
+        {
+          "ref": "ba42a77f-ae10-42c4-a0fc-e9fc7797d20e"
+        }
+      ]
+    },
+    {
+      "id": "CVE-2026-41238",
+      "source": {
+        "name": "NVD",
+        "url": "https://nvd.nist.gov/"
+      },
+      "ratings": [
+        {
+          "source": {
+            "name": "NVD",
+            "url": "https://nvd.nist.gov/"
+          },
+          "score": 6.9,
+          "severity": "medium",
+          "method": "CVSSv31",
+          "vector": "CVSS:3.1/AV:N/AC:H/PR:N/UI:R/S:C/C:H/I:L/A:N"
+        }
+      ],
+      "cwes": [
+        79,
+        1321
+      ],
+      "description": "DOMPurify is a DOM-only cross-site scripting sanitizer for HTML, MathML, and SVG. Versions 3.0.1 through 3.3.3 are vulnerable to a prototype pollution-based XSS bypass. When an application uses `DOMPurify.sanitize()` with the default configuration (no `CUSTOM_ELEMENT_HANDLING` option), a prior prototype pollution gadget can inject permissive `tagNameCheck` and `attributeNameCheck` regex values into `Object.prototype`, causing DOMPurify to allow arbitrary custom elements with arbitrary attributes — including event handlers — through sanitization. Version 3.4.0 fixes the issue.",
+      "published": "2026-04-23T16:16:26Z",
+      "updated": "2026-10-26T22:10:00Z",
+      "analysis": {
+        "state": "not_affected",
+        "justification": "code_not_reachable",
+        "detail": "Related to a transitive dependency related to markdown processing. Not exploitable. Imported from better-npm-audit .nsprc (npm-advisory match): https://github.com/ISAITB/gitb/raw/refs/tags/1.29.5/gitb-ui/ui/.nsprc [npm advisory id: 1117140]"
+      },
+      "affects": [
+        {
+          "ref": "c936cbef-0e0e-4dbd-958f-ebbfe43d945d"
+        }
+      ]
+    },
+    {
+      "id": "CVE-2026-41239",
+      "source": {
+        "name": "NVD",
+        "url": "https://nvd.nist.gov/"
+      },
+      "ratings": [
+        {
+          "source": {
+            "name": "NVD",
+            "url": "https://nvd.nist.gov/"
+          },
+          "score": 6.8,
+          "severity": "medium",
+          "method": "CVSSv31",
+          "vector": "CVSS:3.1/AV:N/AC:H/PR:N/UI:R/S:U/C:H/I:H/A:N"
+        }
+      ],
+      "cwes": [
+        79,
+        1289
+      ],
+      "description": "DOMPurify is a DOM-only cross-site scripting sanitizer for HTML, MathML, and SVG. Starting in version 1.0.10 and prior to version 3.4.0, `SAFE_FOR_TEMPLATES` strips `{{...}}` expressions from untrusted HTML. This works in string mode but not with `RETURN_DOM` or `RETURN_DOM_FRAGMENT`, allowing XSS via template-evaluating frameworks like Vue 2. Version 3.4.0 patches the issue.",
+      "published": "2026-04-23T16:16:26Z",
+      "updated": "2026-10-26T21:10:00Z",
+      "analysis": {
+        "state": "not_affected",
+        "justification": "code_not_reachable",
+        "detail": "Related to a transitive dependency related to markdown processing. Not exploitable. Imported from better-npm-audit .nsprc (npm-advisory match): https://github.com/ISAITB/gitb/raw/refs/tags/1.29.5/gitb-ui/ui/.nsprc [npm advisory id: 1117139]"
+      },
+      "affects": [
+        {
+          "ref": "c936cbef-0e0e-4dbd-958f-ebbfe43d945d"
+        }
+      ]
+    },
+    {
+      "id": "CVE-2026-41240",
+      "source": {
+        "name": "NVD",
+        "url": "https://nvd.nist.gov/"
+      },
+      "ratings": [
+        {
+          "source": {
+            "name": "NVD",
+            "url": "https://nvd.nist.gov/"
+          },
+          "score": 6.1,
+          "severity": "medium",
+          "method": "CVSSv31",
+          "vector": "CVSS:3.1/AV:N/AC:L/PR:N/UI:R/S:C/C:L/I:L/A:N"
+        },
+        {
+          "source": {
+            "name": "NVD",
+            "url": "https://nvd.nist.gov/"
+          },
+          "score": 6.0,
+          "severity": "medium",
+          "vector": "CVSS:4.0/AV:N/AC:L/AT:P/PR:N/UI:P/VC:N/VI:H/VA:N/SC:N/SI:N/SA:N/E:X/CR:X/IR:X/AR:X/MAV:X/MAC:X/MAT:X/MPR:X/MUI:X/MVC:X/MVI:X/MVA:X/MSC:X/MSI:X/MSA:X/S:X/AU:X/R:X/V:X/RE:X/U:X"
+        }
+      ],
+      "cwes": [
+        79,
+        183
+      ],
+      "description": "DOMPurify is a DOM-only cross-site scripting sanitizer for HTML, MathML, and SVG. Versions prior to 3.4.0 have an inconsistency between FORBID_TAGS and FORBID_ATTR handling when function-based ADD_TAGS is used. Commit c361baa added an early exit for FORBID_ATTR at line 1214. The same fix was not applied to FORBID_TAGS. At line 1118-1123, when EXTRA_ELEMENT_HANDLING.tagCheck returns true, the short-circuit evaluation skips the FORBID_TAGS check entirely. This allows forbidden elements to survive sanitization with their attributes intact. Version 3.4.0 patches the issue.",
+      "published": "2026-04-23T16:16:26Z",
+      "updated": "2026-10-26T21:10:00Z",
+      "analysis": {
+        "state": "not_affected",
+        "justification": "code_not_reachable",
+        "detail": "Related to a transitive dependency related to markdown processing. Not exploitable. Imported from better-npm-audit .nsprc (npm-advisory match): https://github.com/ISAITB/gitb/raw/refs/tags/1.29.5/gitb-ui/ui/.nsprc [npm advisory id: 1117138]"
+      },
+      "affects": [
+        {
+          "ref": "c936cbef-0e0e-4dbd-958f-ebbfe43d945d"
+        }
+      ]
+    },
+    {
+      "id": "CVE-2026-49459",
+      "source": {
+        "name": "NVD",
+        "url": "https://nvd.nist.gov/"
+      },
+      "ratings": [
+        {
+          "source": {
+            "name": "NVD",
+            "url": "https://nvd.nist.gov/"
+          },
+          "score": 6.1,
+          "severity": "medium",
+          "method": "CVSSv31",
+          "vector": "CVSS:3.1/AV:N/AC:L/PR:N/UI:R/S:C/C:L/I:L/A:N"
+        }
+      ],
+      "cwes": [
+        79,
+        693,
+        1321
+      ],
+      "description": "DOMPurify is a DOM-only cross-site scripting sanitizer for HTML, MathML, and SVG. Prior to 3.4.6, DOMPurify.sanitize(root, { IN_PLACE: true }) could preserve event-handler attributes on an attacker-controlled <form> root when a descendant name clobbered properties checked by _isClobbered, because _forceRemove no-opped on the parent-less root and _sanitizeAttributes returned early. This issue is fixed in version 3.4.6.",
+      "published": "2026-07-14T21:17:01Z",
+      "updated": "2026-10-24T21:10:00Z",
+      "analysis": {
+        "state": "not_affected",
+        "justification": "code_not_present",
+        "detail": "Not applicable: vulnerable code/feature is not used in this product."
+      },
+      "affects": [
+        {
+          "ref": "c936cbef-0e0e-4dbd-958f-ebbfe43d945d"
+        }
+      ]
+    },
+    {
+      "id": "CVE-2026-49978",
+      "source": {
+        "name": "NVD",
+        "url": "https://nvd.nist.gov/"
+      },
+      "ratings": [
+        {
+          "source": {
+            "name": "NVD",
+            "url": "https://nvd.nist.gov/"
+          },
+          "score": 6.1,
+          "severity": "medium",
+          "method": "CVSSv31",
+          "vector": "CVSS:3.1/AV:N/AC:L/PR:N/UI:R/S:C/C:L/I:L/A:N"
+        },
+        {
+          "source": {
+            "name": "NVD",
+            "url": "https://nvd.nist.gov/"
+          },
+          "score": 6.3,
+          "severity": "medium",
+          "vector": "CVSS:4.0/AV:N/AC:L/AT:N/PR:N/UI:A/VC:N/VI:N/VA:N/SC:H/SI:H/SA:N/E:X/CR:X/IR:X/AR:X/MAV:X/MAC:X/MAT:X/MPR:X/MUI:X/MVC:X/MVI:X/MVA:X/MSC:X/MSI:X/MSA:X/S:X/AU:X/R:X/V:X/RE:X/U:X"
+        }
+      ],
+      "cwes": [
+        79
+      ],
+      "description": "DOMPurify is a DOM-only cross-site scripting sanitizer for HTML, MathML, and SVG. Prior to 3.4.7, DOMPurify IN_PLACE sanitization could skip shadow contents attached to an element inside <template>.content, allowing attacker-controlled markup such as event handlers, JavaScript URLs, or scripts to survive and execute when an application cloned and inserted the sanitized template. This issue is fixed in version 3.4.7.",
+      "published": "2026-07-14T21:17:02Z",
+      "updated": "2026-10-24T21:10:00Z",
+      "analysis": {
+        "state": "not_affected",
+        "justification": "code_not_present",
+        "detail": "Not applicable: vulnerable code/feature is not used in this product."
+      },
+      "affects": [
+        {
+          "ref": "c936cbef-0e0e-4dbd-958f-ebbfe43d945d"
+        }
+      ]
+    },
+    {
+      "id": "CVE-2026-65901",
+      "source": {
+        "name": "NVD",
+        "url": "https://nvd.nist.gov/"
+      },
+      "ratings": [
+        {
+          "source": {
+            "name": "NVD",
+            "url": "https://nvd.nist.gov/"
+          },
+          "score": 6.1,
+          "severity": "medium",
+          "method": "CVSSv31",
+          "vector": "CVSS:3.1/AV:N/AC:L/PR:N/UI:R/S:C/C:L/I:L/A:N"
+        },
+        {
+          "source": {
+            "name": "NVD",
+            "url": "https://nvd.nist.gov/"
+          },
+          "score": 5.1,
+          "severity": "medium",
+          "vector": "CVSS:4.0/AV:N/AC:L/AT:N/PR:N/UI:A/VC:N/VI:N/VA:N/SC:L/SI:L/SA:N/E:X/CR:X/IR:X/AR:X/MAV:X/MAC:X/MAT:X/MPR:X/MUI:X/MVC:X/MVI:X/MVA:X/MSC:X/MSI:X/MSA:X/S:X/AU:X/R:X/V:X/RE:X/U:X"
+        }
+      ],
+      "cwes": [
+        79
+      ],
+      "description": "DOMPurify through 3.4.6 contains a cross-site scripting vulnerability in IN_PLACE mode that trusts attacker-controlled nodeName on live non-form nodes. Attackers can supply hostile live DOM objects with real script children whose observable nodeName is clobbered to appear as allowed elements, causing scripts to execute when the sanitized tree is inserted into a live document.",
+      "published": "2026-07-23T14:18:05Z",
+      "updated": "2026-10-24T13:10:00Z",
+      "analysis": {
+        "state": "not_affected",
+        "justification": "code_not_present",
+        "detail": "Not applicable: vulnerable code/feature is not used in this product."
+      },
+      "affects": [
+        {
+          "ref": "c936cbef-0e0e-4dbd-958f-ebbfe43d945d"
+        }
+      ]
+    },
+    {
+      "id": "CVE-2026-65902",
+      "source": {
+        "name": "NVD",
+        "url": "https://nvd.nist.gov/"
+      },
+      "ratings": [
+        {
+          "source": {
+            "name": "NVD",
+            "url": "https://nvd.nist.gov/"
+          },
+          "score": 6.1,
+          "severity": "medium",
+          "method": "CVSSv31",
+          "vector": "CVSS:3.1/AV:N/AC:L/PR:N/UI:R/S:C/C:L/I:L/A:N"
+        },
+        {
+          "source": {
+            "name": "NVD",
+            "url": "https://nvd.nist.gov/"
+          },
+          "score": 5.3,
+          "severity": "medium",
+          "vector": "CVSS:4.0/AV:N/AC:L/AT:N/PR:N/UI:P/VC:L/VI:L/VA:N/SC:L/SI:L/SA:N/E:X/CR:X/IR:X/AR:X/MAV:X/MAC:X/MAT:X/MPR:X/MUI:X/MVC:X/MVI:X/MVA:X/MSC:X/MSI:X/MSA:X/S:X/AU:X/R:X/V:X/RE:X/U:X"
+        }
+      ],
+      "cwes": [
+        501
+      ],
+      "description": "DOMPurify before 3.4.7 passes direct references to the module-level DEFAULT_ALLOWED_TAGS and DEFAULT_ALLOWED_ATTR sets to the uponSanitizeElement and uponSanitizeAttribute hooks via data.allowedTags / data.allowedAttributes when sanitize is called without an explicit cfg.ALLOWED_TAGS / cfg.ALLOWED_ATTR array. A hook that mutates these fields permanently widens the default allow-lists for the lifetime of the DOMPurify instance, so all subsequent default-config sanitize calls inherit the widened defaults and attacker payloads using the poisoned tag/attribute name survive sanitization. removeAllHooks(), clearConfig(), and passing a fresh cfg do not recover the state; only constructing a new DOMPurify instance does.",
+      "published": "2026-07-23T14:18:05Z",
+      "updated": "2026-10-29T21:17:29Z",
+      "analysis": {
+        "state": "not_affected",
+        "justification": "code_not_present",
+        "detail": "Not applicable: vulnerable code/feature is not used in this product."
+      },
+      "affects": [
+        {
+          "ref": "c936cbef-0e0e-4dbd-958f-ebbfe43d945d"
+        }
+      ]
+    },
+    {
+      "id": "CVE-2026-65914",
+      "source": {
+        "name": "NVD",
+        "url": "https://nvd.nist.gov/"
+      },
+      "ratings": [
+        {
+          "source": {
+            "name": "NVD",
+            "url": "https://nvd.nist.gov/"
+          },
+          "score": 6.1,
+          "severity": "medium",
+          "method": "CVSSv31",
+          "vector": "CVSS:3.1/AV:N/AC:L/PR:N/UI:R/S:C/C:L/I:L/A:N"
+        },
+        {
+          "source": {
+            "name": "NVD",
+            "url": "https://nvd.nist.gov/"
+          },
+          "score": 5.3,
+          "severity": "medium",
+          "vector": "CVSS:4.0/AV:N/AC:L/AT:N/PR:N/UI:P/VC:N/VI:N/VA:N/SC:L/SI:L/SA:N/E:X/CR:X/IR:X/AR:X/MAV:X/MAC:X/MAT:X/MPR:X/MUI:X/MVC:X/MVI:X/MVA:X/MSC:X/MSI:X/MSA:X/S:X/AU:X/R:X/V:X/RE:X/U:X"
+        }
+      ],
+      "cwes": [
+        79
+      ],
+      "description": "DOMPurify before 3.3.2 contains a mutation-XSS vulnerability when sanitized HTML is reinserted into special parsing contexts using innerHTML with wrappers like script, xmp, iframe, noembed, noframes, or noscript. Attackers can craft payloads with closing sequences that break out of the wrapper context during reparsing, reactivating dangerous markup with event handlers to execute JavaScript.",
+      "published": "2026-07-23T14:18:07Z",
+      "updated": "2026-10-24T13:10:00Z",
+      "analysis": {
+        "state": "not_affected",
+        "justification": "code_not_present",
+        "detail": "Not applicable: vulnerable code/feature is not used in this product."
+      },
+      "affects": [
+        {
+          "ref": "c936cbef-0e0e-4dbd-958f-ebbfe43d945d"
+        }
+      ]
+    },
+    {
+      "id": "CVE-2026-75838",
+      "source": {
+        "name": "NVD",
+        "url": "https://nvd.nist.gov/"
+      },
+      "ratings": [
+        {
+          "source": {
+            "name": "NVD",
+            "url": "https://nvd.nist.gov/"
+          },
+          "score": 5.1,
+          "severity": "medium",
+          "vector": "CVSS:4.0/AV:N/AC:L/AT:N/PR:L/UI:P/VC:N/VI:N/VA:N/SC:L/SI:L/SA:N/E:X/CR:X/IR:X/AR:X/MAV:X/MAC:X/MAT:X/MPR:X/MUI:X/MVC:X/MVI:X/MVA:X/MSC:X/MSI:X/MSA:X/S:X/AU:X/R:X/V:X/RE:X/U:X"
+        }
+      ],
+      "cwes": [
+        79
+      ],
+      "description": "DOMPurify before 3.4.13 contains a cross-site scripting vulnerability in IN_PLACE sanitization where element-removal hooks fail to neutralize detached subtrees. Attackers can supply HTML with event handlers on descendant elements that execute after sanitization completes, even though the returned root appears clean.",
+      "published": "2026-08-18T12:19:34Z",
+      "updated": "2026-10-22T22:10:00Z",
+      "analysis": {
+        "state": "not_affected",
+        "justification": "code_not_present",
+        "detail": "Not applicable: vulnerable code/feature is not used in this product."
+      },
+      "affects": [
+        {
+          "ref": "c936cbef-0e0e-4dbd-958f-ebbfe43d945d"
+        }
+      ]
+    },
+    {
+      "id": "CVE-2025-15599",
+      "source": {
+        "name": "NVD",
+        "url": "https://nvd.nist.gov/"
+      },
+      "ratings": [
+        {
+          "source": {
+            "name": "NVD",
+            "url": "https://nvd.nist.gov/"
+          },
+          "score": 6.1,
+          "severity": "medium",
+          "method": "CVSSv31",
+          "vector": "CVSS:3.1/AV:N/AC:L/PR:N/UI:R/S:C/C:L/I:L/A:N"
+        },
+        {
+          "source": {
+            "name": "NVD",
+            "url": "https://nvd.nist.gov/"
+          },
+          "score": 5.1,
+          "severity": "medium",
+          "vector": "CVSS:4.0/AV:N/AC:L/AT:N/PR:N/UI:A/VC:N/VI:N/VA:N/SC:L/SI:L/SA:N/E:X/CR:X/IR:X/AR:X/MAV:X/MAC:X/MAT:X/MPR:X/MUI:X/MVC:X/MVI:X/MVA:X/MSC:X/MSI:X/MSA:X/S:X/AU:X/R:X/V:X/RE:X/U:X"
+        }
+      ],
+      "cwes": [
+        79
+      ],
+      "description": "DOMPurify 3.1.3 through 3.2.6 and 2.5.3 through 2.5.8 contain a cross-site scripting vulnerability that allows attackers to bypass attribute sanitization by exploiting missing textarea rawtext element validation in the SAFE_FOR_XML regex. Attackers can include closing rawtext tags like </textarea> in attribute values to break out of rawtext contexts and execute JavaScript when sanitized output is placed inside rawtext elements. The 3.x branch was fixed in 3.2.7; the 2.x branch was never patched.",
+      "published": "2026-03-03T18:16:23Z",
+      "updated": "2026-10-08T16:16:50Z",
+      "analysis": {
+        "state": "not_affected",
+        "justification": "code_not_reachable",
+        "detail": "Dompurify is defined as a dependency of mermaid, a dependency of mermaid which is in turn an optional dependency of ngx-markdown. Mermaid is never used but also there is never any processing or untrusted markdown. Imported from better-npm-audit .nsprc (npm-advisory match): https://github.com/ISAITB/gitb/raw/refs/tags/1.29.5/gitb-ui/ui/.nsprc [npm advisory id: 1113981]"
+      },
+      "affects": [
+        {
+          "ref": "c936cbef-0e0e-4dbd-958f-ebbfe43d945d"
         }
       ]
     },
@@ -1289,6 +5660,50 @@
       ]
     },
     {
+      "id": "CVE-2026-109345",
+      "source": {
+        "name": "NVD",
+        "url": "https://nvd.nist.gov/"
+      },
+      "ratings": [
+        {
+          "source": {
+            "name": "NVD",
+            "url": "https://nvd.nist.gov/"
+          },
+          "score": 6.1,
+          "severity": "medium",
+          "method": "CVSSv31",
+          "vector": "CVSS:3.1/AV:N/AC:L/PR:N/UI:R/S:C/C:L/I:L/A:N"
+        },
+        {
+          "source": {
+            "name": "NVD",
+            "url": "https://nvd.nist.gov/"
+          },
+          "score": 5.1,
+          "severity": "medium",
+          "vector": "CVSS:4.0/AV:N/AC:L/AT:N/PR:N/UI:A/VC:N/VI:N/VA:N/SC:L/SI:L/SA:N/E:X/CR:X/IR:X/AR:X/MAV:X/MAC:X/MAT:X/MPR:X/MUI:X/MVC:X/MVI:X/MVA:X/MSC:X/MSI:X/MSA:X/S:X/AU:X/R:X/V:X/RE:X/U:X"
+        }
+      ],
+      "cwes": [
+        79
+      ],
+      "description": "DOMPurify before 3.4.16 contains a cross-site scripting vulnerability that allows attackers to bypass sanitization because IN_PLACE mode returns a force-removed style element whose text content still carries markup. Attackers can supply a style element containing a closing style tag and an img onerror payload, which executes script when the application serializes and re-parses the returned node.",
+      "published": "2026-10-12T17:17:31Z",
+      "updated": "2026-10-16T17:27:24Z",
+      "analysis": {
+        "state": "not_affected",
+        "justification": "code_not_present",
+        "detail": "Affects a transitive dependency that is non-exploitable in this case."
+      },
+      "affects": [
+        {
+          "ref": "c936cbef-0e0e-4dbd-958f-ebbfe43d945d"
+        }
+      ]
+    },
+    {
       "id": "GHSA-c6gr-qvv4-5v3f",
       "source": {
         "name": "GITHUB",
@@ -1357,6 +5772,128 @@
       ]
     },
     {
+      "id": "CVE-2026-116802",
+      "source": {
+        "name": "NVD",
+        "url": "https://nvd.nist.gov/"
+      },
+      "ratings": [
+        {
+          "source": {
+            "name": "NVD",
+            "url": "https://nvd.nist.gov/"
+          },
+          "score": 6.1,
+          "severity": "medium",
+          "method": "CVSSv31",
+          "vector": "CVSS:3.1/AV:N/AC:L/PR:N/UI:R/S:C/C:L/I:L/A:N"
+        },
+        {
+          "source": {
+            "name": "NVD",
+            "url": "https://nvd.nist.gov/"
+          },
+          "score": 5.1,
+          "severity": "medium",
+          "vector": "CVSS:4.0/AV:N/AC:L/AT:N/PR:N/UI:A/VC:N/VI:N/VA:N/SC:L/SI:L/SA:N/E:X/CR:X/IR:X/AR:X/MAV:X/MAC:X/MAT:X/MPR:X/MUI:X/MVC:X/MVI:X/MVA:X/MSC:X/MSI:X/MSA:X/S:X/AU:X/R:X/V:X/RE:X/U:X"
+        }
+      ],
+      "cwes": [
+        79
+      ],
+      "description": "DOMPurify before 3.4.17 contains a cross-site scripting vulnerability that allows attackers to bypass the SMIL attributeName=href guard when PARSER_MEDIA_TYPE is application/xhtml+xml, because transformCaseFunc does not lowercase attribute names. Attackers can submit SVG with an animate or set element using attributeName=\"href\" and a javascript: entry in values to execute script when users click the sanitized link.",
+      "published": "2026-10-27T00:17:11Z",
+      "updated": "2026-11-05T17:17:44Z",
+      "analysis": {
+        "state": "not_affected",
+        "justification": "code_not_reachable",
+        "detail": "Non-applicable. This relates to a transitive dependency used only when rendering markdown files which however are only defined internally."
+      },
+      "affects": [
+        {
+          "ref": "c936cbef-0e0e-4dbd-958f-ebbfe43d945d"
+        }
+      ]
+    },
+    {
+      "id": "CVE-2026-116803",
+      "source": {
+        "name": "NVD",
+        "url": "https://nvd.nist.gov/"
+      },
+      "ratings": [
+        {
+          "source": {
+            "name": "NVD",
+            "url": "https://nvd.nist.gov/"
+          },
+          "score": 6.1,
+          "severity": "medium",
+          "method": "CVSSv31",
+          "vector": "CVSS:3.1/AV:N/AC:L/PR:N/UI:R/S:C/C:L/I:L/A:N"
+        },
+        {
+          "source": {
+            "name": "NVD",
+            "url": "https://nvd.nist.gov/"
+          },
+          "score": 5.1,
+          "severity": "medium",
+          "vector": "CVSS:4.0/AV:N/AC:L/AT:N/PR:N/UI:A/VC:N/VI:N/VA:N/SC:L/SI:L/SA:N/E:X/CR:X/IR:X/AR:X/MAV:X/MAC:X/MAT:X/MPR:X/MUI:X/MVC:X/MVI:X/MVA:X/MSC:X/MSI:X/MSA:X/S:X/AU:X/R:X/V:X/RE:X/U:X"
+        }
+      ],
+      "cwes": [
+        79
+      ],
+      "description": "DOMPurify before 3.4.17 contains a cross-site scripting vulnerability that allows attackers to keep event handlers armed when an IN_PLACE hook removes a parent or sibling node. Attacker markup in detached subtrees is never walked or neutralized, so handlers like img onerror fire after sanitize() returns, causing DOM XSS.",
+      "published": "2026-10-27T00:17:11Z",
+      "updated": "2026-10-31T03:17:17Z",
+      "analysis": {
+        "state": "not_affected",
+        "justification": "code_not_reachable",
+        "detail": "Not applicable as this is a transitive dependency only used for internally controlled markdown rendering."
+      },
+      "affects": [
+        {
+          "ref": "c936cbef-0e0e-4dbd-958f-ebbfe43d945d"
+        }
+      ]
+    },
+    {
+      "id": "CVE-2026-103923",
+      "source": {
+        "name": "NVD",
+        "url": "https://nvd.nist.gov/"
+      },
+      "ratings": [
+        {
+          "source": {
+            "name": "NVD",
+            "url": "https://nvd.nist.gov/"
+          },
+          "score": 2.1,
+          "severity": "low",
+          "vector": "CVSS:4.0/AV:N/AC:L/AT:P/PR:N/UI:A/VC:N/VI:N/VA:N/SC:L/SI:L/SA:N/E:X/CR:X/IR:X/AR:X/MAV:X/MAC:X/MAT:X/MPR:X/MUI:X/MVC:X/MVI:X/MVA:X/MSC:X/MSI:X/MSA:X/S:X/AU:X/R:X/V:X/RE:X/U:X"
+        }
+      ],
+      "cwes": [
+        807
+      ],
+      "description": "KaTeX is a fast, easy-to-use JavaScript library for TeX math rendering on the web. From 0.11.0 until 0.18.2, KaTeX uses ordinary JavaScript property access for the renderer options object, the trust setting, default and processor setting metadata, and namespace lookup and group restoration, allowing inherited properties to be treated as explicitly supplied values. When Object.prototype is already polluted or an attacker controls the options object's prototype, attacker-controlled mathematical expressions can use an inherited trust value to enable trusted rendering and produce links capable of user-interaction cross-site scripting or loading attacker-selected external resources in a consuming application that inserts unsanitized KaTeX output into a page. KaTeX does not itself create the prototype pollution, and rendering an expression alone does not execute script. This issue is fixed in version 0.18.2.",
+      "published": "2026-10-01T18:17:13Z",
+      "updated": "2026-10-06T02:17:02Z",
+      "analysis": {
+        "state": "not_affected",
+        "justification": "code_not_reachable",
+        "detail": "Relates to a transitive dependency used when rendering pre-configured markdown content in the gitb-ui health dashboard checks. In this context this is non-exploitable."
+      },
+      "affects": [
+        {
+          "ref": "b1f7226f-761d-4e7f-b614-a971a9b226b4"
+        }
+      ]
+    },
+    {
       "id": "GHSA-238p-pmpm-9mq7",
       "source": {
         "name": "GITHUB",
@@ -1387,6 +5924,154 @@
       "affects": [
         {
           "ref": "b1f7226f-761d-4e7f-b614-a971a9b226b4"
+        }
+      ]
+    },
+    {
+      "id": "CVE-2026-124683",
+      "source": {
+        "name": "NVD",
+        "url": "https://nvd.nist.gov/"
+      },
+      "ratings": [
+        {
+          "source": {
+            "name": "NVD",
+            "url": "https://nvd.nist.gov/"
+          },
+          "score": 8.7,
+          "severity": "high",
+          "vector": "CVSS:4.0/AV:N/AC:L/AT:N/PR:N/UI:N/VC:N/VI:N/VA:H/SC:N/SI:N/SA:N/E:X/CR:X/IR:X/AR:X/MAV:X/MAC:X/MAT:X/MPR:X/MUI:X/MVC:X/MVI:X/MVA:X/MSC:X/MSI:X/MSA:X/S:X/AU:X/R:X/V:X/RE:X/U:X"
+        }
+      ],
+      "cwes": [
+        407
+      ],
+      "description": "Eclipse Langium versions 3.2.0 through 4.4.0 contain an inefficient algorithmic complexity issue (CWE-407) in the opt-in IndentationAwareTokenBuilder and IndentationAwareLexer. When producing DEDENT tokens, the token builder recomputes line numbers by re-scanning the entire preceding document text. A document whose indentation changes on most lines then takes quadratic time to tokenize. Because tokenization is synchronous, a crafted document of a few hundred kilobytes can block the Node.js event loop for tens of seconds. That causes a DoS for every user served by the same process. Languages built with the DefaultLexer and DefaultTokenBuilder are unaffected.",
+      "published": "2026-11-09T17:17:27Z",
+      "updated": "2026-11-12T18:44:06Z",
+      "analysis": {
+        "state": "not_affected",
+        "justification": "code_not_present",
+        "detail": "Not applicable. Relates to feature that is not used."
+      },
+      "affects": [
+        {
+          "ref": "69b839e1-1994-43b8-b669-200d6f6715a8"
+        }
+      ]
+    },
+    {
+      "id": "CVE-2026-2950",
+      "source": {
+        "name": "NVD",
+        "url": "https://nvd.nist.gov/"
+      },
+      "ratings": [
+        {
+          "source": {
+            "name": "NVD",
+            "url": "https://nvd.nist.gov/"
+          },
+          "score": 6.5,
+          "severity": "medium",
+          "method": "CVSSv31",
+          "vector": "CVSS:3.1/AV:N/AC:L/PR:N/UI:N/S:U/C:N/I:L/A:L"
+        }
+      ],
+      "cwes": [
+        1321
+      ],
+      "description": "The _.unset and _.omit functions in Lodash are vulnerable to prototype pollution. The fix for CVE-2025-13465 only guards against string key members, so an attacker can bypass the check by passing array-wrapped path segments. This allows deletion of properties from built-in prototypes such as Object.prototype, Number.prototype, and String.prototype. The issue permits deletion of prototype properties but does not allow overwriting their original behavior. The issue is patched from 4.18.0 to 4.18.1 depending on the package: lodash, lodash-es, and lodash-amd in 4.18.1, and the standalone lodash.unset and lodash.omit packages in 4.18.0.",
+      "published": "2026-03-31T20:16:26Z",
+      "updated": "2026-11-13T19:15:14Z",
+      "analysis": {
+        "state": "not_affected",
+        "justification": "code_not_reachable",
+        "detail": "Lodash is only used in development tooling and as a transitive dependency of mermaid which is not vulnerable in this context. Imported from better-npm-audit .nsprc (npm-advisory match): https://github.com/ISAITB/gitb/raw/refs/tags/1.29.5/gitb-ui/ui/.nsprc [npm advisory id: 1115809]"
+      },
+      "affects": [
+        {
+          "ref": "04c24c51-54ac-4475-9b76-69edefcf501f"
+        }
+      ]
+    },
+    {
+      "id": "CVE-2026-4800",
+      "source": {
+        "name": "NVD",
+        "url": "https://nvd.nist.gov/"
+      },
+      "ratings": [
+        {
+          "source": {
+            "name": "NVD",
+            "url": "https://nvd.nist.gov/"
+          },
+          "score": 8.1,
+          "severity": "high",
+          "method": "CVSSv31",
+          "vector": "CVSS:3.1/AV:N/AC:H/PR:N/UI:N/S:U/C:H/I:H/A:H"
+        }
+      ],
+      "cwes": [
+        94
+      ],
+      "description": "The fix for CVE-2021-23337 added validation for the variable option in _.template but did not apply the same validation to options.imports key names, and both paths flow into the same Function() constructor sink. When an application passes untrusted input as options.imports key names, an attacker can inject default-parameter expressions that execute arbitrary code at template compilation time. Additionally, _.template uses assignInWith to merge imports, which enumerates inherited properties via for..in, so if Object.prototype has been polluted by another vector the polluted keys are copied into the imports object and passed to Function(). The issue is fixed in 4.18.1 for lodash, lodash-es, lodash-amd, and lodash.template. As a workaround, do not pass untrusted input as key names in options.imports; use only developer-controlled, static key names.",
+      "published": "2026-03-31T20:16:29Z",
+      "updated": "2026-10-15T07:18:00Z",
+      "analysis": {
+        "state": "not_affected",
+        "justification": "code_not_reachable",
+        "detail": "Lodash is only used in development tooling and as a transitive dependency of mermaid which is not vulnerable in this context. Imported from better-npm-audit .nsprc (npm-advisory match): https://github.com/ISAITB/gitb/raw/refs/tags/1.29.5/gitb-ui/ui/.nsprc [npm advisory id: 1115805]"
+      },
+      "affects": [
+        {
+          "ref": "04c24c51-54ac-4475-9b76-69edefcf501f"
+        }
+      ]
+    },
+    {
+      "id": "CVE-2025-13465",
+      "source": {
+        "name": "NVD",
+        "url": "https://nvd.nist.gov/"
+      },
+      "ratings": [
+        {
+          "source": {
+            "name": "NVD",
+            "url": "https://nvd.nist.gov/"
+          },
+          "score": 5.3,
+          "severity": "medium",
+          "method": "CVSSv31",
+          "vector": "CVSS:3.1/AV:N/AC:L/PR:N/UI:N/S:U/C:N/I:L/A:N"
+        },
+        {
+          "source": {
+            "name": "NVD",
+            "url": "https://nvd.nist.gov/"
+          },
+          "score": 6.9,
+          "severity": "medium",
+          "vector": "CVSS:4.0/AV:N/AC:L/AT:N/PR:N/UI:N/VC:N/VI:L/VA:L/SC:H/SI:H/SA:H/E:P/CR:X/IR:X/AR:X/MAV:X/MAC:X/MAT:X/MPR:X/MUI:X/MVC:X/MVI:X/MVA:X/MSC:X/MSI:X/MSA:X/S:X/AU:X/R:X/V:X/RE:X/U:X"
+        }
+      ],
+      "cwes": [
+        1321
+      ],
+      "description": "The _.unset and _.omit functions in Lodash are vulnerable to prototype pollution. An attacker can pass crafted paths which cause Lodash to delete methods from global prototypes. The issue permits deletion of properties but does not allow overwriting their original behavior. The issue is patched from 4.17.23 to 4.18.0 depending on the package: lodash, lodash-es, and lodash-amd in 4.17.23, and the standalone lodash.unset and lodash.omit packages in 4.18.0.",
+      "published": "2026-01-21T20:16:05Z",
+      "updated": "2026-10-15T07:17:53Z",
+      "analysis": {
+        "state": "not_affected",
+        "justification": "code_not_reachable",
+        "detail": "Lodash is only used in development tooling and as a transitive dependency of mermaid which is not vulnerable in this context. Imported from better-npm-audit .nsprc (npm-advisory match): https://github.com/ISAITB/gitb/raw/refs/tags/1.29.5/gitb-ui/ui/.nsprc [npm advisory id: 1115809]"
+      },
+      "affects": [
+        {
+          "ref": "04c24c51-54ac-4475-9b76-69edefcf501f"
         }
       ]
     },
@@ -1505,6 +6190,51 @@
       ]
     },
     {
+      "id": "CVE-2026-41907",
+      "source": {
+        "name": "NVD",
+        "url": "https://nvd.nist.gov/"
+      },
+      "ratings": [
+        {
+          "source": {
+            "name": "NVD",
+            "url": "https://nvd.nist.gov/"
+          },
+          "score": 7.5,
+          "severity": "high",
+          "method": "CVSSv31",
+          "vector": "CVSS:3.1/AV:N/AC:L/PR:N/UI:N/S:U/C:N/I:H/A:N"
+        },
+        {
+          "source": {
+            "name": "NVD",
+            "url": "https://nvd.nist.gov/"
+          },
+          "score": 8.1,
+          "severity": "high",
+          "vector": "CVSS:4.0/AV:N/AC:L/AT:N/PR:N/UI:N/VC:H/VI:H/VA:H/SC:N/SI:N/SA:N/E:U/CR:X/IR:X/AR:X/MAV:X/MAC:X/MAT:X/MPR:X/MUI:X/MVC:X/MVI:X/MVA:X/MSC:X/MSI:X/MSA:X/S:X/AU:X/R:X/V:X/RE:X/U:X"
+        }
+      ],
+      "cwes": [
+        787,
+        823
+      ],
+      "description": "uuid is for the creation of RFC9562 (formerly RFC4122) UUIDs. Prior to 14.0.0, v3, v5, and v6 accept external output buffers but do not reject out-of-range writes (small buf or large offset). This allows silent partial writes into caller-provided buffers. This vulnerability is fixed in 14.0.0.",
+      "published": "2026-04-24T19:17:14Z",
+      "updated": "2026-10-26T21:10:00Z",
+      "analysis": {
+        "state": "not_affected",
+        "justification": "code_not_reachable",
+        "detail": "Non-exploitable vulnerability from transitive dependency. Imported from better-npm-audit .nsprc (npm-advisory match): https://github.com/ISAITB/gitb/raw/refs/tags/1.29.5/gitb-ui/ui/.nsprc [npm advisory id: 1119441]"
+      },
+      "affects": [
+        {
+          "ref": "3470f8c1-f2b8-4b25-bf83-b18749a7c5f8"
+        }
+      ]
+    },
+    {
       "id": "GHSA-w5hq-g745-h8pq",
       "source": {
         "name": "GITHUB",
@@ -1546,6 +6276,300 @@
       "affects": [
         {
           "ref": "3470f8c1-f2b8-4b25-bf83-b18749a7c5f8"
+        }
+      ]
+    },
+    {
+      "id": "CVE-2026-41148",
+      "source": {
+        "name": "NVD",
+        "url": "https://nvd.nist.gov/"
+      },
+      "ratings": [
+        {
+          "source": {
+            "name": "NVD",
+            "url": "https://nvd.nist.gov/"
+          },
+          "score": 5.3,
+          "severity": "medium",
+          "vector": "CVSS:4.0/AV:N/AC:L/AT:N/PR:N/UI:P/VC:N/VI:L/VA:N/SC:L/SI:L/SA:L/E:X/CR:X/IR:X/AR:X/MAV:X/MAC:X/MAT:X/MPR:X/MUI:X/MVC:X/MVI:X/MVA:X/MSC:X/MSI:X/MSA:X/S:X/AU:X/R:X/V:X/RE:X/U:X"
+        }
+      ],
+      "cwes": [
+        94
+      ],
+      "description": "Mermaid is a JavaScript tool that uses Markdown-inspired text to create and modify diagrams and charts. Versions 10.9.5 and prior, in addition to 11.0.0-alpha.1 through 11.12.0 are vulnerable to CSS injection through improper sanitization. The state diagram (and any other diagram type that routes user-controlled style strings through the createCssStyles parser) captures classDef values using an unrestricted regex that matches everything up to a newline. That value then flows unsanitized through addStyleClass() into createCssStyles() and is assigned to style.innerHTML, so a closing brace (}) in the value terminates the generated CSS selector and turns everything after it into a new CSS rule on the page. This enables page defacement, user tracking via url() callbacks, and DOM attribute exfiltration. This issue has been fixed in versions 10.9.6 and 11.15.0. If developers are unable to immediately upgrade, they can work around this issue by setting \"securityLevel\": \"sandbox\", which prevents the issue by rendering the mermaid diagram in a sandboxed <iframe>.",
+      "published": "2026-05-22T23:16:53Z",
+      "updated": "2026-07-23T11:10:00Z",
+      "analysis": {
+        "state": "not_affected",
+        "justification": "code_not_reachable",
+        "detail": "Non-exploitable vulnerability from transitive dependency. Imported from better-npm-audit .nsprc (npm-advisory match): https://github.com/ISAITB/gitb/raw/refs/tags/1.29.5/gitb-ui/ui/.nsprc [npm advisory id: 1120140]"
+      },
+      "affects": [
+        {
+          "ref": "12a2bc05-c7de-4d14-9781-47c0b386c760"
+        }
+      ]
+    },
+    {
+      "id": "CVE-2026-41149",
+      "source": {
+        "name": "NVD",
+        "url": "https://nvd.nist.gov/"
+      },
+      "ratings": [
+        {
+          "source": {
+            "name": "NVD",
+            "url": "https://nvd.nist.gov/"
+          },
+          "score": 5.3,
+          "severity": "medium",
+          "vector": "CVSS:4.0/AV:N/AC:L/AT:N/PR:N/UI:P/VC:N/VI:L/VA:N/SC:L/SI:L/SA:L/E:X/CR:X/IR:X/AR:X/MAV:X/MAC:X/MAT:X/MPR:X/MUI:X/MVC:X/MVI:X/MVA:X/MSC:X/MSI:X/MSA:X/S:X/AU:X/R:X/V:X/RE:X/U:X"
+        }
+      ],
+      "cwes": [
+        94
+      ],
+      "description": "Mermaid is a JavaScript tool that uses Markdown-inspired text to create and modify diagrams and charts. Versions 10.9.5 and earlier, as well as 11.0.0-alpha.1 through 11.14.0, are vulnerable to HTML injection under the default configuration. Specifically, the classDef directive in Mermaid state diagrams permits DOM injection that escapes the SVG context. However, <script> tags are stripped, which prevents cross-site scripting (XSS). This issue has been fixed in versions 10.9.6 and 11.15.0. If developers are unable to immediately upgrade, they can work around this issue by setting \"securityLevel\": \"sandbox\", which prevents the issue by rendering the mermaid diagram in a sandboxed <iframe>.",
+      "published": "2026-05-22T23:16:53Z",
+      "updated": "2026-07-23T11:10:00Z",
+      "analysis": {
+        "state": "not_affected",
+        "justification": "code_not_reachable",
+        "detail": "Non-exploitable vulnerability from transitive dependency. Imported from better-npm-audit .nsprc (npm-advisory match): https://github.com/ISAITB/gitb/raw/refs/tags/1.29.5/gitb-ui/ui/.nsprc [npm advisory id: 1120138]"
+      },
+      "affects": [
+        {
+          "ref": "12a2bc05-c7de-4d14-9781-47c0b386c760"
+        }
+      ]
+    },
+    {
+      "id": "CVE-2026-41150",
+      "source": {
+        "name": "NVD",
+        "url": "https://nvd.nist.gov/"
+      },
+      "ratings": [
+        {
+          "source": {
+            "name": "NVD",
+            "url": "https://nvd.nist.gov/"
+          },
+          "score": 5.3,
+          "severity": "medium",
+          "method": "CVSSv31",
+          "vector": "CVSS:3.1/AV:N/AC:L/PR:N/UI:N/S:U/C:N/I:N/A:L"
+        },
+        {
+          "source": {
+            "name": "NVD",
+            "url": "https://nvd.nist.gov/"
+          },
+          "score": 5.3,
+          "severity": "medium",
+          "vector": "CVSS:4.0/AV:N/AC:L/AT:N/PR:N/UI:P/VC:N/VI:N/VA:L/SC:N/SI:N/SA:L/E:X/CR:X/IR:X/AR:X/MAV:X/MAC:X/MAT:X/MPR:X/MUI:X/MVC:X/MVI:X/MVA:X/MSC:X/MSI:X/MSA:X/S:X/AU:X/R:X/V:X/RE:X/U:X"
+        }
+      ],
+      "cwes": [
+        835
+      ],
+      "description": "Mermaid is a JavaScript tool that uses Markdown-inspired text to create and modify diagrams and charts. Prior to 10.9.6 and 11.15.0, there is a denial-of-service attack when rendering gantt charts, if they use the excludes attribute to exclude all dates. mermaid.parse is unaffected, unless you then call the ganttDb.getTasks() (which is called when rendering a diagram). This vulnerability is fixed in 10.9.6 and 11.15.0.",
+      "published": "2026-05-29T15:16:22Z",
+      "updated": "2026-07-21T12:10:00Z",
+      "analysis": {
+        "state": "not_affected",
+        "justification": "code_not_reachable",
+        "detail": "Non-exploitable vulnerability from transitive dependency. Imported from better-npm-audit .nsprc (npm-advisory match): https://github.com/ISAITB/gitb/raw/refs/tags/1.29.5/gitb-ui/ui/.nsprc [npm advisory id: 1120326]"
+      },
+      "affects": [
+        {
+          "ref": "12a2bc05-c7de-4d14-9781-47c0b386c760"
+        }
+      ]
+    },
+    {
+      "id": "CVE-2026-41159",
+      "source": {
+        "name": "NVD",
+        "url": "https://nvd.nist.gov/"
+      },
+      "ratings": [
+        {
+          "source": {
+            "name": "NVD",
+            "url": "https://nvd.nist.gov/"
+          },
+          "score": 5.3,
+          "severity": "medium",
+          "method": "CVSSv31",
+          "vector": "CVSS:3.1/AV:N/AC:L/PR:N/UI:N/S:U/C:N/I:N/A:L"
+        },
+        {
+          "source": {
+            "name": "NVD",
+            "url": "https://nvd.nist.gov/"
+          },
+          "score": 5.3,
+          "severity": "medium",
+          "vector": "CVSS:4.0/AV:N/AC:L/AT:N/PR:N/UI:P/VC:N/VI:L/VA:N/SC:L/SI:L/SA:L/E:X/CR:X/IR:X/AR:X/MAV:X/MAC:X/MAT:X/MPR:X/MUI:X/MVC:X/MVI:X/MVA:X/MSC:X/MSI:X/MSA:X/S:X/AU:X/R:X/V:X/RE:X/U:X"
+        }
+      ],
+      "cwes": [
+        94
+      ],
+      "description": "Mermaid is a JavaScript tool that uses Markdown-inspired text to create and modify diagrams and charts. Prior to 10.9.6 and 11.15.0,  Mermaid's default configuration allows injecting CSS that applies outside of the Mermaid diagram via the fontFamily, themeCSS, and altFontFamily configuration options. The injected CSS exploits stylis's & (scope reference) handling. :not(&) escapes the #mermaid-xxx automatic scoping, applying styles to all page elements. Global at-rules (@font-face, @keyframes, @counter-style) are also injectable as stylis hoists them to top level. This allows page defacement and DOM attribute exfiltration via CSS :has() selectors. This vulnerability is fixed in 10.9.6 and 11.15.0.",
+      "published": "2026-05-29T15:16:22Z",
+      "updated": "2026-07-21T12:10:00Z",
+      "analysis": {
+        "state": "not_affected",
+        "justification": "code_not_present",
+        "detail": "Not applicable: vulnerable code/feature is not used in this product."
+      },
+      "affects": [
+        {
+          "ref": "12a2bc05-c7de-4d14-9781-47c0b386c760"
+        }
+      ]
+    },
+    {
+      "id": "CVE-2026-71436",
+      "source": {
+        "name": "NVD",
+        "url": "https://nvd.nist.gov/"
+      },
+      "ratings": [
+        {
+          "source": {
+            "name": "NVD",
+            "url": "https://nvd.nist.gov/"
+          },
+          "score": 5.3,
+          "severity": "medium",
+          "vector": "CVSS:4.0/AV:N/AC:L/AT:N/PR:N/UI:P/VC:N/VI:N/VA:L/SC:N/SI:N/SA:L/E:X/CR:X/IR:X/AR:X/MAV:X/MAC:X/MAT:X/MPR:X/MUI:X/MVC:X/MVI:X/MVA:X/MSC:X/MSI:X/MSA:X/S:X/AU:X/R:X/V:X/RE:X/U:X"
+        }
+      ],
+      "cwes": [
+        835,
+        1325
+      ],
+      "description": "Mermaid is a JavaScript tool that uses Markdown-inspired text to create and modify diagrams and charts. From version 10.6.0 until 10.9.8 and 11.16.1, Mermaid XY Charts are vulnerable to an infinite loop denial of service in the setXAxisRangeData function when configuring an X-Axis with invalid parameters. Because each loop iteration appends an element to an array, this generally causes a RangeError to appear after a few seconds, but it may instead cause the page or JavaScript process to crash from memory exhaustion, depending on the environment. This issue is fixed in versions 10.9.8 and 11.16.1.",
+      "published": "2026-08-06T22:18:30Z",
+      "updated": "2026-10-24T15:10:00Z",
+      "analysis": {
+        "state": "not_affected",
+        "justification": "code_not_present",
+        "detail": "Not applicable: vulnerable code/feature is not used in this product."
+      },
+      "affects": [
+        {
+          "ref": "12a2bc05-c7de-4d14-9781-47c0b386c760"
+        }
+      ]
+    },
+    {
+      "id": "CVE-2026-71437",
+      "source": {
+        "name": "NVD",
+        "url": "https://nvd.nist.gov/"
+      },
+      "ratings": [
+        {
+          "source": {
+            "name": "NVD",
+            "url": "https://nvd.nist.gov/"
+          },
+          "score": 6.5,
+          "severity": "medium",
+          "vector": "CVSS:4.0/AV:N/AC:L/AT:N/PR:L/UI:N/VC:N/VI:N/VA:L/SC:H/SI:H/SA:H/E:X/CR:X/IR:X/AR:X/MAV:X/MAC:X/MAT:X/MPR:X/MUI:X/MVC:X/MVI:X/MVA:X/MSC:X/MSI:X/MSA:X/S:X/AU:X/R:X/V:X/RE:X/U:X"
+        }
+      ],
+      "cwes": [
+        1321
+      ],
+      "description": "Mermaid is a JavaScript tool that uses Markdown-inspired text to create and modify diagrams and charts. From version 11.5.0 until 11.16.1, Mermaid Architecture Diagrams are vulnerable to prototype pollution when a diagram defines a group with an id of __proto__. Because the group id is used directly as an object property key without validation, an attacker who can supply diagram text can pollute Object.prototype, potentially affecting the behavior of the embedding application. This issue is fixed in version 11.16.1.",
+      "published": "2026-08-06T22:18:30Z",
+      "updated": "2026-10-24T15:10:00Z",
+      "analysis": {
+        "state": "not_affected",
+        "justification": "code_not_present",
+        "detail": "Not applicable: vulnerable code/feature is not used in this product."
+      },
+      "affects": [
+        {
+          "ref": "12a2bc05-c7de-4d14-9781-47c0b386c760"
+        }
+      ]
+    },
+    {
+      "id": "CVE-2026-71438",
+      "source": {
+        "name": "NVD",
+        "url": "https://nvd.nist.gov/"
+      },
+      "ratings": [
+        {
+          "source": {
+            "name": "NVD",
+            "url": "https://nvd.nist.gov/"
+          },
+          "score": 2.4,
+          "severity": "low",
+          "vector": "CVSS:4.0/AV:L/AC:L/AT:P/PR:H/UI:A/VC:N/VI:L/VA:L/SC:H/SI:H/SA:H/E:X/CR:X/IR:X/AR:X/MAV:X/MAC:X/MAT:X/MPR:X/MUI:X/MVC:X/MVI:X/MVA:X/MSC:X/MSI:X/MSA:X/S:X/AU:X/R:X/V:X/RE:X/U:X"
+        }
+      ],
+      "cwes": [
+        1321
+      ],
+      "description": "Mermaid is a JavaScript tool that uses Markdown-inspired text to create and modify diagrams and charts. Prior to 10.9.8 and 11.16.1, Mermaid's configuration setters (mermaid.initialize, mermaidAPI.setConfig, and mermaidAPI.updateSiteConfig) merge caller-supplied configuration into Mermaid's internal config using the assignWithDepth deep-merge helper, which is vulnerable to prototype pollution. This is only exploitable if an application forwards untrusted data directly into one of these configuration entry points, which is outside their documented usage; diagram-supplied configuration (e.g. %%{init: {}}%% or YAML frontmatter) is not affected. This issue is fixed in versions 10.9.8 and 11.16.1.",
+      "published": "2026-08-06T22:18:30Z",
+      "updated": "2026-10-24T15:10:00Z",
+      "analysis": {
+        "state": "not_affected",
+        "justification": "code_not_present",
+        "detail": "Not applicable: vulnerable code/feature is not used in this product."
+      },
+      "affects": [
+        {
+          "ref": "12a2bc05-c7de-4d14-9781-47c0b386c760"
+        }
+      ]
+    },
+    {
+      "id": "CVE-2026-71439",
+      "source": {
+        "name": "NVD",
+        "url": "https://nvd.nist.gov/"
+      },
+      "ratings": [
+        {
+          "source": {
+            "name": "NVD",
+            "url": "https://nvd.nist.gov/"
+          },
+          "score": 5.3,
+          "severity": "medium",
+          "vector": "CVSS:4.0/AV:N/AC:L/AT:N/PR:N/UI:P/VC:N/VI:N/VA:L/SC:N/SI:N/SA:L/E:X/CR:X/IR:X/AR:X/MAV:X/MAC:X/MAT:X/MPR:X/MUI:X/MVC:X/MVI:X/MVA:X/MSC:X/MSI:X/MSA:X/S:X/AU:X/R:X/V:X/RE:X/U:X"
+        }
+      ],
+      "cwes": [
+        606,
+        1322
+      ],
+      "description": "Mermaid is a JavaScript tool that uses Markdown-inspired text to create and modify diagrams and charts. From version 11.6.0 until 11.16.1, Mermaid Radar Diagrams allow arbitrary large values for the ticks parameter, which can cause high CPU usage and freeze the rendering webpage or JavaScript process for long periods of time, potentially until the process is killed from memory exhaustion. This issue is fixed in version 11.16.1.",
+      "published": "2026-08-06T22:18:31Z",
+      "updated": "2026-10-24T15:10:00Z",
+      "analysis": {
+        "state": "not_affected",
+        "justification": "code_not_present",
+        "detail": "Not applicable: vulnerable code/feature is not used in this product."
+      },
+      "affects": [
+        {
+          "ref": "12a2bc05-c7de-4d14-9781-47c0b386c760"
         }
       ]
     },

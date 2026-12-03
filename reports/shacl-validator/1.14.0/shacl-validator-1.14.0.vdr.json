@@ -1,0 +1,41 @@
+{
+  "bomFormat": "CycloneDX",
+  "specVersion": "1.5",
+  "serialNumber": "urn:uuid:72eb694b-f1a1-4c30-b67a-649501427ff2",
+  "version": 1,
+  "metadata": {
+    "timestamp": "2026-12-03T16:57:30Z",
+    "tools": {
+      "components": [
+        {
+          "type": "application",
+          "supplier": {
+            "name": "OWASP"
+          },
+          "name": "Dependency-Track",
+          "version": "5.2.2"
+        }
+      ]
+    },
+    "component": {
+      "type": "application",
+      "bom-ref": "199b4135-f9aa-4702-99b7-363759a1984e",
+      "publisher": "European Commission, DIGIT, Interoperable Europe Unit",
+      "name": "SHACL validator",
+      "version": "1.14.0",
+      "purl": "pkg:maven/eu.europa.ec.itb.shacl/shaclvalidator@1.14.0-SNAPSHOT?type=pom",
+      "externalReferences": [
+        {
+          "type": "issue-tracker",
+          "url": "https://github.com/ISAITB/shacl-validator/issues"
+        }
+      ]
+    }
+  },
+  "dependencies": [
+    {
+      "ref": "199b4135-f9aa-4702-99b7-363759a1984e",
+      "dependsOn": []
+    }
+  ]
+}

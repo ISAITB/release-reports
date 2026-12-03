@@ -1,10 +1,10 @@
 {
   "bomFormat": "CycloneDX",
   "specVersion": "1.5",
-  "serialNumber": "urn:uuid:37bb103b-6a93-404a-8656-d3f4344e2d82",
+  "serialNumber": "urn:uuid:a60c33cb-894e-4de1-9e33-9b793fa31b60",
   "version": 1,
   "metadata": {
-    "timestamp": "2026-11-18T16:38:35Z",
+    "timestamp": "2026-12-03T16:57:37Z",
     "tools": {
       "components": [
         {
@@ -13,7 +13,7 @@
             "name": "OWASP"
           },
           "name": "Dependency-Track",
-          "version": "5.2.1"
+          "version": "5.2.2"
         }
       ]
     },
@@ -33,6 +33,1480 @@
     }
   },
   "components": [
+    {
+      "type": "library",
+      "bom-ref": "5987c37c-06b3-4c07-9e53-c86c2f2304a1",
+      "group": "org.apache.xmlgraphics",
+      "name": "batik-bridge",
+      "version": "1.19",
+      "description": "Batik bridge",
+      "scope": "required",
+      "hashes": [
+        {
+          "alg": "MD5",
+          "content": "c84127e23c3fcd543e1d841f1a62f2cd"
+        },
+        {
+          "alg": "SHA-1",
+          "content": "9b32c6c36a6c104e6b8611b09df07ed875e58eb8"
+        },
+        {
+          "alg": "SHA-256",
+          "content": "9ae79c592efbab0804923de85363d524a2cb36ebdc1f27faeec10c1907427e26"
+        },
+        {
+          "alg": "SHA-384",
+          "content": "31f74e93dad68b8c656c021dc4104d1ad2c2591947817103f599ca84095d5388e3a65b539e7c6e832e16673062476dd0"
+        },
+        {
+          "alg": "SHA-512",
+          "content": "7e56417e5574bd715777e62fd48009e29fa8a2697161cae1b39e09ae40801d5bca5491797fa7dc7ab15f630593acc26a2fca547d2f922eccfc0e2f8fa886d289"
+        },
+        {
+          "alg": "SHA3-256",
+          "content": "394678ceaf746b62e4154b6b223b915331ec2d110b6fe86e0fea1928ae03e788"
+        },
+        {
+          "alg": "SHA3-512",
+          "content": "6eac44507865881451079da06885d3879e26b41b2dd7506618630ed5155b6f8a6d09d7342e715fef190b1b59b454e833422885d73d10c4154c867965ffc6c34f"
+        },
+        {
+          "alg": "SHA3-384",
+          "content": "a7f2fcbdd612d1ad97ed4a43710017038f7790a6ff0179581e0dab2e44cdc721dbded70f5cfdbea6b294afe6a7422045"
+        }
+      ],
+      "licenses": [
+        {
+          "license": {
+            "id": "Apache-2.0"
+          }
+        }
+      ],
+      "purl": "pkg:maven/org.apache.xmlgraphics/batik-bridge@1.19?type=jar",
+      "externalReferences": [
+        {
+          "type": "website",
+          "url": "http://xmlgraphics.apache.org/batik/batik-bridge/"
+        },
+        {
+          "type": "mailing-list",
+          "url": "http://mail-archives.apache.org/mod_mbox/xmlgraphics-batik-users/"
+        },
+        {
+          "type": "vcs",
+          "url": "scm:svn:https://svn.apache.org/repos/asf/xmlgraphics/batik/trunk/batik-bridge/"
+        }
+      ]
+    },
+    {
+      "type": "library",
+      "bom-ref": "c1f4061a-c6cb-461e-a0a0-b531e54695c1",
+      "group": "org.apache.xmlgraphics",
+      "name": "batik-dom",
+      "version": "1.19",
+      "description": "Batik DOM implementation",
+      "scope": "required",
+      "hashes": [
+        {
+          "alg": "MD5",
+          "content": "b6448b3cb7da750bd92dac850c498c2b"
+        },
+        {
+          "alg": "SHA-1",
+          "content": "46dae3cde886b023d92b18e7237d7bb37360b206"
+        },
+        {
+          "alg": "SHA-256",
+          "content": "1dabf83687b2ec5a4ccd4a55e3520f7cd8863a4c23ba7f5e54ef3f882819997a"
+        },
+        {
+          "alg": "SHA-384",
+          "content": "725b68971c31db2c21a2f2160e1a15ce82300f753fb6fd3b4c4d2f8108b649ac1a1f2af52e803eb9c28afd128f7302f3"
+        },
+        {
+          "alg": "SHA-512",
+          "content": "fb57f023d09a569881e1086427671317f9c1bf64707b82da672e03c1cb54f60d5dc67b74404488119f78530e12c65f87ef2b9e24bb6c9d77a4fa1110a4ea3493"
+        },
+        {
+          "alg": "SHA3-256",
+          "content": "0aefda0704faf992da1e79715213afadae1e7f53efd9004717bb2337689190d0"
+        },
+        {
+          "alg": "SHA3-512",
+          "content": "2adfd7e8820dc079c8ff0df3b0a0459d42784564e58359d0f15613e857c0be634ffb1325407ce4424a3ce5eda8f88e7c779af5dba2b088e3974002a3c8697414"
+        },
+        {
+          "alg": "SHA3-384",
+          "content": "27a273eb389e68cafd7bfac0378c080691cf072b24d5ee8cd9e18706506f74f9b7725d16c72ba9946e943ad5999a8fca"
+        }
+      ],
+      "licenses": [
+        {
+          "license": {
+            "id": "Apache-2.0"
+          }
+        }
+      ],
+      "purl": "pkg:maven/org.apache.xmlgraphics/batik-dom@1.19?type=jar",
+      "externalReferences": [
+        {
+          "type": "website",
+          "url": "http://xmlgraphics.apache.org/batik/batik-dom/"
+        },
+        {
+          "type": "mailing-list",
+          "url": "http://mail-archives.apache.org/mod_mbox/xmlgraphics-batik-users/"
+        },
+        {
+          "type": "vcs",
+          "url": "scm:svn:https://svn.apache.org/repos/asf/xmlgraphics/batik/trunk/batik-dom/"
+        }
+      ]
+    },
+    {
+      "type": "library",
+      "bom-ref": "87d707c7-bacb-4be3-b162-f2bac848e411",
+      "group": "org.apache.xmlgraphics",
+      "name": "batik-svggen",
+      "version": "1.19",
+      "description": "Batik Java2D SVG generator",
+      "scope": "required",
+      "hashes": [
+        {
+          "alg": "MD5",
+          "content": "661a6194f64cfb8053ee092d6b39c58d"
+        },
+        {
+          "alg": "SHA-1",
+          "content": "9f27bd3f13be9cf0c7a15ed449a84201e709c23d"
+        },
+        {
+          "alg": "SHA-256",
+          "content": "6bf89ede81483da574b25d8645e512e030965e8fbe5605e2938bccaa87ebb6a6"
+        },
+        {
+          "alg": "SHA-384",
+          "content": "69310d2ad0984e5f65593c187ef807a02148ce098a01bc31aacb8c05fff639bc58b9cdfec49beae5494486c036459372"
+        },
+        {
+          "alg": "SHA-512",
+          "content": "a089c758ff21d2eaf31732b588a8aa520d791b8b4b0abb0a3495c7b57501d48962a47527b660400192ea7f8c1b9a2bf9ce4bc603a3fea51b980f8c24cd13db18"
+        },
+        {
+          "alg": "SHA3-256",
+          "content": "e02e59c809c842911818ccd8b41aa78a0889b60c3201e5864787a015dfcacffa"
+        },
+        {
+          "alg": "SHA3-512",
+          "content": "5aaae1bf7f8dcbfc3a2721bc209126119e488a3034af81370cf5a61bdf1df8dcc377ad0ff39ae643ff7cce7194a1a0e105aaf61079bea36e7ed48fa5d4b4c436"
+        },
+        {
+          "alg": "SHA3-384",
+          "content": "65fc2b092d334ef047d7fc8669aff494246a8c9f2fdd6cbb2fc67f14ea9475f13e20fb76e658550ebda054f2357f233a"
+        }
+      ],
+      "licenses": [
+        {
+          "license": {
+            "id": "Apache-2.0"
+          }
+        }
+      ],
+      "purl": "pkg:maven/org.apache.xmlgraphics/batik-svggen@1.19?type=jar",
+      "externalReferences": [
+        {
+          "type": "website",
+          "url": "http://xmlgraphics.apache.org/batik/batik-svggen/"
+        },
+        {
+          "type": "mailing-list",
+          "url": "http://mail-archives.apache.org/mod_mbox/xmlgraphics-batik-users/"
+        },
+        {
+          "type": "vcs",
+          "url": "scm:svn:https://svn.apache.org/repos/asf/xmlgraphics/batik/trunk/batik-svggen/"
+        }
+      ]
+    },
+    {
+      "type": "library",
+      "bom-ref": "af6124bc-4e88-4adf-b973-75ae93fce77a",
+      "group": "org.apache.xmlgraphics",
+      "name": "batik-util",
+      "version": "1.19",
+      "description": "Batik utility library",
+      "scope": "required",
+      "hashes": [
+        {
+          "alg": "MD5",
+          "content": "5f16461ba3616ae928c73849850b6808"
+        },
+        {
+          "alg": "SHA-1",
+          "content": "0f246bb0e8b645a552697a7a507e24536af764fc"
+        },
+        {
+          "alg": "SHA-256",
+          "content": "3f1389bbdbed3c4659a58a50ce12166fd31e3d066994dd63b5144d9245fd3db6"
+        },
+        {
+          "alg": "SHA-384",
+          "content": "689ecd5c2532aecd608754534ac30b8f6f8be25af58a1721539ffd7265916b50a546472c81c69ae0db563dae866ae019"
+        },
+        {
+          "alg": "SHA-512",
+          "content": "5dd06c8951d9ec7db312e3d4753f781c73f685e37ba4fff78a29d2847f8927b86c19d623b670abc13fcee33c1890664e534c790b97de56e06cc217821cf504a8"
+        },
+        {
+          "alg": "SHA3-256",
+          "content": "5e17568127d3c9259f90570a52c1f30d6f617f1e577cc299498688fae44d85d5"
+        },
+        {
+          "alg": "SHA3-512",
+          "content": "c4e775f1f9a675f941845c27f3fb27348ee0fb26ad045ff5f800c654bb3a0bb8d6e55979c59ebece67418e959f697335e8a94b1574661237c40cbe4691eab195"
+        },
+        {
+          "alg": "SHA3-384",
+          "content": "9ffe8fc31752727a58452559c0dd08d1e69e0bf6c7276edb780882b270c9dd4cf2af1b8fc91e914812899bc459d2a137"
+        }
+      ],
+      "licenses": [
+        {
+          "license": {
+            "id": "Apache-2.0"
+          }
+        }
+      ],
+      "purl": "pkg:maven/org.apache.xmlgraphics/batik-util@1.19?type=jar",
+      "externalReferences": [
+        {
+          "type": "website",
+          "url": "http://xmlgraphics.apache.org/batik/batik-util/"
+        },
+        {
+          "type": "mailing-list",
+          "url": "http://mail-archives.apache.org/mod_mbox/xmlgraphics-batik-users/"
+        },
+        {
+          "type": "vcs",
+          "url": "scm:svn:https://svn.apache.org/repos/asf/xmlgraphics/batik/trunk/batik-util/"
+        }
+      ]
+    },
+    {
+      "type": "library",
+      "bom-ref": "87a8bf36-8ade-418f-a620-6ab5dfc204f4",
+      "group": "org.webjars",
+      "name": "bootstrap",
+      "version": "3.4.1",
+      "description": "WebJar for Bootstrap",
+      "scope": "required",
+      "hashes": [
+        {
+          "alg": "MD5",
+          "content": "ba2f9fda2c1fece5ff121e8abc385475"
+        },
+        {
+          "alg": "SHA-1",
+          "content": "2c6a8508a4f1484abcaf334cf2fe3df97cf93eac"
+        },
+        {
+          "alg": "SHA-256",
+          "content": "90fdaa23fb3a9cbce04f4c51699312ab1f1fae2d70c0d1a84541b7e9a76e6e54"
+        },
+        {
+          "alg": "SHA-384",
+          "content": "eb2dcd95bc3036573982d0814433f1d0b883d143f85db7a496c06507495577c068c191101356b2834418544d7f6513fa"
+        },
+        {
+          "alg": "SHA-512",
+          "content": "fb6b12d98bdc2efb6f446fca9356ec0167a8e9757864e9209a66a51cc884c888742a53b22f0c2faeacea528a9e911f9c0a2fd60e6364bc5080cb4da12e68f5aa"
+        },
+        {
+          "alg": "SHA3-256",
+          "content": "80ff4fa9640694c39b49021194379675f928be1101fa68e56b9a666193ed4620"
+        },
+        {
+          "alg": "SHA3-512",
+          "content": "84343ebb1c41b1731727196ec7b9eb733b904c70ec2d2b309928396273c0e48f83699d05b4125f69d1baa323268dfb736f9f6519742081becec556a4206dc98a"
+        },
+        {
+          "alg": "SHA3-384",
+          "content": "2e2820179e8ccb6b00dad6d3d081e7bada7c61abfa85b561d8805997367e8976627804db3d5b2b17e75e478b8c7bd6fa"
+        }
+      ],
+      "licenses": [
+        {
+          "license": {
+            "id": "Apache-2.0"
+          }
+        }
+      ],
+      "purl": "pkg:maven/org.webjars/bootstrap@3.4.1?type=jar",
+      "externalReferences": [
+        {
+          "type": "website",
+          "url": "http://webjars.org"
+        },
+        {
+          "type": "vcs",
+          "url": "http://github.com/webjars/bootstrap"
+        }
+      ]
+    },
+    {
+      "type": "library",
+      "bom-ref": "a6f70766-74c1-4344-9d27-0372a625df70",
+      "group": "commons-codec",
+      "name": "commons-codec",
+      "version": "1.21.0",
+      "description": "The Apache Commons Codec component contains encoders and decoders for formats such as Base16, Base32, Base64, digest, and Hexadecimal. In addition to these widely used encoders and decoders, the codec package also maintains a collection of phonetic encoding utilities.",
+      "scope": "required",
+      "hashes": [
+        {
+          "alg": "MD5",
+          "content": "c49977029838babaf8a71485aa9aaef8"
+        },
+        {
+          "alg": "SHA-1",
+          "content": "d95f998db5f89900fe895daf6cd2cddcb2f1d64b"
+        },
+        {
+          "alg": "SHA-256",
+          "content": "4da851cb6abfb98bfe9eb77c5e5fc47f5414fa28b94e21b7fd9a646705dc167f"
+        },
+        {
+          "alg": "SHA-384",
+          "content": "05786582b0a85264688ad5b49ad6da09db1cdfe6301cf31ddea48f97f45b13ff25d9e3def1702890457fd5bbbd00f793"
+        },
+        {
+          "alg": "SHA-512",
+          "content": "3ceb4aa588d0b918e46b1ddda9ff41b5a765985bf66542d2728458fc3f83b9dedfd972ff5d919cf6f456fbaa9f8c4e5f0c0913848ec3a471c316374e683b1f2a"
+        },
+        {
+          "alg": "SHA3-256",
+          "content": "cbc2eafcba305c08e852133d0881d209799c4dc83d587869eed5f281d6bed4f3"
+        },
+        {
+          "alg": "SHA3-512",
+          "content": "244e6a342d4b5a6e7d077426427979f26320be305f1cb33d933672c926ea3a96fe4f284c9f592970f604928209fe0e149613b64990202d595bce01a669de418b"
+        },
+        {
+          "alg": "SHA3-384",
+          "content": "805bda170837bbedbecc5c63a5defc6a348777952906d8e6f33544866e86aa25c9d28f3b351e981d0fa49bb16e07884c"
+        }
+      ],
+      "licenses": [
+        {
+          "license": {
+            "id": "Apache-2.0",
+            "url": "https://www.apache.org/licenses/LICENSE-2.0"
+          }
+        }
+      ],
+      "purl": "pkg:maven/commons-codec/commons-codec@1.21.0?type=jar",
+      "externalReferences": [
+        {
+          "type": "website",
+          "url": "https://commons.apache.org/proper/commons-codec/"
+        },
+        {
+          "type": "build-system",
+          "url": "https://github.com/apache/commons-codec/actions"
+        },
+        {
+          "type": "issue-tracker",
+          "url": "https://issues.apache.org/jira/browse/CODEC"
+        },
+        {
+          "type": "mailing-list",
+          "url": "https://mail-archives.apache.org/mod_mbox/commons-user/"
+        },
+        {
+          "type": "vcs",
+          "url": "https://github.com/apache/commons-codec"
+        }
+      ]
+    },
+    {
+      "type": "library",
+      "bom-ref": "32ba0f41-e556-471f-9ae0-a6498a95c40c",
+      "group": "org.hibernate.validator",
+      "name": "hibernate-validator",
+      "version": "9.1.3.Final",
+      "description": "Hibernate's Jakarta Validation reference implementation.",
+      "scope": "required",
+      "hashes": [
+        {
+          "alg": "MD5",
+          "content": "eaa0b111a913af3b2e91e7b7e6871eff"
+        },
+        {
+          "alg": "SHA-1",
+          "content": "1873374b24290d273160e998cb57bfe0f0a5d584"
+        },
+        {
+          "alg": "SHA-256",
+          "content": "0497ebbe23fafe4180b74bd0b96a67eee8556552decc4d3c120c1dc737a2b5fb"
+        },
+        {
+          "alg": "SHA-384",
+          "content": "0bb68544b7d4c0e258483b8d9b28d8cdb11c9662f58b3c1479373a4484674f64e78910fd7e77dced43045fc58c731d10"
+        },
+        {
+          "alg": "SHA-512",
+          "content": "775ef9388bb46f50bce96c7af30620d9adf90ac806211cf61c149a89b6394540d571867863a6ab132ef2809101091a8a79d886764b5f1f30cf3d4f4bb812230d"
+        },
+        {
+          "alg": "SHA3-256",
+          "content": "a4fe11a6f8e49618e2ab6e55bb6b73d110ece54fce387076c5177833c776aba1"
+        },
+        {
+          "alg": "SHA3-512",
+          "content": "11f956d45611d19d6bfb3a72cc9dd1a67ddaef339702bab5841fc81d069fe4ee844bfbf694b0a7ac4751758dd60589474912e737f4857102e9d8c5e8905c13fb"
+        },
+        {
+          "alg": "SHA3-384",
+          "content": "b6efa63f2a7d79fe2e559526b25aab3afb636bb32b785d0ac34a088a81b20c0e00cd01a55c5e3473238bba9209ead4af"
+        }
+      ],
+      "licenses": [
+        {
+          "license": {
+            "id": "Apache-2.0",
+            "url": "https://www.apache.org/licenses/LICENSE-2.0"
+          }
+        }
+      ],
+      "purl": "pkg:maven/org.hibernate.validator/hibernate-validator@9.1.3.Final?type=jar",
+      "externalReferences": [
+        {
+          "type": "website",
+          "url": "https://hibernate.org/validator"
+        },
+        {
+          "type": "vcs",
+          "url": "http://github.com/hibernate/hibernate-validator"
+        }
+      ]
+    },
+    {
+      "type": "library",
+      "bom-ref": "82345988-806d-4656-96aa-263247c6a552",
+      "group": "net.minidev",
+      "name": "json-smart",
+      "version": "2.6.0",
+      "description": "JSON (JavaScript Object Notation) is a lightweight data-interchange format. It is easy for humans to read and write. It is easy for machines to parse and generate. It is based on a subset of the JavaScript Programming Language, Standard ECMA-262 3rd Edition - December 1999. JSON is a text format that is completely language independent but uses conventions that are familiar to programmers of the C-family of languages, including C, C++, C#, Java, JavaScript, Perl, Python, and many others. These properties make JSON an ideal data-interchange language.",
+      "scope": "required",
+      "hashes": [
+        {
+          "alg": "MD5",
+          "content": "fde8981f31c3b972355a5adf26a9ec65"
+        },
+        {
+          "alg": "SHA-1",
+          "content": "5f858a43a325a8673da6869ab2bc787a1bcb2244"
+        },
+        {
+          "alg": "SHA-256",
+          "content": "1ae4b561458afb540be8ec5c6dbb4f2e715a319a7ae64854998aaf924770d61b"
+        },
+        {
+          "alg": "SHA-384",
+          "content": "13db694eb1f73778d628452b6840bff4c044101f2dcf7c3782f4bb48798fbae8b752cb8f7536b5173e896de4c225c3a6"
+        },
+        {
+          "alg": "SHA-512",
+          "content": "fc8269826394dbca52fa9366f28226e5e37bc64c1268d7a49e2dea7fb2c62da2be8c8bcf362da5561a3cf413816019d8c4f95199a585eb8b13e8a8b634259a00"
+        },
+        {
+          "alg": "SHA3-256",
+          "content": "edee009cc2977ff4c2aae9098d14e7e651168dca1735726772d6bda5b66e2e98"
+        },
+        {
+          "alg": "SHA3-512",
+          "content": "23f8d5a59cd7111680f65d9fc2ed80b9876ab3094a2048526b376ae16ad855680b1c90264c23c52468efe0646a30db8a22f6b279ec67e047f3951b55a6d0d104"
+        },
+        {
+          "alg": "SHA3-384",
+          "content": "86c0dc99d98a7c70015b6158f76253cd16a4b2bfb754ea6526991860e2536880b95130044cbe953865b284eebadad781"
+        }
+      ],
+      "licenses": [
+        {
+          "license": {
+            "id": "Apache-2.0"
+          }
+        }
+      ],
+      "purl": "pkg:maven/net.minidev/json-smart@2.6.0?type=jar",
+      "externalReferences": [
+        {
+          "type": "website",
+          "url": "https://urielch.github.io/"
+        },
+        {
+          "type": "vcs",
+          "url": "https://github.com/netplex/json-smart-v2"
+        }
+      ]
+    },
+    {
+      "type": "library",
+      "bom-ref": "9fa58c51-c1d4-46bb-9e4b-9993c0f0c0f6",
+      "group": "ch.qos.logback",
+      "name": "logback-classic",
+      "version": "1.5.38",
+      "description": "logback-classic module",
+      "scope": "required",
+      "hashes": [
+        {
+          "alg": "MD5",
+          "content": "558314a8784c6dd39cc18670303457cf"
+        },
+        {
+          "alg": "SHA-1",
+          "content": "bc5873cb4a7f502ce18ce2977d98ad26b9f96444"
+        },
+        {
+          "alg": "SHA-256",
+          "content": "afb439c61fa287c9e1925523b13baab03617e724406a389d48b61c2c3e46b700"
+        },
+        {
+          "alg": "SHA-384",
+          "content": "21fe0b5a9c06635d0dae42ec40483e3b290d92a7e5199a31296e505b811effa8fc23abc84c9d7ad7d3e98916d03648d4"
+        },
+        {
+          "alg": "SHA-512",
+          "content": "89e69701388d5c859ab2216d240f13afdf502268dfc54782b183b38cb43e34d65657cb7f8d12d269dd351488ce7c59783d6c463fee84b11737a5b886c71b5858"
+        },
+        {
+          "alg": "SHA3-256",
+          "content": "cbacc14a951204dc09684db550a86ee7e543845a35e7c65fb16bccef078df81f"
+        },
+        {
+          "alg": "SHA3-512",
+          "content": "25e5f44f13c7b240fa5acb8e3fb396590b29ed5e287f97586ba5c832f71251cb6787cd902abf6a081616a11af886439b6d9e9239583ff58914b54848e230bd33"
+        },
+        {
+          "alg": "SHA3-384",
+          "content": "3ebbf60b1411f4cd1b5118c24dd7dc8cf74c98532bd2ba7c56e711aac6e4be0ff031c1dbd29d940eb44e9ff8ebccd18c"
+        }
+      ],
+      "licenses": [
+        {
+          "license": {
+            "id": "EPL-2.0",
+            "url": "https://www.eclipse.org/legal/epl-2.0"
+          }
+        }
+      ],
+      "purl": "pkg:maven/ch.qos.logback/logback-classic@1.5.38?type=jar",
+      "externalReferences": [
+        {
+          "type": "website",
+          "url": "http://logback.qos.ch/logback-classic"
+        },
+        {
+          "type": "vcs",
+          "url": "https://github.com/qos-ch/logback/logback-classic"
+        }
+      ]
+    },
+    {
+      "type": "library",
+      "bom-ref": "8bfc8249-c2d9-483d-8b23-b5cedf38fcb4",
+      "group": "org.springframework",
+      "name": "spring-beans",
+      "version": "7.0.9",
+      "description": "Spring Beans",
+      "scope": "required",
+      "hashes": [
+        {
+          "alg": "MD5",
+          "content": "4472076f5c22297927d129768a54119d"
+        },
+        {
+          "alg": "SHA-1",
+          "content": "2bee42fa948a5f32761fd0838de3baa1f51c0225"
+        },
+        {
+          "alg": "SHA-256",
+          "content": "ff218b827a25c9e8929b0cd56dfb56916cea9d5b669ed97dc7cb262508ff548b"
+        },
+        {
+          "alg": "SHA-384",
+          "content": "a2f09cc99ba64f8c78b00ff4890e01a3a278c21cf87e72393fe5775255e46c73789faab27f2ac708b6fa7736ff7dbc8d"
+        },
+        {
+          "alg": "SHA-512",
+          "content": "a7e9fff3f4cd4b8a7bb7f875205476c63a023cde92a110005b059152df52877f660a0a9a793234797ae79a9d06c30aa72062e50f674a8209391796fa888ab3c0"
+        },
+        {
+          "alg": "SHA3-256",
+          "content": "09e8589fe1ba5f28e8cd213a37d34d057ee21db958b2248d6fb2dac764255043"
+        },
+        {
+          "alg": "SHA3-512",
+          "content": "2604f91b33891e4befdf26d0818393f29b04285b1425ee36e36290f9ab705d00f7471ea156ae937e427ad08e929340d6d52d55346ef11e8891aceafe05e59057"
+        },
+        {
+          "alg": "SHA3-384",
+          "content": "50818ac3bca49074292514b7a90932a358c11f6d43f5065ece8b6426e719058c6f68a1332b004cfa8da7d07f2bbaba32"
+        }
+      ],
+      "licenses": [
+        {
+          "license": {
+            "id": "Apache-2.0"
+          }
+        }
+      ],
+      "purl": "pkg:maven/org.springframework/spring-beans@7.0.9?type=jar",
+      "externalReferences": [
+        {
+          "type": "website",
+          "url": "https://github.com/spring-projects/spring-framework"
+        },
+        {
+          "type": "issue-tracker",
+          "url": "https://github.com/spring-projects/spring-framework/issues"
+        },
+        {
+          "type": "vcs",
+          "url": "https://github.com/spring-projects/spring-framework"
+        }
+      ]
+    },
+    {
+      "type": "library",
+      "bom-ref": "1c757cc9-c280-40c5-94bf-554b13dc7520",
+      "group": "org.springframework.boot",
+      "name": "spring-boot",
+      "version": "4.1.1",
+      "description": "Spring Boot",
+      "scope": "required",
+      "hashes": [
+        {
+          "alg": "MD5",
+          "content": "81b5253239da3bbee07178a6c28bd9d4"
+        },
+        {
+          "alg": "SHA-1",
+          "content": "f958dfcba9bc998459cd7862894aa69220645c44"
+        },
+        {
+          "alg": "SHA-256",
+          "content": "0d92b532b1d4020640e72d78c31af175c23db8e0ddd45b81855b7fdf4c9c70f0"
+        },
+        {
+          "alg": "SHA-384",
+          "content": "e4a4a8c7053752b8e372c3e79ed643b4297a59c09dec54ad0a42de989d7452cdcebda4b2fb3a639faf903aa4589e4ad7"
+        },
+        {
+          "alg": "SHA-512",
+          "content": "34a5ab87d42290659542e1406ff5a317eb6e640d0f21b2b02a68172e038dbfd61c7c209e38e26b798a09dac903a60eec60ea982cff539cc42f6c2bad296dcf4e"
+        },
+        {
+          "alg": "SHA3-256",
+          "content": "9c4220cd7d4813f808bbf584ef14326c26cd6b6576de910eab73b2ac8bc1d4ca"
+        },
+        {
+          "alg": "SHA3-512",
+          "content": "ae851f6e9bdd83d04435fc1f62dbad9a576af8e5d7c401de48b6b769e67657ba43b833ed805848a162194eebd187476793197a063532890565557787cb24a45a"
+        },
+        {
+          "alg": "SHA3-384",
+          "content": "1a8cc6df349710d06835d7bc1e11d97b427ec0dbf072dd985a0a0450233cd42050cefffe46e656452ace79d62e0b2ac9"
+        }
+      ],
+      "licenses": [
+        {
+          "license": {
+            "id": "Apache-2.0"
+          }
+        }
+      ],
+      "purl": "pkg:maven/org.springframework.boot/spring-boot@4.1.1?type=jar",
+      "externalReferences": [
+        {
+          "type": "website",
+          "url": "https://spring.io/projects/spring-boot"
+        },
+        {
+          "type": "issue-tracker",
+          "url": "https://github.com/spring-projects/spring-boot/issues"
+        },
+        {
+          "type": "vcs",
+          "url": "https://github.com/spring-projects/spring-boot"
+        }
+      ]
+    },
+    {
+      "type": "library",
+      "bom-ref": "a9dc9c7f-bb85-4841-ad89-7c754d83a2aa",
+      "group": "org.springframework.boot",
+      "name": "spring-boot-security",
+      "version": "4.1.1",
+      "description": "Spring Boot Security",
+      "scope": "required",
+      "hashes": [
+        {
+          "alg": "MD5",
+          "content": "f32cab4e9825bc63d15fd6c5e4cd6f1d"
+        },
+        {
+          "alg": "SHA-1",
+          "content": "8f08145264d1a224c4b9c865d60e47f62f4dd85f"
+        },
+        {
+          "alg": "SHA-256",
+          "content": "c940697be9bc67820d5011b86d58105836b7cae7c8fb5d4e61d635b51b392cbe"
+        },
+        {
+          "alg": "SHA-384",
+          "content": "66094b6bffae53051807ab1a47cc3f0a2d755f167961fbbde87b9a8018377845f70b057adbde034b271d1c277d4fd479"
+        },
+        {
+          "alg": "SHA-512",
+          "content": "d9975d86d3e43c19d07e9675754b57bd21a89673e747f0a875243194c9553d2a1b4611815d65633c20441cf5a7fdf6e4e61519157c1830ae4ff8e3f786f02f48"
+        },
+        {
+          "alg": "SHA3-256",
+          "content": "cd7bc6035b9f44df85c8c73a93a5daa23908f708f4ac233faab9fe387c21b10f"
+        },
+        {
+          "alg": "SHA3-512",
+          "content": "5ee9439ca1f4a9e7693d9eccdc11531472eef48f9ede9c4f6171d27af4c78991adf487823f44f5ba2d4200dcdd9e846194006f8bb19a91ef1f248e5922708b4b"
+        },
+        {
+          "alg": "SHA3-384",
+          "content": "9120a8e8154f28a22f4b665a78bf825f820fb9a97e46e3563e13285cedee3f6f308cf9aa012f4ae517a1c6663a2314c4"
+        }
+      ],
+      "licenses": [
+        {
+          "license": {
+            "id": "Apache-2.0"
+          }
+        }
+      ],
+      "purl": "pkg:maven/org.springframework.boot/spring-boot-security@4.1.1?type=jar",
+      "externalReferences": [
+        {
+          "type": "website",
+          "url": "https://spring.io/projects/spring-boot"
+        },
+        {
+          "type": "issue-tracker",
+          "url": "https://github.com/spring-projects/spring-boot/issues"
+        },
+        {
+          "type": "vcs",
+          "url": "https://github.com/spring-projects/spring-boot"
+        }
+      ]
+    },
+    {
+      "type": "library",
+      "bom-ref": "9f3f46a6-17d8-499d-96ca-f3bbab020650",
+      "group": "org.springframework.boot",
+      "name": "spring-boot-webmvc",
+      "version": "4.1.1",
+      "description": "Spring Boot Web MVC",
+      "scope": "required",
+      "hashes": [
+        {
+          "alg": "MD5",
+          "content": "c2ab42be73e47c4389f6605ede5f24b2"
+        },
+        {
+          "alg": "SHA-1",
+          "content": "3057d155bc66412ad906ecdd488e0fd617589151"
+        },
+        {
+          "alg": "SHA-256",
+          "content": "9f08c1fb938c45a8693fec5f3065be3aca203948a7ab4d56b06444986f75a6b2"
+        },
+        {
+          "alg": "SHA-384",
+          "content": "a2464abad35d624ea0d2ae10ea097e281f0d3fe774c156d3143813078c84ea778fff612c1f7d369a8d27937779dbcbee"
+        },
+        {
+          "alg": "SHA-512",
+          "content": "bcc887d441f19ae5b926e3f4d9948e7d71dff918dbc1fa0cd1205ffda5bea0f7503a87fc2c4208edb15ad372022db4a41df3e6f84a7f4d702b3d4dabbf76cdce"
+        },
+        {
+          "alg": "SHA3-256",
+          "content": "2a45c52429827e2a16b0b4237c284a9cde0ce15c9b6780fd41f1505d4b45d6e7"
+        },
+        {
+          "alg": "SHA3-512",
+          "content": "6a09de382b7e8a5e0b9fa9cddf21356e635a4b58d732db5bfee8e2e1509a4ce0bc2a1866a9a153ff09808886e8a82de8470219b8b2f11492855f302be90247b1"
+        },
+        {
+          "alg": "SHA3-384",
+          "content": "6dd295f9f4107ab55ab4687d979ecb07959a9addacc33127230063dedbd90514c1f2d3c1ae46863a89e734b28fa1f06f"
+        }
+      ],
+      "licenses": [
+        {
+          "license": {
+            "id": "Apache-2.0"
+          }
+        }
+      ],
+      "purl": "pkg:maven/org.springframework.boot/spring-boot-webmvc@4.1.1?type=jar",
+      "externalReferences": [
+        {
+          "type": "website",
+          "url": "https://spring.io/projects/spring-boot"
+        },
+        {
+          "type": "issue-tracker",
+          "url": "https://github.com/spring-projects/spring-boot/issues"
+        },
+        {
+          "type": "vcs",
+          "url": "https://github.com/spring-projects/spring-boot"
+        }
+      ]
+    },
+    {
+      "type": "library",
+      "bom-ref": "a993972c-4fa6-42e9-b9f6-bb7b42bd9d40",
+      "group": "org.springframework",
+      "name": "spring-core",
+      "version": "7.0.9",
+      "description": "Spring Core",
+      "scope": "required",
+      "hashes": [
+        {
+          "alg": "MD5",
+          "content": "f87ba857b1fb00b125568d966aa66058"
+        },
+        {
+          "alg": "SHA-1",
+          "content": "e03c619fc5b26931973277f5ba65ae47967a20e3"
+        },
+        {
+          "alg": "SHA-256",
+          "content": "5195f4722699b39878d99a832549fe65df2890b159d063b88fff31b1ca65ae36"
+        },
+        {
+          "alg": "SHA-384",
+          "content": "68ec7ff70b8156ac3c395084f2a6f1b562daabe5c35f4dd51b4ff6c60dc8a50c0629daf933be33d44340d9dfb09193db"
+        },
+        {
+          "alg": "SHA-512",
+          "content": "d7056bd34cd838e559143b8bebd596be7573cef260d725d48d860a2522b54018ff2947c48552ff8dfd0666e627da153a552ca19f3890e6c71614c316fd2c6dd5"
+        },
+        {
+          "alg": "SHA3-256",
+          "content": "5eeeef7fb4def9345e9e6eef8c17aaa6abaa819ea25a79856db52a95ad30039d"
+        },
+        {
+          "alg": "SHA3-512",
+          "content": "40e6e3c6bc339a51a5bd5dc83839f2f0198ef01e1f72b940b90eaf5ee0b7c15f7171a50ea315c14afac0fd2978a03c033769d7a109a0ed753c10859ca304b3d0"
+        },
+        {
+          "alg": "SHA3-384",
+          "content": "3367b728870f18430f4ebf56d5e06b460e822d2782682cc0db59ce26e7b8fd84eaecb216f96ac59dd91f49f8aa1dd40b"
+        }
+      ],
+      "licenses": [
+        {
+          "license": {
+            "id": "Apache-2.0"
+          }
+        }
+      ],
+      "purl": "pkg:maven/org.springframework/spring-core@7.0.9?type=jar",
+      "externalReferences": [
+        {
+          "type": "website",
+          "url": "https://github.com/spring-projects/spring-framework"
+        },
+        {
+          "type": "issue-tracker",
+          "url": "https://github.com/spring-projects/spring-framework/issues"
+        },
+        {
+          "type": "vcs",
+          "url": "https://github.com/spring-projects/spring-framework"
+        }
+      ]
+    },
+    {
+      "type": "library",
+      "bom-ref": "f02ef25c-04c3-426c-ab08-857dcf5c07a8",
+      "group": "org.springframework",
+      "name": "spring-expression",
+      "version": "7.0.9",
+      "description": "Spring Expression Language (SpEL)",
+      "scope": "required",
+      "hashes": [
+        {
+          "alg": "MD5",
+          "content": "46931226190dcd4ab0dd8862cd7f4986"
+        },
+        {
+          "alg": "SHA-1",
+          "content": "9452ece85b97fa3e208046cc3a7e985c314b0034"
+        },
+        {
+          "alg": "SHA-256",
+          "content": "046434c40f43819729b9b1db0e6c659dfa68184c1c2c2efa5f7b3a5b27c4e2e2"
+        },
+        {
+          "alg": "SHA-384",
+          "content": "5dc59507b74f05cc40ef2ecca7e8ee89c78ef5d7a301f34d1fac4767b2014b1951f553418f6f5b4c0154556d2107b62f"
+        },
+        {
+          "alg": "SHA-512",
+          "content": "65cc059fe6fc4548253f9365f65f6d9525dcee4defba87a8c3f426fe594acefa58defcd51fac29f6149b0b218ff63943130e259502024d0ec0576d97420e5f24"
+        },
+        {
+          "alg": "SHA3-256",
+          "content": "1b2bcc4d4c505b410d8b47120e7e797eaccfd4fb220177a33a790c985b99aa39"
+        },
+        {
+          "alg": "SHA3-512",
+          "content": "1cd3490a898d3c715b6e2fbd7dbbcb413daa5e3b3bdde55801124776c6c9e2c6a5dd377ffdbd566fe19439c6f105b6ae1655f9549ad6137e0cedf7086baac492"
+        },
+        {
+          "alg": "SHA3-384",
+          "content": "ad3fb4a5512f7f92a1b40d0da9a09c8022d797a621780bd6344de0e21620172064cb6e14bcc8b9feb0463cbe23366d4d"
+        }
+      ],
+      "licenses": [
+        {
+          "license": {
+            "id": "Apache-2.0"
+          }
+        }
+      ],
+      "purl": "pkg:maven/org.springframework/spring-expression@7.0.9?type=jar",
+      "externalReferences": [
+        {
+          "type": "website",
+          "url": "https://github.com/spring-projects/spring-framework"
+        },
+        {
+          "type": "issue-tracker",
+          "url": "https://github.com/spring-projects/spring-framework/issues"
+        },
+        {
+          "type": "vcs",
+          "url": "https://github.com/spring-projects/spring-framework"
+        }
+      ]
+    },
+    {
+      "type": "library",
+      "bom-ref": "925dcbc0-64bf-4139-9e36-89c383638e21",
+      "group": "org.springframework.security",
+      "name": "spring-security-core",
+      "version": "7.1.1",
+      "description": "Spring Security",
+      "scope": "required",
+      "hashes": [
+        {
+          "alg": "MD5",
+          "content": "e9c072aeb1ab83fb92dd5a0bc556a857"
+        },
+        {
+          "alg": "SHA-1",
+          "content": "c0373b564151af7a3001ccfbea589bf37dd6dc3b"
+        },
+        {
+          "alg": "SHA-256",
+          "content": "98a5011baa78df36fb184e6ce0e8e086ca9a64fcdd8f161c0a96475a3a0907bd"
+        },
+        {
+          "alg": "SHA-384",
+          "content": "852f7bbf2a1526bbf5faf160e6963f95ebc7dcc4f005bb444298907384fca0230aa32b548ffa0367bcc6148ea0a95ffe"
+        },
+        {
+          "alg": "SHA-512",
+          "content": "bd41ab3ca8e514a83154ba79dc28b6166c97e69f8f029d6c0a6aa53861c1a51543081f36cf284560e883b02bc8a949c52f3757368363a3bf28104f6d7d938725"
+        },
+        {
+          "alg": "SHA3-256",
+          "content": "0461486a58a781cd271b27ad74049552355ad8c8408c7a36ebcb70676cae1ac0"
+        },
+        {
+          "alg": "SHA3-512",
+          "content": "1517a9932d0059cf6a6ac8177f286085dd80fd639ea88a3c8e70dcbb785591003c8a0f944494903f3ad7cc525b0edbb5efdb232b349fdb1617c5992c28f8e9ab"
+        },
+        {
+          "alg": "SHA3-384",
+          "content": "59cc5ba4e4fd41bef1363c9a93a99dfd818b55685ea93b28530f558ec8fc5ea18a53417f202fd248c15f8676a2476042"
+        }
+      ],
+      "licenses": [
+        {
+          "license": {
+            "id": "Apache-2.0"
+          }
+        }
+      ],
+      "purl": "pkg:maven/org.springframework.security/spring-security-core@7.1.1?type=jar",
+      "externalReferences": [
+        {
+          "type": "website",
+          "url": "https://spring.io/projects/spring-security"
+        },
+        {
+          "type": "issue-tracker",
+          "url": "https://github.com/spring-projects/spring-security/issues"
+        },
+        {
+          "type": "vcs",
+          "url": "https://github.com/spring-projects/spring-security"
+        }
+      ]
+    },
+    {
+      "type": "library",
+      "bom-ref": "b86aaf0a-643b-4dd6-9d67-efc577da0ee5",
+      "group": "org.springframework.security",
+      "name": "spring-security-crypto",
+      "version": "7.1.1",
+      "description": "Spring Security",
+      "scope": "required",
+      "hashes": [
+        {
+          "alg": "MD5",
+          "content": "cd2777efdf4d91dd0b264f608af574ef"
+        },
+        {
+          "alg": "SHA-1",
+          "content": "5356e8056e4dcb18b12550c422fb12e0c8e742ae"
+        },
+        {
+          "alg": "SHA-256",
+          "content": "6e8bb2337faccabd30626f917ed1d2bfa9dde982229b6b373b644d1a01635403"
+        },
+        {
+          "alg": "SHA-384",
+          "content": "1fe09fb586d6c7fbafcd8bd6cc42d0a5366f5baa4a28e42af881ac30f42a774503c64569d118c853a02032ab955ecb00"
+        },
+        {
+          "alg": "SHA-512",
+          "content": "be604c50d5077ff45f4ffcd0e7da3bc6fa78b971fd4f6c0e930ef9ca366668b3d511870f26e5bb59aa0ddcf7cd633c5cb56578a01d3e444e74da5dbc76f0927c"
+        },
+        {
+          "alg": "SHA3-256",
+          "content": "9600277f3c0c7c4dcb602d3533027bf58551dc428826586a9c9b8fdc95223ac7"
+        },
+        {
+          "alg": "SHA3-512",
+          "content": "20ffe9427a40ac3e72083052bdf67357a975bc0047f53fcd33ba04315c04707f4039a59c18ad1879631dade542f42f93babe4fac22ff869e8d98aa291b85aeab"
+        },
+        {
+          "alg": "SHA3-384",
+          "content": "ecabfd3da0cc3ab650c1abe3599fa5d8f8ae2813872c4050a38ed5b934d5a98a8cee061946b3a2ad1517555d55a4c9e1"
+        }
+      ],
+      "licenses": [
+        {
+          "license": {
+            "id": "Apache-2.0"
+          }
+        }
+      ],
+      "purl": "pkg:maven/org.springframework.security/spring-security-crypto@7.1.1?type=jar",
+      "externalReferences": [
+        {
+          "type": "website",
+          "url": "https://spring.io/projects/spring-security"
+        },
+        {
+          "type": "issue-tracker",
+          "url": "https://github.com/spring-projects/spring-security/issues"
+        },
+        {
+          "type": "vcs",
+          "url": "https://github.com/spring-projects/spring-security"
+        }
+      ]
+    },
+    {
+      "type": "library",
+      "bom-ref": "1d42ca8f-3533-4cd7-a3a7-e6d2e7bdb3c9",
+      "group": "org.springframework.security",
+      "name": "spring-security-oauth2-client",
+      "version": "7.1.1",
+      "description": "Spring Security",
+      "scope": "required",
+      "hashes": [
+        {
+          "alg": "MD5",
+          "content": "cd1c9d731f5026108031e56f4fe05d3b"
+        },
+        {
+          "alg": "SHA-1",
+          "content": "37e4431b79feb1624a957ca638584f2601e4e8e9"
+        },
+        {
+          "alg": "SHA-256",
+          "content": "d871b3571201c69e0142cca3a61fbcca4fd4ec9c0dedb21fdd4fe4a77ff9991d"
+        },
+        {
+          "alg": "SHA-384",
+          "content": "ec4892513ba41ea9e2c343a51e01ddf8cc4d3853ac09b07c0e4d43a4105571e864a92e9c7b3e534be4d4dfe0d698afc2"
+        },
+        {
+          "alg": "SHA-512",
+          "content": "6bae81b501fda6e481a09ece74e4e6941d3b3dafa11987e89f827fb001225a967e32840ad57b950ded943de16bfc1f54276e3f90cefe665140369b3e8bdebd4d"
+        },
+        {
+          "alg": "SHA3-256",
+          "content": "58ccfe52cf2890787c8c353887a01e1769e5dc90076a84bb36574a51856caec1"
+        },
+        {
+          "alg": "SHA3-512",
+          "content": "ae6f3c9840d28821e6be783c951bc30f5c523518a0ddce3350c3003853cee7bd5e711c5a074cfe1ab9f8d48b2a871c887285115b671c46747ab6009e887ffef3"
+        },
+        {
+          "alg": "SHA3-384",
+          "content": "f0d7631d8baee843ef32609455f4787c0d3a67232b6f4135156f370e2916505fe21217bbbbd8e6f5fabf077e3e4f9fe3"
+        }
+      ],
+      "licenses": [
+        {
+          "license": {
+            "id": "Apache-2.0"
+          }
+        }
+      ],
+      "purl": "pkg:maven/org.springframework.security/spring-security-oauth2-client@7.1.1?type=jar",
+      "externalReferences": [
+        {
+          "type": "website",
+          "url": "https://spring.io/projects/spring-security"
+        },
+        {
+          "type": "issue-tracker",
+          "url": "https://github.com/spring-projects/spring-security/issues"
+        },
+        {
+          "type": "vcs",
+          "url": "https://github.com/spring-projects/spring-security"
+        }
+      ]
+    },
+    {
+      "type": "library",
+      "bom-ref": "4eae33d5-15d0-4d58-b7a7-a3213443fd28",
+      "group": "org.springframework.security",
+      "name": "spring-security-web",
+      "version": "7.1.1",
+      "description": "Spring Security",
+      "scope": "required",
+      "hashes": [
+        {
+          "alg": "MD5",
+          "content": "cc76d1f39558ef5eeaee80997caac280"
+        },
+        {
+          "alg": "SHA-1",
+          "content": "449685cf2be4029b1200f1d0860a15caa5c2d05b"
+        },
+        {
+          "alg": "SHA-256",
+          "content": "dece134a2332c976a2c94ecf13f816c64e8ea7f2139795485afe655fba0408f3"
+        },
+        {
+          "alg": "SHA-384",
+          "content": "3e9cc8922000acfd8d9c82eb72dc4437ae78f4f6150eac509315765b4524314248dc115f0296788c1fc88f2ed394312e"
+        },
+        {
+          "alg": "SHA-512",
+          "content": "241558616200a61221a5519d3af2e54bff5f12e50a2663d7241ac0f11feb0d8f52ac16dccae3f40e9ae2f86eb615c591aa4114979c17c617719f2582923fd440"
+        },
+        {
+          "alg": "SHA3-256",
+          "content": "a06f75edb8d2f695534847f0163e6612a5057065090f78d5b0c5528e40eeb00e"
+        },
+        {
+          "alg": "SHA3-512",
+          "content": "12718c86004cca5bec2dd95d443546ab81458da7caf52a539b43073e0d822bbb4a708bcfa22c82841bee8adf5d5e2bec0286b811842504e63addc275c2fa56aa"
+        },
+        {
+          "alg": "SHA3-384",
+          "content": "05f866c056d291c62b84dd0545fc42dd645d4720154244af8a7da899f55fa162ce0df0c03a9c7e80fe85baffd5ea68fd"
+        }
+      ],
+      "licenses": [
+        {
+          "license": {
+            "id": "Apache-2.0"
+          }
+        }
+      ],
+      "purl": "pkg:maven/org.springframework.security/spring-security-web@7.1.1?type=jar",
+      "externalReferences": [
+        {
+          "type": "website",
+          "url": "https://spring.io/projects/spring-security"
+        },
+        {
+          "type": "issue-tracker",
+          "url": "https://github.com/spring-projects/spring-security/issues"
+        },
+        {
+          "type": "vcs",
+          "url": "https://github.com/spring-projects/spring-security"
+        }
+      ]
+    },
+    {
+      "type": "library",
+      "bom-ref": "91f0066c-888f-4f9b-80b6-5877e74eedc9",
+      "group": "org.springframework",
+      "name": "spring-web",
+      "version": "7.0.9",
+      "description": "Spring Web",
+      "scope": "required",
+      "hashes": [
+        {
+          "alg": "MD5",
+          "content": "3ad4a5d872c4094ab34b16980aedafa9"
+        },
+        {
+          "alg": "SHA-1",
+          "content": "c42f4ce0cded1526527296726c4ed30335dfaa10"
+        },
+        {
+          "alg": "SHA-256",
+          "content": "941ced476427bde2533872f293da535fd0258de3f3a650a7f1bfe01ed2927302"
+        },
+        {
+          "alg": "SHA-384",
+          "content": "db0c270d29d3212e39148149422ef015fc00c6e7a31c0b4bfc439770fa5b20c8681f94f944c049e87c05e4e67aa5af72"
+        },
+        {
+          "alg": "SHA-512",
+          "content": "4bd89b2a61bdf63f17132465e720f0065692c270be19d4fe82471c2cb13630f06491cb9061e8faeab679065e7c6148272802081fdb6aa835296bb8e484f23d0a"
+        },
+        {
+          "alg": "SHA3-256",
+          "content": "a0d0207f9291e85600cf3594764a18254dc58870b6393f89fc36156ff4c6da33"
+        },
+        {
+          "alg": "SHA3-512",
+          "content": "eb25812e1e703c1026b13dd0ff8205be48de0aa79e56a48a96a37d0ffe71cb0b40f4d3ae2a69ca4a8dd8a2f16084a17fd4aa2f5e2bdffc520a0175e7aba1ab55"
+        },
+        {
+          "alg": "SHA3-384",
+          "content": "be6bf61095e3df02717f6d43558233ff62c1cc3a6b91cb05f124fe838f1fd200c874f32845ada605ec1e0a73bb2d2b59"
+        }
+      ],
+      "licenses": [
+        {
+          "license": {
+            "id": "Apache-2.0"
+          }
+        }
+      ],
+      "purl": "pkg:maven/org.springframework/spring-web@7.0.9?type=jar",
+      "externalReferences": [
+        {
+          "type": "website",
+          "url": "https://github.com/spring-projects/spring-framework"
+        },
+        {
+          "type": "issue-tracker",
+          "url": "https://github.com/spring-projects/spring-framework/issues"
+        },
+        {
+          "type": "vcs",
+          "url": "https://github.com/spring-projects/spring-framework"
+        }
+      ]
+    },
+    {
+      "type": "library",
+      "bom-ref": "194aa8d6-947d-44dc-afae-272e3cc66ecb",
+      "group": "org.thymeleaf",
+      "name": "thymeleaf",
+      "version": "3.1.5.RELEASE",
+      "description": "Modern server-side Java template engine for both web and standalone environments",
+      "scope": "required",
+      "hashes": [
+        {
+          "alg": "MD5",
+          "content": "a98ce31b33c80805b77e26f24e531aad"
+        },
+        {
+          "alg": "SHA-1",
+          "content": "8986b45086f74f7773c440055a2f473817dd3fa8"
+        },
+        {
+          "alg": "SHA-256",
+          "content": "4011795f8494dd69e764b7709443dd13d3068ba8ac37624f61d7084f4429cbe2"
+        },
+        {
+          "alg": "SHA-384",
+          "content": "b35de36758814468d3f0309257ea8d08149307bfe497da006d9fecb5b74efab1b7c6d2e0407f84f5a8434a9f09a7f1f2"
+        },
+        {
+          "alg": "SHA-512",
+          "content": "30fa6e8a821183f5b2b981e1f972d2b4ade00de35e0172dbd4a6680df69b5cfafce251e2e288d3e9b95399443aa2a1f88760715a5ba74afdf5f61ea6b6630c5d"
+        },
+        {
+          "alg": "SHA3-256",
+          "content": "830c996116e906cc1135fd8c5038190a23846dbbc1f43bfce738415c146b5d5d"
+        },
+        {
+          "alg": "SHA3-512",
+          "content": "2f8cddd9ab822d54728b1e8ef8eea89f3ccbf8ec022c2087bbc1fd843a370d941d0bed50fe4ad90c84cce64f0252d64628c3c245fdbd5b46c541b02aa779f25c"
+        },
+        {
+          "alg": "SHA3-384",
+          "content": "2823426d5c615c6f0c119a59e3728607fc2a2792414a4769191939e494d50d7e7afe9d898be88c767e945a744f04df8b"
+        }
+      ],
+      "licenses": [
+        {
+          "license": {
+            "id": "Apache-2.0"
+          }
+        }
+      ],
+      "purl": "pkg:maven/org.thymeleaf/thymeleaf@3.1.5.RELEASE?type=jar",
+      "externalReferences": [
+        {
+          "type": "website",
+          "url": "http://www.thymeleaf.org/thymeleaf-lib/thymeleaf"
+        },
+        {
+          "type": "vcs",
+          "url": "https://github.com/thymeleaf/thymeleaf/thymeleaf-lib/thymeleaf"
+        }
+      ]
+    },
+    {
+      "type": "library",
+      "bom-ref": "b89b55d1-50a0-4d10-91c8-46404ee27d49",
+      "group": "org.thymeleaf",
+      "name": "thymeleaf-spring6",
+      "version": "3.1.5.RELEASE",
+      "description": "Modern server-side Java template engine for both web and standalone environments",
+      "scope": "required",
+      "hashes": [
+        {
+          "alg": "MD5",
+          "content": "ba6d76a7c1c81ffbed318b165a72cc3a"
+        },
+        {
+          "alg": "SHA-1",
+          "content": "d9dcb89be976a321df29518cc634d89a83973800"
+        },
+        {
+          "alg": "SHA-256",
+          "content": "fd5d306052d7aa6769a8ec77778d328e6f7c83af5ac074df38035bbb1e9cd72b"
+        },
+        {
+          "alg": "SHA-384",
+          "content": "90385cda4c91d04ae253bf09022681d5673148bc8f1883d7bef3946624601ec9e15e3e574f411d299b753d0e50ce975f"
+        },
+        {
+          "alg": "SHA-512",
+          "content": "c8eef2951afd575d4c4d7b7f2e08845b8fe4838f4a97b39a115d5416e0b26edca40623a34cf61e5dbc78f13305f6f5d5f2b4cc8cf004497e874b098d401cae22"
+        },
+        {
+          "alg": "SHA3-256",
+          "content": "57663d85c7efa9dc7a15224b30308426f3a79a61b9ac513289e38044153582ed"
+        },
+        {
+          "alg": "SHA3-512",
+          "content": "f78423b905dadeb4e2a8b6a67202bc2ab722423aa5689fbd414e558b904ba5cd8e971eb5002a2e8d08ecaa3837eb56f92ce3ce4610003e97c45e3e54e94e99e0"
+        },
+        {
+          "alg": "SHA3-384",
+          "content": "e2732ca5b7ac9cdd56a71cc884d9de2a0a1a91fd5d79aaa4f505182c409ebd63d4e9060735a83196bc0d58e90b606fac"
+        }
+      ],
+      "licenses": [
+        {
+          "license": {
+            "id": "Apache-2.0"
+          }
+        }
+      ],
+      "purl": "pkg:maven/org.thymeleaf/thymeleaf-spring6@3.1.5.RELEASE?type=jar",
+      "externalReferences": [
+        {
+          "type": "website",
+          "url": "http://www.thymeleaf.org/thymeleaf-lib/thymeleaf-spring6"
+        },
+        {
+          "type": "vcs",
+          "url": "https://github.com/thymeleaf/thymeleaf/thymeleaf-lib/thymeleaf-spring6"
+        }
+      ]
+    },
+    {
+      "type": "library",
+      "bom-ref": "7495154a-afb0-4663-a3bc-455145b97931",
+      "group": "org.apache.tomcat.embed",
+      "name": "tomcat-embed-core",
+      "version": "11.0.27",
+      "description": "Core Tomcat implementation",
+      "scope": "required",
+      "hashes": [
+        {
+          "alg": "MD5",
+          "content": "b09b9d7fab37407966200c29e4c79468"
+        },
+        {
+          "alg": "SHA-1",
+          "content": "30cc98777f843d290bbca645f15c54864cc64491"
+        },
+        {
+          "alg": "SHA-256",
+          "content": "b71785ff101c0df501064b3e3b8c4a02e4f9cc3047a7fa686c41fc4edc2f0cb4"
+        },
+        {
+          "alg": "SHA-384",
+          "content": "a82d44c54d8590a1e8d1a5ccb4ce9d862f3dcd4666a354d135dca0ca0e384b959ea23f1aad83c8568393356fe5ee4301"
+        },
+        {
+          "alg": "SHA-512",
+          "content": "89cf58c4d201db13b97dde21a76a524b1470cd79e7197a43b1b62d4debf17a9f549d4e33f78501331a216bc223ffa32be3f2e7d0dd2021e5b87c771011a70eba"
+        },
+        {
+          "alg": "SHA3-256",
+          "content": "212fae90bb3fa2d8a16bb6f9a27d8c155c645d4751245ca9d82545fd2645b0a7"
+        },
+        {
+          "alg": "SHA3-512",
+          "content": "e1e7473a902966e8d1638b955dfe57b8d46cc6468ce29d31b430f194916c7b0cb3a1bec5f0be5222667ea64f7238bb794eb79b2a6b2fa6dbd583160de031e939"
+        },
+        {
+          "alg": "SHA3-384",
+          "content": "ef898a1ec2b03737e542fbddbd8d7adbe62c7fd732fe26f82022b7b5081f3cd8dd0ca6f6fe3c33fe254cb77a3bec4a23"
+        }
+      ],
+      "licenses": [
+        {
+          "license": {
+            "id": "Apache-2.0"
+          }
+        }
+      ],
+      "purl": "pkg:maven/org.apache.tomcat.embed/tomcat-embed-core@11.0.27?type=jar",
+      "externalReferences": [
+        {
+          "type": "website",
+          "url": "https://tomcat.apache.org/"
+        }
+      ]
+    },
     {
       "type": "application",
       "bom-ref": "6b212fbb-6b6d-4160-a5ad-6402b7a0c1b0",
@@ -65,11 +1539,1312 @@
       ]
     },
     {
+      "ref": "5987c37c-06b3-4c07-9e53-c86c2f2304a1",
+      "dependsOn": [
+        "c1f4061a-c6cb-461e-a0a0-b531e54695c1",
+        "af6124bc-4e88-4adf-b973-75ae93fce77a"
+      ]
+    },
+    {
+      "ref": "c1f4061a-c6cb-461e-a0a0-b531e54695c1",
+      "dependsOn": [
+        "af6124bc-4e88-4adf-b973-75ae93fce77a"
+      ]
+    },
+    {
+      "ref": "87d707c7-bacb-4be3-b162-f2bac848e411",
+      "dependsOn": [
+        "af6124bc-4e88-4adf-b973-75ae93fce77a"
+      ]
+    },
+    {
+      "ref": "af6124bc-4e88-4adf-b973-75ae93fce77a",
+      "dependsOn": []
+    },
+    {
+      "ref": "87a8bf36-8ade-418f-a620-6ab5dfc204f4",
+      "dependsOn": []
+    },
+    {
+      "ref": "a6f70766-74c1-4344-9d27-0372a625df70",
+      "dependsOn": []
+    },
+    {
+      "ref": "32ba0f41-e556-471f-9ae0-a6498a95c40c",
+      "dependsOn": []
+    },
+    {
+      "ref": "82345988-806d-4656-96aa-263247c6a552",
+      "dependsOn": []
+    },
+    {
+      "ref": "9fa58c51-c1d4-46bb-9e4b-9993c0f0c0f6",
+      "dependsOn": []
+    },
+    {
+      "ref": "8bfc8249-c2d9-483d-8b23-b5cedf38fcb4",
+      "dependsOn": [
+        "a993972c-4fa6-42e9-b9f6-bb7b42bd9d40"
+      ]
+    },
+    {
+      "ref": "1c757cc9-c280-40c5-94bf-554b13dc7520",
+      "dependsOn": [
+        "a993972c-4fa6-42e9-b9f6-bb7b42bd9d40"
+      ]
+    },
+    {
+      "ref": "a9dc9c7f-bb85-4841-ad89-7c754d83a2aa",
+      "dependsOn": [
+        "1c757cc9-c280-40c5-94bf-554b13dc7520",
+        "4eae33d5-15d0-4d58-b7a7-a3213443fd28"
+      ]
+    },
+    {
+      "ref": "9f3f46a6-17d8-499d-96ca-f3bbab020650",
+      "dependsOn": [
+        "91f0066c-888f-4f9b-80b6-5877e74eedc9"
+      ]
+    },
+    {
+      "ref": "a993972c-4fa6-42e9-b9f6-bb7b42bd9d40",
+      "dependsOn": []
+    },
+    {
+      "ref": "f02ef25c-04c3-426c-ab08-857dcf5c07a8",
+      "dependsOn": [
+        "a993972c-4fa6-42e9-b9f6-bb7b42bd9d40"
+      ]
+    },
+    {
+      "ref": "925dcbc0-64bf-4139-9e36-89c383638e21",
+      "dependsOn": [
+        "b86aaf0a-643b-4dd6-9d67-efc577da0ee5",
+        "8bfc8249-c2d9-483d-8b23-b5cedf38fcb4",
+        "a993972c-4fa6-42e9-b9f6-bb7b42bd9d40",
+        "f02ef25c-04c3-426c-ab08-857dcf5c07a8"
+      ]
+    },
+    {
+      "ref": "b86aaf0a-643b-4dd6-9d67-efc577da0ee5",
+      "dependsOn": []
+    },
+    {
+      "ref": "1d42ca8f-3533-4cd7-a3a7-e6d2e7bdb3c9",
+      "dependsOn": [
+        "925dcbc0-64bf-4139-9e36-89c383638e21",
+        "4eae33d5-15d0-4d58-b7a7-a3213443fd28",
+        "a993972c-4fa6-42e9-b9f6-bb7b42bd9d40"
+      ]
+    },
+    {
+      "ref": "4eae33d5-15d0-4d58-b7a7-a3213443fd28",
+      "dependsOn": [
+        "925dcbc0-64bf-4139-9e36-89c383638e21",
+        "8bfc8249-c2d9-483d-8b23-b5cedf38fcb4",
+        "a993972c-4fa6-42e9-b9f6-bb7b42bd9d40",
+        "f02ef25c-04c3-426c-ab08-857dcf5c07a8",
+        "91f0066c-888f-4f9b-80b6-5877e74eedc9"
+      ]
+    },
+    {
+      "ref": "91f0066c-888f-4f9b-80b6-5877e74eedc9",
+      "dependsOn": [
+        "8bfc8249-c2d9-483d-8b23-b5cedf38fcb4",
+        "a993972c-4fa6-42e9-b9f6-bb7b42bd9d40"
+      ]
+    },
+    {
+      "ref": "194aa8d6-947d-44dc-afae-272e3cc66ecb",
+      "dependsOn": []
+    },
+    {
+      "ref": "b89b55d1-50a0-4d10-91c8-46404ee27d49",
+      "dependsOn": [
+        "194aa8d6-947d-44dc-afae-272e3cc66ecb"
+      ]
+    },
+    {
+      "ref": "7495154a-afb0-4663-a3bc-455145b97931",
+      "dependsOn": []
+    },
+    {
       "ref": "6b212fbb-6b6d-4160-a5ad-6402b7a0c1b0",
       "dependsOn": []
     }
   ],
   "vulnerabilities": [
+    {
+      "id": "CVE-2026-59378",
+      "source": {
+        "name": "NVD",
+        "url": "https://nvd.nist.gov/"
+      },
+      "ratings": [
+        {
+          "source": {
+            "name": "NVD",
+            "url": "https://nvd.nist.gov/"
+          },
+          "score": 8.2,
+          "severity": "high",
+          "method": "CVSSv31",
+          "vector": "CVSS:3.1/AV:N/AC:L/PR:N/UI:N/S:U/C:H/I:L/A:N"
+        }
+      ],
+      "description": "Spring Boot applications with Actuator can be vulnerable to an \"Authentication Bypass\" vulnerability when an application\nresource that requires authentication is mapped under the same path used by the health endpoint.\n\n More precisely, an application can be vulnerable when all the following are true:\n\n \n the application is a Jersey-based web application ( spring-boot-starter-jersey ), rather than Spring MVC or WebFlux \n the application has the Actuator dependency on the classpath \n the application has the Spring Security dependency on the classpath, relying on the default security configuration \n the health endpoint is exposed on a path also used by an application-provided resource, either through an additional \n \n health path (for example management.endpoint.health.probes.add-additional-paths=true , or a health group's additional-path ),\nor through management.endpoints.web.base-path=/ \n\n \n the application contributes a JAX-RS resource at that same path which requires authentication \n \n Note that mapping application endpoints under infrastructure endpoints like Actuator's is not recommended by the Spring\nteam, and doing so is likely to interfere with other configurations and cause behavior problems. While the severity for\nthis advisory is high, we expect this setup to rarely occur in production.\n\n This CVE is related to CVE-2026-22731 and CVE-2026-22733, which addressed similar issues.",
+      "published": "2026-12-02T08:17:42Z",
+      "updated": "2026-12-02T19:26:40Z",
+      "analysis": {
+        "state": "not_affected",
+        "justification": "code_not_present",
+        "detail": "Not applicable. Relates to feature that is not used."
+      },
+      "affects": [
+        {
+          "ref": "a9dc9c7f-bb85-4841-ad89-7c754d83a2aa"
+        }
+      ]
+    },
+    {
+      "id": "CVE-2026-59414",
+      "source": {
+        "name": "NVD",
+        "url": "https://nvd.nist.gov/"
+      },
+      "ratings": [
+        {
+          "source": {
+            "name": "NVD",
+            "url": "https://nvd.nist.gov/"
+          },
+          "score": 9.1,
+          "severity": "critical",
+          "method": "CVSSv31",
+          "vector": "CVSS:3.1/AV:N/AC:L/PR:N/UI:N/S:U/C:H/I:H/A:N"
+        }
+      ],
+      "cwes": [
+        22
+      ],
+      "description": "Request matchers created by EndpointRequest and PathRequest may not correctly handle paths with trailing slashes.\nThis may prevent security matching rules from having the intended effect and leave a path unintentionally unsecured.",
+      "published": "2026-12-02T08:17:45Z",
+      "updated": "2026-12-02T19:26:40Z",
+      "analysis": {
+        "state": "not_affected",
+        "justification": "code_not_present",
+        "detail": "Not applicable. Relates to features that are not present or not in use."
+      },
+      "affects": [
+        {
+          "ref": "a9dc9c7f-bb85-4841-ad89-7c754d83a2aa"
+        }
+      ]
+    },
+    {
+      "id": "CVE-2026-47838",
+      "source": {
+        "name": "NVD",
+        "url": "https://nvd.nist.gov/"
+      },
+      "ratings": [
+        {
+          "source": {
+            "name": "NVD",
+            "url": "https://nvd.nist.gov/"
+          },
+          "score": 6.8,
+          "severity": "medium",
+          "method": "CVSSv31",
+          "vector": "CVSS:3.1/AV:N/AC:H/PR:L/UI:N/S:U/C:H/I:H/A:N"
+        }
+      ],
+      "cwes": [
+        287
+      ],
+      "description": "SubjectDnX509PrincipalExtractor does not correctly handle certain malformed X.509 certificate CN values, which can lead to reading the wrong value for the username. In a carefully crafted certificate, this can lead to an attacker impersonating another user.\n\nAffected versions:\nSpring Security 5.7.0 through 5.7.24; 5.8.0 through 5.8.26; 6.3.0 through 6.3.17; 6.4.0 through 6.4.17; 6.5.0 through 6.5.10.",
+      "published": "2026-06-10T00:16:54Z",
+      "updated": "2026-07-23T09:10:00Z",
+      "analysis": {
+        "state": "not_affected",
+        "justification": "code_not_present",
+        "detail": "Not applicable: vulnerable code/feature is not used in this product."
+      },
+      "affects": [
+        {
+          "ref": "4eae33d5-15d0-4d58-b7a7-a3213443fd28"
+        }
+      ]
+    },
+    {
+      "id": "CVE-2026-59273",
+      "source": {
+        "name": "NVD",
+        "url": "https://nvd.nist.gov/"
+      },
+      "ratings": [
+        {
+          "source": {
+            "name": "NVD",
+            "url": "https://nvd.nist.gov/"
+          },
+          "score": 6.6,
+          "severity": "medium",
+          "method": "CVSSv31",
+          "vector": "CVSS:3.1/AV:N/AC:H/PR:H/UI:N/S:U/C:H/I:H/A:H"
+        }
+      ],
+      "cwes": [
+        917
+      ],
+      "description": "ELRequestMatcher evaluates a provided SpEL expression against an unrestricted evaluation context that grants full reflection, type references, and arbitrary method invocation, rather than a context limited to its documented request-matching operations.\n\n\n\n Because Spring Framework's data binding auto-discovers a property editor for this type by naming convention, an application that binds untrusted input to a bean property of this matcher type can have that input evaluated as a SpEL expression under this permissive context, if invoked by the application.\n\n\n\n This can allow an attacker who controls such bound input to achieve remote code execution in the application's process.",
+      "published": "2026-12-02T07:17:17Z",
+      "updated": "2026-12-02T19:26:40Z",
+      "analysis": {
+        "state": "not_affected",
+        "justification": "code_not_present",
+        "detail": "Not applicable. Relates to features that are not present or not enabled."
+      },
+      "affects": [
+        {
+          "ref": "4eae33d5-15d0-4d58-b7a7-a3213443fd28"
+        }
+      ]
+    },
+    {
+      "id": "CVE-2026-59374",
+      "source": {
+        "name": "NVD",
+        "url": "https://nvd.nist.gov/"
+      },
+      "ratings": [
+        {
+          "source": {
+            "name": "NVD",
+            "url": "https://nvd.nist.gov/"
+          },
+          "score": 7.5,
+          "severity": "high",
+          "method": "CVSSv31",
+          "vector": "CVSS:3.1/AV:N/AC:L/PR:N/UI:N/S:U/C:N/I:H/A:N"
+        }
+      ],
+      "description": "Spring Framework applications that use DataBinder 's allowedFields / disallowedFields \nmechanism to restrict which properties may be set through data binding may be vulnerable to\na data binding rules bypass when targeting indexed data types.\n\n Specifically, an application is vulnerable when all the following conditions are met:\n\n \n The application uses Spring's data binding infrastructure to bind user-supplied request parameters onto a target object. \n The application configures an exact disallowedFields pattern (or a restrictive\n allowedFields pattern) to exclude one or more nested, map-keyed, or list-indexed properties\nfrom binding. \n The application does not configure any wildcard disallowedFields pattern, or no stricter allowedFields pattern. \n \n When all conditions are met, an attacker can submit malicious form fields that will write\ndata on fields that are explicitly excluded from data binding by the application configuration.",
+      "published": "2026-12-02T08:17:41Z",
+      "updated": "2026-12-02T19:26:40Z",
+      "analysis": {
+        "state": "not_affected",
+        "justification": "code_not_present",
+        "detail": "Not applicable. Relates to features that are not present or not enabled."
+      },
+      "affects": [
+        {
+          "ref": "8bfc8249-c2d9-483d-8b23-b5cedf38fcb4"
+        }
+      ]
+    },
+    {
+      "id": "CVE-2026-59400",
+      "source": {
+        "name": "NVD",
+        "url": "https://nvd.nist.gov/"
+      },
+      "ratings": [
+        {
+          "source": {
+            "name": "NVD",
+            "url": "https://nvd.nist.gov/"
+          },
+          "score": 6.5,
+          "severity": "medium",
+          "method": "CVSSv31",
+          "vector": "CVSS:3.1/AV:N/AC:L/PR:L/UI:N/S:U/C:H/I:N/A:N"
+        }
+      ],
+      "description": "ClientRegistration , Spring Security's representation of an OAuth2/OpenID Connect client registration, includes the confidential client secret in the plaintext output of its toString() method.\n\n Because toString() is invoked implicitly by common application and framework behaviors (parameterized logging, string concatenation, exception message construction, and similar), any code path that produces such output for a ClientRegistration instance may inadvertently disclose the client secret to a destination not intended to hold client credential material.",
+      "published": "2026-12-02T08:17:43Z",
+      "updated": "2026-12-02T19:26:40Z",
+      "analysis": {
+        "state": "not_affected",
+        "justification": "code_not_present",
+        "detail": "Not applicable. This feature is not in used."
+      },
+      "affects": [
+        {
+          "ref": "1d42ca8f-3533-4cd7-a3a7-e6d2e7bdb3c9"
+        }
+      ]
+    },
+    {
+      "id": "CVE-2026-59329",
+      "source": {
+        "name": "NVD",
+        "url": "https://nvd.nist.gov/"
+      },
+      "ratings": [
+        {
+          "source": {
+            "name": "NVD",
+            "url": "https://nvd.nist.gov/"
+          },
+          "score": 3.7,
+          "severity": "low",
+          "method": "CVSSv31",
+          "vector": "CVSS:3.1/AV:N/AC:H/PR:N/UI:N/S:U/C:L/I:N/A:N"
+        }
+      ],
+      "description": "Spring Security's reactive authentication support, AbstractUserDetailsReactiveAuthenticationManager and UserDetailsRepositoryReactiveAuthenticationManager , do not invoke the configured PasswordEncoder when a submitted username cannot be found, unlike its blocking counterpart DaoAuthenticationProvider .\n\n Because password encoding is deliberately CPU-intensive, the response time for a nonexistent username is measurably shorter than for a valid username with an incorrect password.\n\n Preconditions :\n\n \n The application authenticates using AbstractUserDetailsReactiveAuthenticationManager or a subclass, such as UserDetailsRepositoryReactiveAuthenticationManager (used by reactive .formLogin()). \n The authentication endpoint is reachable by the attacker. \n \n An unauthenticated attacker who can measure authentication response times can use this difference to enumerate valid usernames.",
+      "published": "2026-12-02T08:17:38Z",
+      "updated": "2026-12-02T19:26:40Z",
+      "analysis": {
+        "state": "not_affected",
+        "justification": "code_not_present",
+        "detail": "Not applicable. Relates to features that are not present or not enabled."
+      },
+      "affects": [
+        {
+          "ref": "925dcbc0-64bf-4139-9e36-89c383638e21"
+        }
+      ]
+    },
+    {
+      "id": "CVE-2026-59333",
+      "source": {
+        "name": "NVD",
+        "url": "https://nvd.nist.gov/"
+      },
+      "ratings": [
+        {
+          "source": {
+            "name": "NVD",
+            "url": "https://nvd.nist.gov/"
+          },
+          "score": 7.4,
+          "severity": "high",
+          "method": "CVSSv31",
+          "vector": "CVSS:3.1/AV:N/AC:H/PR:N/UI:N/S:U/C:H/I:H/A:N"
+        }
+      ],
+      "description": "Spring Security's IP address matching support, including IpAddressMatcher , IpAddressServerWebExchangeMatcher , and the InetAddressMatchers factory introduced in 7.1, matches a remote address against a configured IP address or CIDR range.\n\n When comparing addresses, the matcher compared only the leading bytes of the remote and configured addresses without first confirming that the two addresses belong to the same address family.\nBecause IPv4 and IPv6 addresses have different byte lengths, a remote address in one family whose leading bytes happened to coincide with a configured CIDR range in the other family could be reported as a match even though the families differ.\n\n Preconditions :\n\n \n The application uses IpAddressMatcher , IpAddressServerWebExchangeMatcher , or InetAddressMatchers (for example via hasIpAddress() , an internal/external network check, or an include/exclude address list) to restrict access based on the remote IP address, and \n the application's network stack can present a remote address in an address family other than the one used in the matcher's configured address or CIDR range (for example through IPv4-mapped IPv6 addresses, a dual-stack listener, or a proxy that translates between families). \n \n An attacker connecting from an address family the application administrator did not intend to permit may be able to satisfy an IP-based access-control rule and bypass the restriction.",
+      "published": "2026-12-02T08:17:38Z",
+      "updated": "2026-12-02T19:26:40Z",
+      "analysis": {
+        "state": "not_affected",
+        "justification": "code_not_present",
+        "detail": "Not applicable. Relates to features that are not present or not enabled."
+      },
+      "affects": [
+        {
+          "ref": "925dcbc0-64bf-4139-9e36-89c383638e21"
+        }
+      ]
+    },
+    {
+      "id": "CVE-2026-47842",
+      "source": {
+        "name": "NVD",
+        "url": "https://nvd.nist.gov/"
+      },
+      "ratings": [
+        {
+          "source": {
+            "name": "NVD",
+            "url": "https://nvd.nist.gov/"
+          },
+          "score": 6.5,
+          "severity": "medium",
+          "method": "CVSSv31",
+          "vector": "CVSS:3.1/AV:N/AC:L/PR:L/UI:N/S:U/C:H/I:N/A:N"
+        }
+      ],
+      "cwes": [
+        326
+      ],
+      "description": "Applications using AesBytesEncryptor with the two-argument constructor or when passing a null IV generator and CBC as the encryption mode encrypt data with AES/CBC using a null (all-zero) initialization vector.\nSpring Security 7.1.0\nSpring Security 7.0.0 - 7.0.6\nSpring Security 6.5.0 - 6.5.11\nSpring Security 6.4.0 - 6.4.18\nSpring Security 5.8.0 - 5.8.27\nSpring Security 5.7.0 - 5.7.25",
+      "published": "2026-08-26T20:17:25Z",
+      "updated": "2026-09-04T19:34:25Z",
+      "analysis": {
+        "state": "not_affected",
+        "justification": "code_not_present",
+        "detail": "Not applicable: vulnerable code/feature is not used in this product."
+      },
+      "affects": [
+        {
+          "ref": "b86aaf0a-643b-4dd6-9d67-efc577da0ee5"
+        }
+      ]
+    },
+    {
+      "id": "CVE-2026-59430",
+      "source": {
+        "name": "NVD",
+        "url": "https://nvd.nist.gov/"
+      },
+      "ratings": [
+        {
+          "source": {
+            "name": "NVD",
+            "url": "https://nvd.nist.gov/"
+          },
+          "score": 5.6,
+          "severity": "medium",
+          "method": "CVSSv31",
+          "vector": "CVSS:3.1/AV:N/AC:H/PR:N/UI:N/S:U/C:L/I:L/A:L"
+        }
+      ],
+      "cwes": [
+        917
+      ],
+      "description": "Applications which accept user-supplied Spring Expression Language (SpEL) expressions\nand evaluate them with a SimpleEvaluationContext may be vulnerable to the invocation of\nconstructors or methods through implicit type conversion, bypassing the restrictions on\nconstructor and method invocations.\n\n Specifically, an application is vulnerable when all the following conditions are met:\n\n \n The application accepts and evaluates untrusted or user-controlled SpEL expressions using\n SimpleEvaluationContext . \n The SimpleEvaluationContext uses its default type converter, or it is configured with a\n TypeConverter or ConversionService that includes the default converters of\n DefaultConversionService — for example, a DefaultConversionService or a\n ConversionService populated via DefaultConversionService.addDefaultConverters() .",
+      "published": "2026-12-02T08:17:46Z",
+      "updated": "2026-12-02T19:26:40Z",
+      "analysis": {
+        "state": "not_affected",
+        "justification": "code_not_present",
+        "detail": "Not applicable. Relates to features that are not present or not in use."
+      },
+      "affects": [
+        {
+          "ref": "f02ef25c-04c3-426c-ab08-857dcf5c07a8"
+        }
+      ]
+    },
+    {
+      "id": "CVE-2026-59431",
+      "source": {
+        "name": "NVD",
+        "url": "https://nvd.nist.gov/"
+      },
+      "ratings": [
+        {
+          "source": {
+            "name": "NVD",
+            "url": "https://nvd.nist.gov/"
+          },
+          "score": 5.3,
+          "severity": "medium",
+          "method": "CVSSv31",
+          "vector": "CVSS:3.1/AV:N/AC:L/PR:N/UI:N/S:U/C:N/I:N/A:L"
+        }
+      ],
+      "cwes": [
+        400
+      ],
+      "description": "Applications which accept user-supplied Spring Expression Language (SpEL) expressions may\nbe vulnerable to a Denial of Service (DoS) attack.\n\n Specifically, an application is vulnerable when the following condition is met:\n\n \n The application accepts and evaluates untrusted or user-controlled SpEL expressions. \n \n When this condition is met, an attacker can supply an expression that uses the collection\nselection operator to perform significantly more work than permitted by the maximum\noperations limit introduced for\n CVE-2026-41850 , which can lead to excessive CPU\nconsumption.",
+      "published": "2026-12-02T08:17:46Z",
+      "updated": "2026-12-02T19:26:40Z",
+      "analysis": {
+        "state": "not_affected",
+        "justification": "code_not_present",
+        "detail": "Not applicable. Relates to features that are not present or not in use."
+      },
+      "affects": [
+        {
+          "ref": "f02ef25c-04c3-426c-ab08-857dcf5c07a8"
+        }
+      ]
+    },
+    {
+      "id": "CVE-2026-59389",
+      "source": {
+        "name": "NVD",
+        "url": "https://nvd.nist.gov/"
+      },
+      "ratings": [
+        {
+          "source": {
+            "name": "NVD",
+            "url": "https://nvd.nist.gov/"
+          },
+          "score": 5.3,
+          "severity": "medium",
+          "method": "CVSSv31",
+          "vector": "CVSS:3.1/AV:N/AC:L/PR:N/UI:N/S:U/C:N/I:L/A:N"
+        }
+      ],
+      "description": "Spring WebFlux applications that parse multipart request are vulnerable to part smuggling when relaying multipart to downstream services.\n\n Specifically, an application is vulnerable when all the following conditions are met:\n\n \n The application is using Spring WebFlux \n The application is receiving multipart requests from untrusted sources \n The application is performing checks against the multipart content \n The application is relaying those multipart requests to downstream services \n \n When all conditions are met, an attacker can send a malicious multipart request that works around application checks\nand triggers unwanted behavior on the downstream service.",
+      "published": "2026-12-02T08:17:42Z",
+      "updated": "2026-12-02T19:26:40Z",
+      "analysis": {
+        "state": "not_affected",
+        "justification": "code_not_present",
+        "detail": "Not applicable. Relates to feature that is not used."
+      },
+      "affects": [
+        {
+          "ref": "91f0066c-888f-4f9b-80b6-5877e74eedc9"
+        }
+      ]
+    },
+    {
+      "id": "CVE-2026-59394",
+      "source": {
+        "name": "NVD",
+        "url": "https://nvd.nist.gov/"
+      },
+      "ratings": [
+        {
+          "source": {
+            "name": "NVD",
+            "url": "https://nvd.nist.gov/"
+          },
+          "score": 5.4,
+          "severity": "medium",
+          "method": "CVSSv31",
+          "vector": "CVSS:3.1/AV:N/AC:L/PR:N/UI:R/S:U/C:L/I:L/A:N"
+        }
+      ],
+      "description": "Spring Framework's UrlHandlerFilter can be used to issue redirects that send users\nto an unintended, attacker-chosen location. This is a follow-up to CVE-2026-47883.\n\n An application is affected if it uses UrlHandlerFilter to redirect requests to remove\ntrailing slashes. In that case, a specially crafted request URL can cause the filter to\ngenerate a redirect response that browsers interpret as pointing to a different origin.",
+      "published": "2026-12-02T08:17:43Z",
+      "updated": "2026-12-02T19:26:40Z",
+      "analysis": {
+        "state": "not_affected",
+        "justification": "code_not_present",
+        "detail": "Not applicable. Relates to features that are not present or not in use."
+      },
+      "affects": [
+        {
+          "ref": "91f0066c-888f-4f9b-80b6-5877e74eedc9"
+        }
+      ]
+    },
+    {
+      "id": "CVE-2026-59398",
+      "source": {
+        "name": "NVD",
+        "url": "https://nvd.nist.gov/"
+      },
+      "ratings": [
+        {
+          "source": {
+            "name": "NVD",
+            "url": "https://nvd.nist.gov/"
+          },
+          "score": 5.3,
+          "severity": "medium",
+          "method": "CVSSv31",
+          "vector": "CVSS:3.1/AV:N/AC:L/PR:N/UI:N/S:U/C:N/I:N/A:L"
+        }
+      ],
+      "description": "Spring MVC and Spring WebFlux applications that resolve the requested media type from a query parameter\nmay be vulnerable to a denial of service attack.\n\n Specifically, an application is vulnerable when all the following conditions are met:\n\n \n The application is using Spring MVC or Spring WebFlux \n The application enables parameter-based content negotiation (for example, the format query parameter) \n For Spring MVC applications, content negotiation is not restricted to registered extensions only ( useRegisteredExtensionsOnly ) \n \n When all conditions are met, an attacker can send crafted requests that cause the application to consume\nmemory without limit, eventually leading to a denial of service.",
+      "published": "2026-12-02T08:17:43Z",
+      "updated": "2026-12-02T19:26:40Z",
+      "analysis": {
+        "state": "not_affected",
+        "justification": "code_not_present",
+        "detail": "Not applicable. Relates to features that are not present or not in use."
+      },
+      "affects": [
+        {
+          "ref": "91f0066c-888f-4f9b-80b6-5877e74eedc9"
+        }
+      ]
+    },
+    {
+      "id": "CVE-2026-59419",
+      "source": {
+        "name": "NVD",
+        "url": "https://nvd.nist.gov/"
+      },
+      "ratings": [
+        {
+          "source": {
+            "name": "NVD",
+            "url": "https://nvd.nist.gov/"
+          },
+          "score": 5.9,
+          "severity": "medium",
+          "method": "CVSSv31",
+          "vector": "CVSS:3.1/AV:N/AC:H/PR:N/UI:N/S:U/C:N/I:N/A:H"
+        }
+      ],
+      "description": "Spring applications that send HTTP client requests with an HTTP method derived from untrusted input\nmay be vulnerable to a denial of service attack.\n\n Specifically, an application is vulnerable when all the following conditions are met:\n\n \n The application is using RestClient , RestTemplate or WebClient with an ObservationRegistry configured\nand Micrometer metrics enabled \n The application uses the default ClientRequestObservationConvention \n The application sends HTTP client requests with an HTTP method chosen by a remote user,\nfor example by forwarding the method of an incoming request to a downstream service \n The configured ClientHttpRequestFactory or ClientHttpConnector accepts non-standard HTTP methods \n \n When all conditions are met, an attacker can send many requests with distinct HTTP methods\nthat each create a new http.client.requests metric, eventually exhausting the application memory.",
+      "published": "2026-12-02T08:17:45Z",
+      "updated": "2026-12-02T19:26:40Z",
+      "analysis": {
+        "state": "not_affected",
+        "justification": "code_not_present",
+        "detail": "Not applicable. Relates to features that are not present or not in use."
+      },
+      "affects": [
+        {
+          "ref": "91f0066c-888f-4f9b-80b6-5877e74eedc9"
+        }
+      ]
+    },
+    {
+      "id": "CVE-2026-59429",
+      "source": {
+        "name": "NVD",
+        "url": "https://nvd.nist.gov/"
+      },
+      "ratings": [
+        {
+          "source": {
+            "name": "NVD",
+            "url": "https://nvd.nist.gov/"
+          },
+          "score": 3.7,
+          "severity": "low",
+          "method": "CVSSv31",
+          "vector": "CVSS:3.1/AV:N/AC:H/PR:N/UI:N/S:U/C:N/I:N/A:L"
+        }
+      ],
+      "cwes": [
+        770
+      ],
+      "description": "Applications may be vulnerable to a Regular Expression Denial of Service (ReDoS) attack\nif they use PathPattern with a pattern that contains a {name:regex} variable,\nand that regular expression is prone to excessive backtracking.\n\n This applies to request mappings in Spring MVC and Spring WebFlux applications, as well as\n PathPatternParser being used directly by applications.\n\n When those conditions are met, an attacker can send crafted request paths that consume\nexcessive CPU time during request matching.",
+      "published": "2026-12-02T08:17:46Z",
+      "updated": "2026-12-02T19:26:40Z",
+      "analysis": {
+        "state": "not_affected",
+        "justification": "code_not_present",
+        "detail": "Not applicable. Relates to features that are not present or not in use."
+      },
+      "affects": [
+        {
+          "ref": "91f0066c-888f-4f9b-80b6-5877e74eedc9"
+        }
+      ]
+    },
+    {
+      "id": "CVE-2026-119078",
+      "source": {
+        "name": "NVD",
+        "url": "https://nvd.nist.gov/"
+      },
+      "ratings": [
+        {
+          "source": {
+            "name": "NVD",
+            "url": "https://nvd.nist.gov/"
+          },
+          "score": 9.1,
+          "severity": "critical",
+          "method": "CVSSv31",
+          "vector": "CVSS:3.1/AV:N/AC:L/PR:N/UI:N/S:U/C:H/I:H/A:N"
+        }
+      ],
+      "cwes": [
+        684,
+        1068
+      ],
+      "description": "Apache Commons Codec's Blake3 class documented the output of its doFinalize methods as depending on any previously finalized bytes, so that consecutive calls would return different output. In fact, doFinalize does not change the hash state: calling it again without supplying more input returns the same bytes. The key-derivation example in the class Javadoc, shipped since 1.16.0, derives two keys with two consecutive doFinalize calls. Code that follows it gets identical keys, so the separation between the derived keys is lost. The same applies to any application that calls doFinalize more than once on one instance and expects new output each time.\n\n\n\nThis issue affects Apache Commons Codec from 1.16.0 before 1.23.0.\n\n\n\nVersion 1.23.0 corrects the documentation, but the behavior of doFinalize is unchanged. Upgrading alone does not fix affected code. Users should check their applications for repeated doFinalize calls on the same Blake3 instance and derive multiple keys by requesting the combined length in one call and splitting the output, as the updated Javadoc shows.",
+      "published": "2026-11-09T20:18:04Z",
+      "updated": "2026-11-12T18:17:16Z",
+      "analysis": {
+        "state": "not_affected",
+        "justification": "code_not_present",
+        "detail": "Not applicable. Relates to features that are not in use."
+      },
+      "affects": [
+        {
+          "ref": "a6f70766-74c1-4344-9d27-0372a625df70"
+        }
+      ]
+    },
+    {
+      "id": "CVE-2026-19880",
+      "source": {
+        "name": "NVD",
+        "url": "https://nvd.nist.gov/"
+      },
+      "ratings": [
+        {
+          "source": {
+            "name": "NVD",
+            "url": "https://nvd.nist.gov/"
+          },
+          "score": 6.3,
+          "severity": "medium",
+          "vector": "CVSS:4.0/AV:N/AC:L/AT:P/PR:N/UI:N/VC:L/VI:L/VA:L/SC:N/SI:N/SA:N/E:X/CR:X/IR:X/AR:X/MAV:X/MAC:X/MAT:X/MPR:X/MUI:X/MVC:X/MVI:X/MVA:X/MSC:X/MSI:X/MSA:X/S:P/AU:N/R:X/V:X/RE:M/U:Green"
+        }
+      ],
+      "cwes": [
+        22
+      ],
+      "description": "Path-traversal vulnerability in QOS.CH Sarl Logback-classic on Java (logback-classic module) allows path-traversal vulnerability. More specifically, an \nMDC-based discriminator value flows unsanitized into a nested \nFileAppender path, letting an attacker who influences that MDC value \n(e.g. via an HTTP header)\n create and append log files outside the intended directory. \n\n\nThis issue affects Logback-classic: from 0.9.14 through 1.6.2.",
+      "published": "2026-08-14T15:17:09Z",
+      "updated": "2026-08-26T16:39:50Z",
+      "analysis": {
+        "state": "not_affected",
+        "justification": "code_not_present",
+        "detail": "Not applicable: vulnerable code/feature is not used in this product."
+      },
+      "affects": [
+        {
+          "ref": "9fa58c51-c1d4-46bb-9e4b-9993c0f0c0f6"
+        }
+      ]
+    },
+    {
+      "id": "CVE-2026-104721",
+      "source": {
+        "name": "NVD",
+        "url": "https://nvd.nist.gov/"
+      },
+      "ratings": [
+        {
+          "source": {
+            "name": "NVD",
+            "url": "https://nvd.nist.gov/"
+          },
+          "score": 6.3,
+          "severity": "medium",
+          "vector": "CVSS:4.0/AV:N/AC:L/AT:P/PR:N/UI:N/VC:L/VI:L/VA:L/SC:N/SI:N/SA:N/E:X/CR:X/IR:X/AR:X/MAV:X/MAC:X/MAT:X/MPR:X/MUI:X/MVC:X/MVI:X/MVA:X/MSC:X/MSI:X/MSA:X/S:P/AU:N/R:X/V:X/RE:M/U:Green"
+        }
+      ],
+      "cwes": [
+        22
+      ],
+      "description": "Path-traversal vulnerability in QOS.CH Sarl Logback-classic on Java (logback-classic module) allows path-traversal vulnerability. More specifically, an \nMDC-based discriminator value flows unsanitized into a nested \nFileAppender path, letting an attacker who influences that MDC value \n(e.g. via an HTTP header)\n create and append log files outside the intended directory. \n\n\nThis issue affects Logback-classic: from 0.9.14 through 1.6.4.  This vulnerability is similar to CVE-2026-19880 but involves other attack techniques.",
+      "published": "2026-10-02T14:17:10Z",
+      "updated": "2026-11-13T17:17:15Z",
+      "analysis": {
+        "state": "not_affected",
+        "justification": "code_not_present",
+        "detail": "Not applicable. Relates to features that are not enabled or not in place."
+      },
+      "affects": [
+        {
+          "ref": "9fa58c51-c1d4-46bb-9e4b-9993c0f0c0f6"
+        }
+      ]
+    },
+    {
+      "id": "CVE-2026-59373",
+      "source": {
+        "name": "NVD",
+        "url": "https://nvd.nist.gov/"
+      },
+      "ratings": [
+        {
+          "source": {
+            "name": "NVD",
+            "url": "https://nvd.nist.gov/"
+          },
+          "score": 5.0,
+          "severity": "medium",
+          "method": "CVSSv31",
+          "vector": "CVSS:3.1/AV:A/AC:H/PR:N/UI:N/S:U/C:L/I:L/A:L"
+        }
+      ],
+      "description": "Spring Boot's Redis auto-configuration does not perform hostname verification when\nestablishing an SSL connection to Redis.",
+      "published": "2026-12-02T08:17:41Z",
+      "updated": "2026-12-02T19:26:40Z",
+      "analysis": {
+        "state": "not_affected",
+        "justification": "code_not_present",
+        "detail": "Not applicable. Relates to features that are not present or not enabled."
+      },
+      "affects": [
+        {
+          "ref": "1c757cc9-c280-40c5-94bf-554b13dc7520"
+        }
+      ]
+    },
+    {
+      "id": "CVE-2026-59410",
+      "source": {
+        "name": "NVD",
+        "url": "https://nvd.nist.gov/"
+      },
+      "ratings": [
+        {
+          "source": {
+            "name": "NVD",
+            "url": "https://nvd.nist.gov/"
+          },
+          "score": 6.8,
+          "severity": "medium",
+          "method": "CVSSv31",
+          "vector": "CVSS:3.1/AV:N/AC:H/PR:N/UI:N/S:C/C:H/I:N/A:N"
+        }
+      ],
+      "description": "When an InetAddressFilter is used with the JDK HttpClient factory filtering only applies to the initial request.\nRedirect targets are never filtered and one request to an attacker-supplied URL that answers 302 to an internal address returns the internal response body to the caller.",
+      "published": "2026-12-02T08:17:44Z",
+      "updated": "2026-12-02T19:26:40Z",
+      "analysis": {
+        "state": "not_affected",
+        "justification": "code_not_present",
+        "detail": "Not applicable. Relates to features that are not present or not in use."
+      },
+      "affects": [
+        {
+          "ref": "1c757cc9-c280-40c5-94bf-554b13dc7520"
+        }
+      ]
+    },
+    {
+      "id": "CVE-2026-113602",
+      "source": {
+        "name": "NVD",
+        "url": "https://nvd.nist.gov/"
+      },
+      "ratings": [
+        {
+          "source": {
+            "name": "NVD",
+            "url": "https://nvd.nist.gov/"
+          },
+          "score": 5.3,
+          "severity": "medium",
+          "method": "CVSSv31",
+          "vector": "CVSS:3.1/AV:N/AC:L/PR:N/UI:N/S:U/C:N/I:L/A:N"
+        },
+        {
+          "source": {
+            "name": "NVD",
+            "url": "https://nvd.nist.gov/"
+          },
+          "score": 6.9,
+          "severity": "medium",
+          "vector": "CVSS:4.0/AV:N/AC:L/AT:N/PR:N/UI:N/VC:N/VI:L/VA:N/SC:N/SI:N/SA:N/E:X/CR:X/IR:X/AR:X/MAV:X/MAC:X/MAT:X/MPR:X/MUI:X/MVC:X/MVI:X/MVA:X/MSC:X/MSI:X/MSA:X/S:X/AU:X/R:X/V:X/RE:X/U:X"
+        }
+      ],
+      "cwes": [
+        147
+      ],
+      "description": "json-smart through 2.6.0 contains an input validation bypass vulnerability that allows attackers to evade strict-mode trailing-data checks by inserting a literal 0x1A character. Attackers can append 0x1A and malformed content to pass JSONValue.parseStrict or isValidJsonStrict validation, creating parser differentials with downstream parsers like Jackson or Gson.",
+      "published": "2026-10-20T16:17:09Z",
+      "updated": "2026-10-20T20:06:37Z",
+      "analysis": {
+        "state": "not_affected",
+        "justification": "code_not_reachable",
+        "detail": "Not applicable. Feature not directly used."
+      },
+      "affects": [
+        {
+          "ref": "82345988-806d-4656-96aa-263247c6a552"
+        }
+      ]
+    },
+    {
+      "id": "CVE-2026-59418",
+      "source": {
+        "name": "NVD",
+        "url": "https://nvd.nist.gov/"
+      },
+      "ratings": [
+        {
+          "source": {
+            "name": "NVD",
+            "url": "https://nvd.nist.gov/"
+          },
+          "score": 5.9,
+          "severity": "medium",
+          "method": "CVSSv31",
+          "vector": "CVSS:3.1/AV:N/AC:H/PR:N/UI:N/S:U/C:N/I:N/A:H"
+        }
+      ],
+      "description": "Spring WebFlux applications that decode a request body as a stream of text lines\nmay be vulnerable to a denial of service attack.\n\n Specifically, an application is vulnerable when all the following conditions are met:\n\n \n The application is using Spring WebFlux on Reactor Netty \n The application decodes request bodies as a stream of String values, for example with bodyToFlux(String.class) \nor a Flux<String> request body \n The application configures a maxInMemorySize codec limit that is lower than the size of buffers\nproduced by the server (8KB by default with HTTP/1.1) \n \n When all conditions are met, an attacker can send crafted requests that exceed the configured limit\nand cause the application to leak pooled memory, eventually leading to a denial of service.\nApplications using the default maxInMemorySize of 256KB with default server settings are not affected.",
+      "published": "2026-12-02T08:17:45Z",
+      "updated": "2026-12-02T19:26:40Z",
+      "analysis": {
+        "state": "not_affected",
+        "justification": "code_not_present",
+        "detail": "Not applicable. Relates to features that are not present or not in use."
+      },
+      "affects": [
+        {
+          "ref": "a993972c-4fa6-42e9-b9f6-bb7b42bd9d40"
+        }
+      ]
+    },
+    {
+      "id": "CVE-2026-49236",
+      "source": {
+        "name": "NVD",
+        "url": "https://nvd.nist.gov/"
+      },
+      "ratings": [
+        {
+          "source": {
+            "name": "NVD",
+            "url": "https://nvd.nist.gov/"
+          },
+          "score": 5.3,
+          "severity": "medium",
+          "method": "CVSSv31",
+          "vector": "CVSS:3.1/AV:N/AC:L/PR:N/UI:N/S:U/C:L/I:N/A:N"
+        }
+      ],
+      "cwes": [
+        918
+      ],
+      "description": "Server-Side Request Forgery (SSRF) vulnerability in Apache XML Graphics Batik. SVG color-profile xml:base bypasses Batik external resource same-origin checks\n\n\n\nThis issue affects Apache XML Graphics Batik: through 1.19.\n\n\n\nUsers are recommended to upgrade to version 1.20, which fixes the issue.",
+      "published": "2026-11-11T14:17:43Z",
+      "updated": "2026-11-17T16:17:51Z",
+      "analysis": {
+        "state": "not_affected",
+        "justification": "code_not_reachable",
+        "detail": "Not exploitable. Batik is used in validators for rendering of SVG images in reports, however only internal SVG images are used."
+      },
+      "affects": [
+        {
+          "ref": "5987c37c-06b3-4c07-9e53-c86c2f2304a1"
+        }
+      ]
+    },
+    {
+      "id": "CVE-2026-89326",
+      "source": {
+        "name": "NVD",
+        "url": "https://nvd.nist.gov/"
+      },
+      "ratings": [
+        {
+          "source": {
+            "name": "NVD",
+            "url": "https://nvd.nist.gov/"
+          },
+          "score": 5.3,
+          "severity": "medium",
+          "method": "CVSSv31",
+          "vector": "CVSS:3.1/AV:N/AC:L/PR:N/UI:N/S:U/C:L/I:N/A:N"
+        }
+      ],
+      "cwes": [
+        346
+      ],
+      "description": "Origin Validation Error vulnerability in Apache XML Graphics Batik: the external resource same-origin check does not compare the URL protocol\n\n\n\nThis issue affects Apache XML Graphics Batik: through 1.19.\n\n\n\nUsers are recommended to upgrade to version 1.20, which fixes the issue.",
+      "published": "2026-11-11T15:17:25Z",
+      "updated": "2026-11-17T17:18:10Z",
+      "analysis": {
+        "state": "not_affected",
+        "justification": "code_not_reachable",
+        "detail": "Not exploitable. Batik is used in validators for rendering of SVG images in reports, however only internal SVG images are used."
+      },
+      "affects": [
+        {
+          "ref": "5987c37c-06b3-4c07-9e53-c86c2f2304a1"
+        }
+      ]
+    },
+    {
+      "id": "CVE-2026-90993",
+      "source": {
+        "name": "NVD",
+        "url": "https://nvd.nist.gov/"
+      },
+      "ratings": [
+        {
+          "source": {
+            "name": "NVD",
+            "url": "https://nvd.nist.gov/"
+          },
+          "score": 7.5,
+          "severity": "high",
+          "method": "CVSSv31",
+          "vector": "CVSS:3.1/AV:N/AC:L/PR:N/UI:N/S:U/C:H/I:N/A:N"
+        }
+      ],
+      "cwes": [
+        611
+      ],
+      "description": "XXE vulnerability in Apache XML Graphics Batik.\n\n\n\nThis issue affects Apache XML Graphics Batik: through 1.19.\n\n\n\nUsers are recommended to upgrade to version 1.20, which fixes the issue.",
+      "published": "2026-11-11T11:17:22Z",
+      "updated": "2026-11-17T16:17:55Z",
+      "analysis": {
+        "state": "not_affected",
+        "justification": "code_not_reachable",
+        "detail": "Not exploitable. Batik is used in validators for rendering of SVG images in reports, however only internal SVG images are used."
+      },
+      "affects": [
+        {
+          "ref": "c1f4061a-c6cb-461e-a0a0-b531e54695c1"
+        }
+      ]
+    },
+    {
+      "id": "CVE-2026-40853",
+      "source": {
+        "name": "NVD",
+        "url": "https://nvd.nist.gov/"
+      },
+      "ratings": [
+        {
+          "source": {
+            "name": "NVD",
+            "url": "https://nvd.nist.gov/"
+          },
+          "score": 5.4,
+          "severity": "medium",
+          "method": "CVSSv31",
+          "vector": "CVSS:3.1/AV:N/AC:L/PR:L/UI:R/S:C/C:L/I:L/A:N"
+        }
+      ],
+      "cwes": [
+        79
+      ],
+      "description": "A Cross-Site Scripting via Unencoded Font Metadata in Apache Batik SVGFont.\n\n\n\nThis issue affects Apache XML Graphics Batik: through 1.19.\n\n\n\nUsers are recommended to upgrade to version 1.20, which fixes the issue.",
+      "published": "2026-11-11T14:17:40Z",
+      "updated": "2026-11-17T16:17:51Z",
+      "analysis": {
+        "state": "not_affected",
+        "justification": "code_not_reachable",
+        "detail": "Not exploitable. Batik is used in validators for rendering of SVG images in reports, however only internal SVG images are used."
+      },
+      "affects": [
+        {
+          "ref": "87d707c7-bacb-4be3-b162-f2bac848e411"
+        }
+      ]
+    },
+    {
+      "id": "CVE-2026-44929",
+      "source": {
+        "name": "NVD",
+        "url": "https://nvd.nist.gov/"
+      },
+      "ratings": [
+        {
+          "source": {
+            "name": "NVD",
+            "url": "https://nvd.nist.gov/"
+          },
+          "score": 7.5,
+          "severity": "high",
+          "method": "CVSSv31",
+          "vector": "CVSS:3.1/AV:N/AC:L/PR:N/UI:N/S:U/C:H/I:N/A:N"
+        }
+      ],
+      "cwes": [
+        918
+      ],
+      "description": "Server-Side Request Forgery (SSRF) vulnerability in Apache XML Graphics Batik.\n\n\n\nThis issue affects Apache XML Graphics Batik: through 1.19.\n\n\n\nUsers are recommended to upgrade to version 1.20, which fixes the issue.",
+      "published": "2026-11-11T15:17:23Z",
+      "updated": "2026-11-17T17:18:08Z",
+      "analysis": {
+        "state": "not_affected",
+        "justification": "code_not_reachable",
+        "detail": "Not exploitable. Batik is used in validators for rendering of SVG images in reports, however only internal SVG images are used."
+      },
+      "affects": [
+        {
+          "ref": "af6124bc-4e88-4adf-b973-75ae93fce77a"
+        }
+      ]
+    },
+    {
+      "id": "CVE-2025-1647",
+      "source": {
+        "name": "NVD",
+        "url": "https://nvd.nist.gov/"
+      },
+      "ratings": [
+        {
+          "source": {
+            "name": "NVD",
+            "url": "https://nvd.nist.gov/"
+          },
+          "score": 5.6,
+          "severity": "medium",
+          "method": "CVSSv31",
+          "vector": "CVSS:3.1/AV:N/AC:H/PR:N/UI:N/S:U/C:L/I:L/A:L"
+        }
+      ],
+      "cwes": [
+        79
+      ],
+      "description": "Improper Neutralization of Input During Web Page Generation (XSS or 'Cross-site Scripting') vulnerability in Bootstrap allows Cross-Site Scripting (XSS).This issue affects Bootstrap: from 3.4.1 before 4.0.0.",
+      "published": "2025-05-15T17:15:47Z",
+      "updated": "2026-10-09T10:16:36Z",
+      "analysis": {
+        "state": "not_affected",
+        "justification": "code_not_present",
+        "detail": "Not applicable: vulnerable code/feature is not used in this product."
+      },
+      "affects": [
+        {
+          "ref": "87a8bf36-8ade-418f-a620-6ab5dfc204f4"
+        }
+      ]
+    },
+    {
+      "id": "CVE-2024-6485",
+      "source": {
+        "name": "NVD",
+        "url": "https://nvd.nist.gov/"
+      },
+      "ratings": [
+        {
+          "source": {
+            "name": "NVD",
+            "url": "https://nvd.nist.gov/"
+          },
+          "score": 6.4,
+          "severity": "medium",
+          "method": "CVSSv31",
+          "vector": "CVSS:3.1/AV:N/AC:H/PR:N/UI:R/S:U/C:H/I:L/A:L"
+        }
+      ],
+      "cwes": [
+        79
+      ],
+      "description": "A security vulnerability has been discovered in bootstrap that could enable Cross-Site Scripting (XSS) attacks. The vulnerability is associated with the data-loading-text attribute within the button plugin. This vulnerability can be exploited by injecting malicious JavaScript code into the attribute, which would then be executed when the button's loading state is triggered.",
+      "published": "2024-07-11T17:15:17Z",
+      "updated": "2026-06-17T08:18:06Z",
+      "analysis": {
+        "state": "not_affected",
+        "justification": "code_not_present",
+        "detail": "Not applicable: vulnerable code/feature is not used in this product."
+      },
+      "affects": [
+        {
+          "ref": "87a8bf36-8ade-418f-a620-6ab5dfc204f4"
+        }
+      ]
+    },
+    {
+      "id": "CVE-2026-93879",
+      "source": {
+        "name": "NVD",
+        "url": "https://nvd.nist.gov/"
+      },
+      "ratings": [
+        {
+          "source": {
+            "name": "NVD",
+            "url": "https://nvd.nist.gov/"
+          },
+          "score": 7.5,
+          "severity": "high",
+          "method": "CVSSv31",
+          "vector": "CVSS:3.1/AV:N/AC:L/PR:N/UI:N/S:U/C:N/I:N/A:H"
+        }
+      ],
+      "cwes": [
+        400
+      ],
+      "description": "Hibernate Validator could allow a remote attacker to cause a denial of service due to uncontrolled resource consumption resulting from improper escaping of user-controlled data in Expression Language (EL) expressions.",
+      "published": "2026-11-08T19:17:43Z",
+      "updated": "2026-11-09T15:17:22Z",
+      "analysis": {
+        "state": "not_affected",
+        "justification": "code_not_reachable",
+        "detail": "Not applicable. Relates to a feature that is not enabled or not exploitable."
+      },
+      "affects": [
+        {
+          "ref": "32ba0f41-e556-471f-9ae0-a6498a95c40c"
+        }
+      ]
+    },
+    {
+      "id": "CVE-2026-116830",
+      "source": {
+        "name": "NVD",
+        "url": "https://nvd.nist.gov/"
+      },
+      "ratings": [
+        {
+          "source": {
+            "name": "NVD",
+            "url": "https://nvd.nist.gov/"
+          },
+          "score": 7.5,
+          "severity": "high",
+          "method": "CVSSv31",
+          "vector": "CVSS:3.1/AV:N/AC:L/PR:N/UI:N/S:U/C:N/I:N/A:H"
+        }
+      ],
+      "cwes": [
+        772
+      ],
+      "description": "Missing release of resource after effective lifetime vulnerability in Apache Tomcat's HTTP/2 initial connection handling leads to DoS.\n\n\n\nThis issue affects Apache Tomcat: from 11.0.0-M1 through 11.0.27, from 10.1.0-M1 through 10.1.61, from 9.0.20 through 9.0.123.\n\n\n\nUsers are recommended to upgrade to version 11.0.29, 10.1.62 or 9.0.124, which fix the issue.\nNote: Tomcat 11.0.28 was not released",
+      "published": "2026-11-19T22:17:58Z",
+      "updated": "2026-11-20T19:18:36Z",
+      "analysis": {
+        "state": "not_affected",
+        "justification": "code_not_reachable",
+        "detail": "Not applicable. Tomcat runs in embedded mode and the relevant feature is not active."
+      },
+      "affects": [
+        {
+          "ref": "7495154a-afb0-4663-a3bc-455145b97931"
+        }
+      ]
+    },
+    {
+      "id": "CVE-2026-59413",
+      "source": {
+        "name": "NVD",
+        "url": "https://nvd.nist.gov/"
+      },
+      "ratings": [
+        {
+          "source": {
+            "name": "NVD",
+            "url": "https://nvd.nist.gov/"
+          },
+          "score": 5.3,
+          "severity": "medium",
+          "method": "CVSSv31",
+          "vector": "CVSS:3.1/AV:N/AC:L/PR:N/UI:N/S:U/C:L/I:N/A:N"
+        }
+      ],
+      "description": "When accessing an actuator endpoint over HTTP that includes a @Selector method parameter it possible to set the value using a query parameter rather than the path.\nThis may allow security matching rules to be bypassed.",
+      "published": "2026-12-02T08:17:45Z",
+      "updated": "2026-12-02T19:26:40Z",
+      "analysis": {
+        "state": "not_affected",
+        "justification": "code_not_present",
+        "detail": "Not applicable. Relates to features that are not present or not in use."
+      },
+      "affects": [
+        {
+          "ref": "9f3f46a6-17d8-499d-96ca-f3bbab020650"
+        }
+      ]
+    },
+    {
+      "id": "CVE-2026-136410",
+      "source": {
+        "name": "NVD",
+        "url": "https://nvd.nist.gov/"
+      },
+      "ratings": [
+        {
+          "source": {
+            "name": "NVD",
+            "url": "https://nvd.nist.gov/"
+          },
+          "score": 9.0,
+          "severity": "critical",
+          "method": "CVSSv31",
+          "vector": "CVSS:3.1/AV:N/AC:H/PR:N/UI:N/S:C/C:H/I:H/A:H"
+        },
+        {
+          "source": {
+            "name": "NVD",
+            "url": "https://nvd.nist.gov/"
+          },
+          "score": 9.5,
+          "severity": "critical",
+          "vector": "CVSS:4.0/AV:N/AC:H/AT:P/PR:N/UI:N/VC:H/VI:H/VA:H/SC:H/SI:H/SA:H/E:X/CR:X/IR:X/AR:X/MAV:X/MAC:X/MAT:X/MPR:X/MUI:X/MVC:X/MVI:X/MVA:X/MSC:X/MSI:X/MSA:X/S:X/AU:X/R:X/V:X/RE:X/U:X"
+        }
+      ],
+      "cwes": [
+        917
+      ],
+      "description": "Thymeleaf before 3.1.6.RELEASE contains a restricted expression mode bypass vulnerability that allows unauthenticated remote attackers to perform forbidden actions through improperly scoped expression objects. Attackers can inject input into restricted contexts like preprocessing, th:utext, th:on* handlers, fragment names, or TEXT templates to escalate server-side template injection.",
+      "published": "2026-11-24T19:18:16Z",
+      "updated": "2026-11-24T21:18:20Z",
+      "analysis": {
+        "state": "not_affected",
+        "justification": "code_not_reachable",
+        "detail": "Not applicable. Unvalidated user input never reaches Thymeleaf expressions."
+      },
+      "affects": [
+        {
+          "ref": "194aa8d6-947d-44dc-afae-272e3cc66ecb"
+        },
+        {
+          "ref": "b89b55d1-50a0-4d10-91c8-46404ee27d49"
+        }
+      ]
+    },
     {
       "id": "CVE-2026-114938",
       "source": {
@@ -93,7 +2868,7 @@
       ],
       "description": "Vulnerability in the Oracle Java SE, Oracle GraalVM for JDK, Oracle GraalVM Enterprise Edition product of Oracle Java SE (component: Compiler).  Supported versions that are affected are Oracle Java SE: 8u511b33-perf, 17.0.21.0.3, 21.0.13.0.3, 25.0.5.0.3, 27.0.1.0.3; Oracle GraalVM for JDK: 17.0.21.0.3 and  21.0.13.0.3; Oracle GraalVM Enterprise Edition: 21.3.20.0.3. Difficult to exploit vulnerability allows unauthenticated attacker with network access via multiple protocols to compromise Oracle Java SE, Oracle GraalVM for JDK, Oracle GraalVM Enterprise Edition.  Successful attacks of this vulnerability can result in takeover of Oracle Java SE, Oracle GraalVM for JDK, Oracle GraalVM Enterprise Edition. Note: This vulnerability can only be exploited by supplying data to APIs in the specified Component without using Untrusted Java Web Start applications or Untrusted Java applets, such as through a web service. CVSS 3.1 Base Score 8.1 (Confidentiality, Integrity and Availability impacts).  CVSS Vector: (CVSS:3.1/AV:N/AC:H/PR:N/UI:N/S:U/C:H/I:H/A:H).",
       "published": "2026-11-17T22:18:23Z",
-      "updated": "2026-11-17T22:18:23Z",
+      "updated": "2026-12-01T12:17:28Z",
       "analysis": {
         "state": "exploitable",
         "detail": "Exploitable. Users are advised to upgrade to the latest patched release."

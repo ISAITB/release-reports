@@ -123,7 +123,9 @@ summary of the vulnerability status of each release so that a status check does 
             "falsePositive": 0,
             "resolved": 0,
             "assessmentInProgress": false
-          }
+          },
+          "monitored": false,
+          "monitoredUntil": "YYYY-MM-DD"
         }
       }
     }
@@ -140,6 +142,10 @@ summary of the vulnerability status of each release so that a status check does 
   score; `score` is the CVSS base score (rating of CVSS v3.1 if available, otherwise v3.0, v4.0 or v2) and is omitted
   when the vulnerability has none. `assessmentInProgress` is `true` while new findings for the
   release are being assessed, in which case the counts are those of the last published VDR.
+- `monitored` and `monitoredUntil` are only present for releases that are no longer monitored for new
+  vulnerabilities (`monitored` is then `false`). The reports of such a release are no longer updated: they list the
+  vulnerabilities detected up to `monitoredUntil`, the date monitoring ended, and later-disclosed vulnerabilities
+  may also affect it. Releases without these fields are actively monitored.
 
 ## Machine-to-machine access
 

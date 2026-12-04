@@ -1,10 +1,10 @@
 {
   "bomFormat": "CycloneDX",
   "specVersion": "1.5",
-  "serialNumber": "urn:uuid:72bb99c1-7763-45ea-97e2-edc3cb830f85",
+  "serialNumber": "urn:uuid:0357a0d3-6bd9-4945-8850-42a7f3899eb0",
   "version": 1,
   "metadata": {
-    "timestamp": "2026-12-03T16:56:22Z",
+    "timestamp": "2026-12-04T08:52:07Z",
     "tools": {
       "components": [
         {
@@ -26234,63 +26234,6 @@
     },
     {
       "type": "library",
-      "bom-ref": "e7f96817-63c5-4fba-87cd-0023794f27b0",
-      "group": "org.reflections",
-      "name": "reflections",
-      "version": "0.10.2",
-      "scope": "required",
-      "hashes": [
-        {
-          "alg": "MD5",
-          "content": "1d0070839d825f57fe6f4d8e2a82989b"
-        },
-        {
-          "alg": "SHA-1",
-          "content": "b638d7ca0e0fe0146b60a0e7ba232ad852a73b31"
-        },
-        {
-          "alg": "SHA-256",
-          "content": "938a2d08fe54050d7610b944d8ddc3a09355710d9e6be0aac838dbc04e9a2825"
-        },
-        {
-          "alg": "SHA-384",
-          "content": "2604ea7e2330b2c60dbc4177076b50b28a056083fe34cca9005b63f7efbba4d8513d1f21b56c296a73292b2003ce1722"
-        },
-        {
-          "alg": "SHA-512",
-          "content": "d04700d4b6d3f28faa611e10ce863df1d6c82dfc6dd1b27cb910e44c19089ca08bef939e2bca7bc79274836f8e9d8801c4326232d24a38dba0a4893a20c7c42c"
-        },
-        {
-          "alg": "SHA3-256",
-          "content": "b1c978e8eb1bc3826d310deba7adfd02f0a90978dcd67867aa3f373a196e4caf"
-        },
-        {
-          "alg": "SHA3-512",
-          "content": "023c9a40f84b7f822f6d62f6a6ea3fc09ebcd489916085cb501818cd2c6af69e2561b2217c6d5d2cb8d99d87399343df2f863aa919e80d0a49502a5362f8744c"
-        },
-        {
-          "alg": "SHA3-384",
-          "content": "7b5b12126cc3efb23335cdf73e01b19d714c17072038dc03534f1f596f2cdbe4b8d224e806326b1e7bd82a1eaf221a54"
-        }
-      ],
-      "licenses": [
-        {
-          "license": {
-            "id": "WTFPL",
-            "url": "http://www.wtfpl.net/"
-          }
-        }
-      ],
-      "purl": "pkg:maven/org.reflections/reflections@0.10.2",
-      "externalReferences": [
-        {
-          "type": "website",
-          "url": "http://github.com/ronmamo/reflections"
-        }
-      ]
-    },
-    {
-      "type": "library",
       "bom-ref": "058a4be4-3ec5-4639-9978-82e2e7daef4e",
       "group": "org.reflections",
       "name": "reflections",
@@ -26352,6 +26295,63 @@
         {
           "type": "vcs",
           "url": "https://github.com/ronmamo/reflections/issues"
+        }
+      ]
+    },
+    {
+      "type": "library",
+      "bom-ref": "e7f96817-63c5-4fba-87cd-0023794f27b0",
+      "group": "org.reflections",
+      "name": "reflections",
+      "version": "0.10.2",
+      "scope": "required",
+      "hashes": [
+        {
+          "alg": "MD5",
+          "content": "1d0070839d825f57fe6f4d8e2a82989b"
+        },
+        {
+          "alg": "SHA-1",
+          "content": "b638d7ca0e0fe0146b60a0e7ba232ad852a73b31"
+        },
+        {
+          "alg": "SHA-256",
+          "content": "938a2d08fe54050d7610b944d8ddc3a09355710d9e6be0aac838dbc04e9a2825"
+        },
+        {
+          "alg": "SHA-384",
+          "content": "2604ea7e2330b2c60dbc4177076b50b28a056083fe34cca9005b63f7efbba4d8513d1f21b56c296a73292b2003ce1722"
+        },
+        {
+          "alg": "SHA-512",
+          "content": "d04700d4b6d3f28faa611e10ce863df1d6c82dfc6dd1b27cb910e44c19089ca08bef939e2bca7bc79274836f8e9d8801c4326232d24a38dba0a4893a20c7c42c"
+        },
+        {
+          "alg": "SHA3-256",
+          "content": "b1c978e8eb1bc3826d310deba7adfd02f0a90978dcd67867aa3f373a196e4caf"
+        },
+        {
+          "alg": "SHA3-512",
+          "content": "023c9a40f84b7f822f6d62f6a6ea3fc09ebcd489916085cb501818cd2c6af69e2561b2217c6d5d2cb8d99d87399343df2f863aa919e80d0a49502a5362f8744c"
+        },
+        {
+          "alg": "SHA3-384",
+          "content": "7b5b12126cc3efb23335cdf73e01b19d714c17072038dc03534f1f596f2cdbe4b8d224e806326b1e7bd82a1eaf221a54"
+        }
+      ],
+      "licenses": [
+        {
+          "license": {
+            "id": "WTFPL",
+            "url": "http://www.wtfpl.net/"
+          }
+        }
+      ],
+      "purl": "pkg:maven/org.reflections/reflections@0.10.2",
+      "externalReferences": [
+        {
+          "type": "website",
+          "url": "http://github.com/ronmamo/reflections"
         }
       ]
     },
@@ -29971,63 +29971,6 @@
     },
     {
       "type": "library",
-      "bom-ref": "65856680-0a69-43a9-942f-80d051f054c8",
-      "group": "org.glassfish.jaxb",
-      "name": "txw2",
-      "version": "4.0.5",
-      "scope": "required",
-      "hashes": [
-        {
-          "alg": "MD5",
-          "content": "2f5aa7dbd5e326562cff6ce720a1485a"
-        },
-        {
-          "alg": "SHA-1",
-          "content": "f36a4ef12120a9bb06d766d6a0e54b144fd7ed98"
-        },
-        {
-          "alg": "SHA-256",
-          "content": "917355bc451481f30d043b24d123110517966af34383901773882810dca480e5"
-        },
-        {
-          "alg": "SHA-384",
-          "content": "079acdca257a1462fe0332baa25e3f61078344dab4373a4509792d975bb236d592337a011f4230fac606658edf190112"
-        },
-        {
-          "alg": "SHA-512",
-          "content": "d130f42d36661b536d96bcc15f58b34a8b7bb7a55260a4c763b99a34576fde946fc18f2d28fdb7a5eabe8162e90a1e71308f9a34341fb7cd850a41aa3b88bd49"
-        },
-        {
-          "alg": "SHA3-256",
-          "content": "a4818a127bef0476caed634d9f11636085049b4072a48ab6f69b7c493c75aef6"
-        },
-        {
-          "alg": "SHA3-512",
-          "content": "021fdea3e5e583e8c06d2d07971231c99d82247e89a2209dac0b92ec88667bffae28c413a663a121fd13bc88d28fa35505c51fa7b782b98ad28828742fb484f8"
-        },
-        {
-          "alg": "SHA3-384",
-          "content": "ef0875a42b7781410d46493f91e48fc51493d8488ede3e6f519fe8f25664022ef1ca9fff4a76834eadc55cad4add7f1b"
-        }
-      ],
-      "licenses": [
-        {
-          "license": {
-            "id": "BSD-3-Clause",
-            "url": "http://www.eclipse.org/org/documents/edl-v10.php"
-          }
-        }
-      ],
-      "purl": "pkg:maven/org.glassfish.jaxb/txw2@4.0.5",
-      "externalReferences": [
-        {
-          "type": "website",
-          "url": "https://eclipse-ee4j.github.io/jaxb-ri/"
-        }
-      ]
-    },
-    {
-      "type": "library",
       "bom-ref": "54fb5d14-6b8d-455d-8839-0b065dd7647d",
       "group": "org.glassfish.jaxb",
       "name": "txw2",
@@ -30092,6 +30035,63 @@
         {
           "type": "vcs",
           "url": "https://github.com/eclipse-ee4j/jaxb-ri.git/jaxb-txw-parent/txw2"
+        }
+      ]
+    },
+    {
+      "type": "library",
+      "bom-ref": "65856680-0a69-43a9-942f-80d051f054c8",
+      "group": "org.glassfish.jaxb",
+      "name": "txw2",
+      "version": "4.0.5",
+      "scope": "required",
+      "hashes": [
+        {
+          "alg": "MD5",
+          "content": "2f5aa7dbd5e326562cff6ce720a1485a"
+        },
+        {
+          "alg": "SHA-1",
+          "content": "f36a4ef12120a9bb06d766d6a0e54b144fd7ed98"
+        },
+        {
+          "alg": "SHA-256",
+          "content": "917355bc451481f30d043b24d123110517966af34383901773882810dca480e5"
+        },
+        {
+          "alg": "SHA-384",
+          "content": "079acdca257a1462fe0332baa25e3f61078344dab4373a4509792d975bb236d592337a011f4230fac606658edf190112"
+        },
+        {
+          "alg": "SHA-512",
+          "content": "d130f42d36661b536d96bcc15f58b34a8b7bb7a55260a4c763b99a34576fde946fc18f2d28fdb7a5eabe8162e90a1e71308f9a34341fb7cd850a41aa3b88bd49"
+        },
+        {
+          "alg": "SHA3-256",
+          "content": "a4818a127bef0476caed634d9f11636085049b4072a48ab6f69b7c493c75aef6"
+        },
+        {
+          "alg": "SHA3-512",
+          "content": "021fdea3e5e583e8c06d2d07971231c99d82247e89a2209dac0b92ec88667bffae28c413a663a121fd13bc88d28fa35505c51fa7b782b98ad28828742fb484f8"
+        },
+        {
+          "alg": "SHA3-384",
+          "content": "ef0875a42b7781410d46493f91e48fc51493d8488ede3e6f519fe8f25664022ef1ca9fff4a76834eadc55cad4add7f1b"
+        }
+      ],
+      "licenses": [
+        {
+          "license": {
+            "id": "BSD-3-Clause",
+            "url": "http://www.eclipse.org/org/documents/edl-v10.php"
+          }
+        }
+      ],
+      "purl": "pkg:maven/org.glassfish.jaxb/txw2@4.0.5",
+      "externalReferences": [
+        {
+          "type": "website",
+          "url": "https://eclipse-ee4j.github.io/jaxb-ri/"
         }
       ]
     },
@@ -30249,47 +30249,47 @@
     },
     {
       "type": "library",
-      "bom-ref": "dcd720a0-62df-4b2d-9d6b-69f53c4596bf",
-      "author": "Shahar Soel",
-      "group": "@chevrotain",
+      "bom-ref": "0a94401e-0813-457e-9efe-074c9c508aa0",
+      "author": "Anthony Fu",
+      "group": "@antfu",
       "name": "utils",
-      "version": "11.0.3",
-      "description": "common utilities",
+      "version": "8.1.1",
+      "description": "Opinionated collection of common JavaScript / TypeScript utils by @antfu",
       "scope": "optional",
       "licenses": [
         {
           "license": {
-            "id": "Apache-2.0"
+            "id": "MIT"
           }
         }
       ],
-      "purl": "pkg:npm/%40chevrotain/utils@11.0.3",
+      "purl": "pkg:npm/%40antfu/utils@8.1.1",
       "externalReferences": [
         {
           "type": "distribution",
-          "url": "https://registry.npmjs.org/@chevrotain/utils/-/utils-11.0.3.tgz",
+          "url": "https://registry.npmjs.org/@antfu/utils/-/utils-8.1.1.tgz",
           "comment": "as detected from npm-ls property \"resolved\" and property \"integrity\""
         },
         {
           "type": "issue-tracker",
-          "url": "https://github.com/Chevrotain/chevrotain/issues",
+          "url": "https://github.com/antfu/utils/issues",
           "comment": "as detected from PackageJson property \"bugs.url\""
         },
         {
           "type": "vcs",
-          "url": "git://github.com/Chevrotain/chevrotain.git",
+          "url": "git+https://github.com/antfu/utils.git",
           "comment": "as detected from PackageJson property \"repository.url\""
         },
         {
           "type": "website",
-          "url": "https://github.com/Chevrotain/chevrotain#readme",
+          "url": "https://github.com/antfu/utils#readme",
           "comment": "as detected from PackageJson property \"homepage\""
         }
       ],
       "properties": [
         {
           "name": "cdx:npm:package:path",
-          "value": "node_modules/@chevrotain/utils"
+          "value": "node_modules/@antfu/utils"
         }
       ]
     },
@@ -30341,47 +30341,47 @@
     },
     {
       "type": "library",
-      "bom-ref": "0a94401e-0813-457e-9efe-074c9c508aa0",
-      "author": "Anthony Fu",
-      "group": "@antfu",
+      "bom-ref": "dcd720a0-62df-4b2d-9d6b-69f53c4596bf",
+      "author": "Shahar Soel",
+      "group": "@chevrotain",
       "name": "utils",
-      "version": "8.1.1",
-      "description": "Opinionated collection of common JavaScript / TypeScript utils by @antfu",
+      "version": "11.0.3",
+      "description": "common utilities",
       "scope": "optional",
       "licenses": [
         {
           "license": {
-            "id": "MIT"
+            "id": "Apache-2.0"
           }
         }
       ],
-      "purl": "pkg:npm/%40antfu/utils@8.1.1",
+      "purl": "pkg:npm/%40chevrotain/utils@11.0.3",
       "externalReferences": [
         {
           "type": "distribution",
-          "url": "https://registry.npmjs.org/@antfu/utils/-/utils-8.1.1.tgz",
+          "url": "https://registry.npmjs.org/@chevrotain/utils/-/utils-11.0.3.tgz",
           "comment": "as detected from npm-ls property \"resolved\" and property \"integrity\""
         },
         {
           "type": "issue-tracker",
-          "url": "https://github.com/antfu/utils/issues",
+          "url": "https://github.com/Chevrotain/chevrotain/issues",
           "comment": "as detected from PackageJson property \"bugs.url\""
         },
         {
           "type": "vcs",
-          "url": "git+https://github.com/antfu/utils.git",
+          "url": "git://github.com/Chevrotain/chevrotain.git",
           "comment": "as detected from PackageJson property \"repository.url\""
         },
         {
           "type": "website",
-          "url": "https://github.com/antfu/utils#readme",
+          "url": "https://github.com/Chevrotain/chevrotain#readme",
           "comment": "as detected from PackageJson property \"homepage\""
         }
       ],
       "properties": [
         {
           "name": "cdx:npm:package:path",
-          "value": "node_modules/@antfu/utils"
+          "value": "node_modules/@chevrotain/utils"
         }
       ]
     },
@@ -30827,6 +30827,63 @@
     },
     {
       "type": "library",
+      "bom-ref": "7e13cb1e-278b-4977-8932-9d652bf9d1e1",
+      "group": "wsdl4j",
+      "name": "wsdl4j",
+      "version": "1.6.3",
+      "scope": "required",
+      "hashes": [
+        {
+          "alg": "MD5",
+          "content": "cfc28d89625c5e88589aec7a9aee0208"
+        },
+        {
+          "alg": "SHA-1",
+          "content": "6d106a6845a3d3477a1560008479312888e94f2f"
+        },
+        {
+          "alg": "SHA-256",
+          "content": "740f448e6b3bc110e02f4a1e56fb57672e732d2ecaf29ae15835051ae8af4725"
+        },
+        {
+          "alg": "SHA-384",
+          "content": "19b91e5508f5e33b8d7c4ad41d3d679d34c0f7b43651f19c7962f534322e6cb768595430a115df82eaf66905a4a71996"
+        },
+        {
+          "alg": "SHA-512",
+          "content": "3779363efe4b7cf23bfc68388f3c6b5105dedb9192080f144534fcacc8a77014f9f3eb3ae1927344a267364c24deedebf25e306f80dfc293851973685cc58c52"
+        },
+        {
+          "alg": "SHA3-256",
+          "content": "8429876fe0bd0d4bf98130c31856f6accccd2af5986b459689f7b5b49f4bdeff"
+        },
+        {
+          "alg": "SHA3-512",
+          "content": "915711a72ea5b1773e3336afcaed273d65283e5e93ddf35a12b8473951cfd3e1454bf782945c7da5399922dda46277054185b182136f2dbc356d43adb8afec8c"
+        },
+        {
+          "alg": "SHA3-384",
+          "content": "ca2e435e6d94fea0b1d025f16b7b540aeb84bb5ef286139fa42c04443d5ec87b5663863a761f125dc4a8114148c89ff4"
+        }
+      ],
+      "licenses": [
+        {
+          "license": {
+            "name": "CPL",
+            "url": "http://www.opensource.org/licenses/cpl1.0.txt"
+          }
+        }
+      ],
+      "purl": "pkg:maven/wsdl4j/wsdl4j@1.6.3",
+      "externalReferences": [
+        {
+          "type": "website",
+          "url": "http://sf.net/projects/wsdl4j"
+        }
+      ]
+    },
+    {
+      "type": "library",
       "bom-ref": "5fb5a76e-23f7-4979-9941-7e21b76fc133",
       "group": "wsdl4j",
       "name": "wsdl4j",
@@ -30884,63 +30941,6 @@
         {
           "type": "vcs",
           "url": "http://wsdl4j.cvs.sourceforge.net/wsdl4j"
-        }
-      ]
-    },
-    {
-      "type": "library",
-      "bom-ref": "7e13cb1e-278b-4977-8932-9d652bf9d1e1",
-      "group": "wsdl4j",
-      "name": "wsdl4j",
-      "version": "1.6.3",
-      "scope": "required",
-      "hashes": [
-        {
-          "alg": "MD5",
-          "content": "cfc28d89625c5e88589aec7a9aee0208"
-        },
-        {
-          "alg": "SHA-1",
-          "content": "6d106a6845a3d3477a1560008479312888e94f2f"
-        },
-        {
-          "alg": "SHA-256",
-          "content": "740f448e6b3bc110e02f4a1e56fb57672e732d2ecaf29ae15835051ae8af4725"
-        },
-        {
-          "alg": "SHA-384",
-          "content": "19b91e5508f5e33b8d7c4ad41d3d679d34c0f7b43651f19c7962f534322e6cb768595430a115df82eaf66905a4a71996"
-        },
-        {
-          "alg": "SHA-512",
-          "content": "3779363efe4b7cf23bfc68388f3c6b5105dedb9192080f144534fcacc8a77014f9f3eb3ae1927344a267364c24deedebf25e306f80dfc293851973685cc58c52"
-        },
-        {
-          "alg": "SHA3-256",
-          "content": "8429876fe0bd0d4bf98130c31856f6accccd2af5986b459689f7b5b49f4bdeff"
-        },
-        {
-          "alg": "SHA3-512",
-          "content": "915711a72ea5b1773e3336afcaed273d65283e5e93ddf35a12b8473951cfd3e1454bf782945c7da5399922dda46277054185b182136f2dbc356d43adb8afec8c"
-        },
-        {
-          "alg": "SHA3-384",
-          "content": "ca2e435e6d94fea0b1d025f16b7b540aeb84bb5ef286139fa42c04443d5ec87b5663863a761f125dc4a8114148c89ff4"
-        }
-      ],
-      "licenses": [
-        {
-          "license": {
-            "name": "CPL",
-            "url": "http://www.opensource.org/licenses/cpl1.0.txt"
-          }
-        }
-      ],
-      "purl": "pkg:maven/wsdl4j/wsdl4j@1.6.3",
-      "externalReferences": [
-        {
-          "type": "website",
-          "url": "http://sf.net/projects/wsdl4j"
         }
       ]
     },
@@ -31613,67 +31613,6 @@
     },
     {
       "type": "library",
-      "bom-ref": "ae25fb78-3d4c-4cf2-b79a-ce6ea203799a",
-      "group": "org.xmlresolver",
-      "name": "xmlresolver",
-      "version": "5.3.3",
-      "description": "An XML entity/uri resolver",
-      "scope": "required",
-      "hashes": [
-        {
-          "alg": "MD5",
-          "content": "e883f28e14ce902f66941bd8bc25233a"
-        },
-        {
-          "alg": "SHA-1",
-          "content": "1b838b0d69eef8d46c813d88a604e3cb4c6035fe"
-        },
-        {
-          "alg": "SHA-256",
-          "content": "1fe4d5b92f708dcdb82dbce12919e0171e6b5ca62c6dca6220483625098feb5f"
-        },
-        {
-          "alg": "SHA-384",
-          "content": "78c42fec61b2008f922152fdee78811bec25da32a27adce0eb228297b62b586bb8d7bd344fac914962c2d0393f66de32"
-        },
-        {
-          "alg": "SHA-512",
-          "content": "e426f802202b69004b94d7ff67c907b1e10e3005854ed4b9fcf4898a8f727c782e06da58ebc746345e9ed30881a6006c8d588e604f3fd28a107b49f55a632f0a"
-        },
-        {
-          "alg": "SHA3-256",
-          "content": "c8c61aad263d72404d0ff57bc173d9195cb30cd320c6cf73a917ca44ee12ca21"
-        },
-        {
-          "alg": "SHA3-512",
-          "content": "7b0fab3b03366830d7bd8c1b2c6465971d80bb8cac00fb51f52f95f51040f5178a42abf469a3e31a74d8ae21c9578f16e0c90548b4eccc6da132c653c44cd038"
-        },
-        {
-          "alg": "SHA3-384",
-          "content": "bea5e339f64751df3e0606c53a850ff1f1e40cdc3c37ad2c3465d6f218e8a8fcde880652008ccfc2cc0a133ce91cd19c"
-        }
-      ],
-      "licenses": [
-        {
-          "license": {
-            "id": "Apache-2.0"
-          }
-        }
-      ],
-      "purl": "pkg:maven/org.xmlresolver/xmlresolver@5.3.3?type=jar",
-      "externalReferences": [
-        {
-          "type": "website",
-          "url": "https://github.com/xmlresolver/xmlresolver"
-        },
-        {
-          "type": "vcs",
-          "url": "scm:git@github.com:xmlresolver/xmlresolver.git"
-        }
-      ]
-    },
-    {
-      "type": "library",
       "bom-ref": "51dfdcf0-7b09-4513-b239-eaabf7b1ac08",
       "group": "org.xmlresolver",
       "name": "xmlresolver",
@@ -31722,6 +31661,67 @@
         }
       ],
       "purl": "pkg:maven/org.xmlresolver/xmlresolver@5.3.3?classifier=data&type=jar",
+      "externalReferences": [
+        {
+          "type": "website",
+          "url": "https://github.com/xmlresolver/xmlresolver"
+        },
+        {
+          "type": "vcs",
+          "url": "scm:git@github.com:xmlresolver/xmlresolver.git"
+        }
+      ]
+    },
+    {
+      "type": "library",
+      "bom-ref": "ae25fb78-3d4c-4cf2-b79a-ce6ea203799a",
+      "group": "org.xmlresolver",
+      "name": "xmlresolver",
+      "version": "5.3.3",
+      "description": "An XML entity/uri resolver",
+      "scope": "required",
+      "hashes": [
+        {
+          "alg": "MD5",
+          "content": "e883f28e14ce902f66941bd8bc25233a"
+        },
+        {
+          "alg": "SHA-1",
+          "content": "1b838b0d69eef8d46c813d88a604e3cb4c6035fe"
+        },
+        {
+          "alg": "SHA-256",
+          "content": "1fe4d5b92f708dcdb82dbce12919e0171e6b5ca62c6dca6220483625098feb5f"
+        },
+        {
+          "alg": "SHA-384",
+          "content": "78c42fec61b2008f922152fdee78811bec25da32a27adce0eb228297b62b586bb8d7bd344fac914962c2d0393f66de32"
+        },
+        {
+          "alg": "SHA-512",
+          "content": "e426f802202b69004b94d7ff67c907b1e10e3005854ed4b9fcf4898a8f727c782e06da58ebc746345e9ed30881a6006c8d588e604f3fd28a107b49f55a632f0a"
+        },
+        {
+          "alg": "SHA3-256",
+          "content": "c8c61aad263d72404d0ff57bc173d9195cb30cd320c6cf73a917ca44ee12ca21"
+        },
+        {
+          "alg": "SHA3-512",
+          "content": "7b0fab3b03366830d7bd8c1b2c6465971d80bb8cac00fb51f52f95f51040f5178a42abf469a3e31a74d8ae21c9578f16e0c90548b4eccc6da132c653c44cd038"
+        },
+        {
+          "alg": "SHA3-384",
+          "content": "bea5e339f64751df3e0606c53a850ff1f1e40cdc3c37ad2c3465d6f218e8a8fcde880652008ccfc2cc0a133ce91cd19c"
+        }
+      ],
+      "licenses": [
+        {
+          "license": {
+            "id": "Apache-2.0"
+          }
+        }
+      ],
+      "purl": "pkg:maven/org.xmlresolver/xmlresolver@5.3.3?type=jar",
       "externalReferences": [
         {
           "type": "website",
@@ -31907,6 +31907,57 @@
     },
     {
       "type": "library",
+      "bom-ref": "4afc8ba4-ccb2-400c-be00-2c0f52d43ced",
+      "group": "org.apache.pdfbox",
+      "name": "xmpbox",
+      "version": "3.0.3",
+      "scope": "required",
+      "hashes": [
+        {
+          "alg": "MD5",
+          "content": "2984a1bd2bcc8e581ec5ddf00ddc84b1"
+        },
+        {
+          "alg": "SHA-1",
+          "content": "114270724dfce4fe07e7111a9973d839352e1658"
+        },
+        {
+          "alg": "SHA-256",
+          "content": "5fba39b3388ce4a3a77fa00b09c42963e670e08204faa7ecbf361e56b43f4c08"
+        },
+        {
+          "alg": "SHA-384",
+          "content": "da4939b525c1df24a1bfbb2087f3257ee6537262d71b741279b19dbf22994f6e0191b8fbb1ec84edbf9fdf88c4caa654"
+        },
+        {
+          "alg": "SHA-512",
+          "content": "02d3c801acf4673bc5185741c9b01fc2fa41133dbec739a4e43fd87c96d1585dc1f7e2dcf958e66a42f472acd381260e06e461de54bee96caadcd4b41d4930c6"
+        },
+        {
+          "alg": "SHA3-256",
+          "content": "6c02c58d00960efc04ede056e6b39fc12807eff594a0a3eb35bb69f17e42f698"
+        },
+        {
+          "alg": "SHA3-512",
+          "content": "5b2d26ea9c61a7d2ee3120b8a736c97c12b4cc014507488cbeeb80c32bffdf960d363efb92c80def2088fd2623d889d99e204d2447d209b98aa7783b29dd031c"
+        },
+        {
+          "alg": "SHA3-384",
+          "content": "5bf84e167e2347b8bec93c5d741ac417da1bb184a6821bc35fc185038750d58b5f28c1f626dce99ecb8be3377d20fae0"
+        }
+      ],
+      "licenses": [
+        {
+          "license": {
+            "id": "Apache-2.0",
+            "url": "https://www.apache.org/licenses/LICENSE-2.0.txt"
+          }
+        }
+      ],
+      "purl": "pkg:maven/org.apache.pdfbox/xmpbox@3.0.3?type=bundle"
+    },
+    {
+      "type": "library",
       "bom-ref": "8a74e23e-3a50-49fd-aa93-f206bd246a3e",
       "group": "org.apache.pdfbox",
       "name": "xmpbox",
@@ -31974,57 +32025,6 @@
           "url": "https://svn.apache.org/viewvc/pdfbox/tags/3.0.3/xmpbox"
         }
       ]
-    },
-    {
-      "type": "library",
-      "bom-ref": "4afc8ba4-ccb2-400c-be00-2c0f52d43ced",
-      "group": "org.apache.pdfbox",
-      "name": "xmpbox",
-      "version": "3.0.3",
-      "scope": "required",
-      "hashes": [
-        {
-          "alg": "MD5",
-          "content": "2984a1bd2bcc8e581ec5ddf00ddc84b1"
-        },
-        {
-          "alg": "SHA-1",
-          "content": "114270724dfce4fe07e7111a9973d839352e1658"
-        },
-        {
-          "alg": "SHA-256",
-          "content": "5fba39b3388ce4a3a77fa00b09c42963e670e08204faa7ecbf361e56b43f4c08"
-        },
-        {
-          "alg": "SHA-384",
-          "content": "da4939b525c1df24a1bfbb2087f3257ee6537262d71b741279b19dbf22994f6e0191b8fbb1ec84edbf9fdf88c4caa654"
-        },
-        {
-          "alg": "SHA-512",
-          "content": "02d3c801acf4673bc5185741c9b01fc2fa41133dbec739a4e43fd87c96d1585dc1f7e2dcf958e66a42f472acd381260e06e461de54bee96caadcd4b41d4930c6"
-        },
-        {
-          "alg": "SHA3-256",
-          "content": "6c02c58d00960efc04ede056e6b39fc12807eff594a0a3eb35bb69f17e42f698"
-        },
-        {
-          "alg": "SHA3-512",
-          "content": "5b2d26ea9c61a7d2ee3120b8a736c97c12b4cc014507488cbeeb80c32bffdf960d363efb92c80def2088fd2623d889d99e204d2447d209b98aa7783b29dd031c"
-        },
-        {
-          "alg": "SHA3-384",
-          "content": "5bf84e167e2347b8bec93c5d741ac417da1bb184a6821bc35fc185038750d58b5f28c1f626dce99ecb8be3377d20fae0"
-        }
-      ],
-      "licenses": [
-        {
-          "license": {
-            "id": "Apache-2.0",
-            "url": "https://www.apache.org/licenses/LICENSE-2.0.txt"
-          }
-        }
-      ],
-      "purl": "pkg:maven/org.apache.pdfbox/xmpbox@3.0.3?type=bundle"
     },
     {
       "type": "library",
@@ -35537,19 +35537,19 @@
       ]
     },
     {
-      "ref": "e7f96817-63c5-4fba-87cd-0023794f27b0",
-      "dependsOn": [
-        "019df552-ff31-4f4a-bfc1-71c8ac9e482a",
-        "1a7d6d3c-716c-4126-81aa-0f034c20bdd9",
-        "42dd3b4e-a67a-43a1-bd06-720506209f3d"
-      ]
-    },
-    {
       "ref": "058a4be4-3ec5-4639-9978-82e2e7daef4e",
       "dependsOn": [
         "6388b5f4-a1bb-46c1-82c2-f4cb22490c82",
         "408ee65a-0012-4b99-8213-7ddf9088f1a6",
         "feeca316-b415-486c-9332-1a39928e8edc"
+      ]
+    },
+    {
+      "ref": "e7f96817-63c5-4fba-87cd-0023794f27b0",
+      "dependsOn": [
+        "019df552-ff31-4f4a-bfc1-71c8ac9e482a",
+        "1a7d6d3c-716c-4126-81aa-0f034c20bdd9",
+        "42dd3b4e-a67a-43a1-bd06-720506209f3d"
       ]
     },
     {
@@ -35930,11 +35930,11 @@
       ]
     },
     {
-      "ref": "65856680-0a69-43a9-942f-80d051f054c8",
+      "ref": "54fb5d14-6b8d-455d-8839-0b065dd7647d",
       "dependsOn": []
     },
     {
-      "ref": "54fb5d14-6b8d-455d-8839-0b065dd7647d",
+      "ref": "65856680-0a69-43a9-942f-80d051f054c8",
       "dependsOn": []
     },
     {
@@ -35980,7 +35980,7 @@
       ]
     },
     {
-      "ref": "dcd720a0-62df-4b2d-9d6b-69f53c4596bf",
+      "ref": "0a94401e-0813-457e-9efe-074c9c508aa0",
       "dependsOn": []
     },
     {
@@ -35997,7 +35997,7 @@
       ]
     },
     {
-      "ref": "0a94401e-0813-457e-9efe-074c9c508aa0",
+      "ref": "dcd720a0-62df-4b2d-9d6b-69f53c4596bf",
       "dependsOn": []
     },
     {
@@ -36046,11 +36046,11 @@
       ]
     },
     {
-      "ref": "5fb5a76e-23f7-4979-9941-7e21b76fc133",
+      "ref": "7e13cb1e-278b-4977-8932-9d652bf9d1e1",
       "dependsOn": []
     },
     {
-      "ref": "7e13cb1e-278b-4977-8932-9d652bf9d1e1",
+      "ref": "5fb5a76e-23f7-4979-9941-7e21b76fc133",
       "dependsOn": []
     },
     {
@@ -36108,11 +36108,11 @@
       "dependsOn": []
     },
     {
-      "ref": "ae25fb78-3d4c-4cf2-b79a-ce6ea203799a",
+      "ref": "51dfdcf0-7b09-4513-b239-eaabf7b1ac08",
       "dependsOn": []
     },
     {
-      "ref": "51dfdcf0-7b09-4513-b239-eaabf7b1ac08",
+      "ref": "ae25fb78-3d4c-4cf2-b79a-ce6ea203799a",
       "dependsOn": []
     },
     {
@@ -36130,15 +36130,15 @@
       ]
     },
     {
-      "ref": "8a74e23e-3a50-49fd-aa93-f206bd246a3e",
-      "dependsOn": [
-        "1f50a409-65cf-42c1-b703-18932ccf3ddf"
-      ]
-    },
-    {
       "ref": "4afc8ba4-ccb2-400c-be00-2c0f52d43ced",
       "dependsOn": [
         "1a15d817-1dab-44fb-8789-182f97f732db"
+      ]
+    },
+    {
+      "ref": "8a74e23e-3a50-49fd-aa93-f206bd246a3e",
+      "dependsOn": [
+        "1f50a409-65cf-42c1-b703-18932ccf3ddf"
       ]
     },
     {

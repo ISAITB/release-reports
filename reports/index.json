@@ -2324,7 +2324,9 @@
             "falsePositive": 3,
             "resolved": 0,
             "assessmentInProgress": false
-          }
+          },
+          "monitored": false,
+          "monitoredUntil": "2026-12-07"
         },
         "1.29.1": {
           "bom": {
@@ -2545,7 +2547,9 @@
             "falsePositive": 3,
             "resolved": 0,
             "assessmentInProgress": false
-          }
+          },
+          "monitored": false,
+          "monitoredUntil": "2026-12-07"
         },
         "1.29.2": {
           "bom": {
@@ -2766,7 +2770,9 @@
             "falsePositive": 3,
             "resolved": 0,
             "assessmentInProgress": false
-          }
+          },
+          "monitored": false,
+          "monitoredUntil": "2026-12-07"
         },
         "1.29.3": {
           "bom": {
@@ -2987,7 +2993,9 @@
             "falsePositive": 3,
             "resolved": 0,
             "assessmentInProgress": false
-          }
+          },
+          "monitored": false,
+          "monitoredUntil": "2026-12-07"
         },
         "1.29.4": {
           "bom": {

@@ -3241,18 +3241,18 @@
         "1.29.5": {
           "bom": {
             "path": "itb/1.29.5/itb-1.29.5.bom.json",
-            "sha256": "85c204bbcd64a8f93741a202bbe10ca612dae8a3e83630eca85b0648b18782a8",
+            "sha256": "d1188bdd87f058e2fa5a19a4be0a960bae826d162045b12a996223bea5993651",
             "signature": {
               "path": "itb/1.29.5/itb-1.29.5.bom.json.sigstore.json",
-              "sha256": "dfd744c23703cdc857116cf20f4b03eab4199a87a9d925be23919e00dfbf1060"
+              "sha256": "d5a940f39811fabc47bcec336efcdebaeb431da70dd5fe1202765f6d5ea9c0fd"
             }
           },
           "vdr": {
             "path": "itb/1.29.5/itb-1.29.5.vdr.json",
-            "sha256": "235bad4dc91513db543a03f92a43bafea668b1147fa923619b7ed10226d7f381",
+            "sha256": "0fd2ebd8d63dfd982aed77d44e7f50b15282cfb57e04a39dbfcab25f04a40c7f",
             "signature": {
               "path": "itb/1.29.5/itb-1.29.5.vdr.json.sigstore.json",
-              "sha256": "1b03214df8d386bcd225815110071b7c0c08bd328deefecdae6da6b9e3cd1bf7"
+              "sha256": "a846f02cc7bfc1d5beb08cf92aaa0f04ee0f680ad94d8900903966e8a92acd0c"
             }
           },
           "summary": {
@@ -3441,7 +3441,7 @@
                 "score": 2.7
               }
             ],
-            "notAffected": 319,
+            "notAffected": 320,
             "falsePositive": 0,
             "resolved": 0,
             "assessmentInProgress": false

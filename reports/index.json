@@ -3241,18 +3241,18 @@
         "1.29.5": {
           "bom": {
             "path": "itb/1.29.5/itb-1.29.5.bom.json",
-            "sha256": "d1188bdd87f058e2fa5a19a4be0a960bae826d162045b12a996223bea5993651",
+            "sha256": "0c8f3fa23a2fc4f71dba16d4ec14b7bca9d2675ec98ac8104f1bb20372b8fc70",
             "signature": {
               "path": "itb/1.29.5/itb-1.29.5.bom.json.sigstore.json",
-              "sha256": "d5a940f39811fabc47bcec336efcdebaeb431da70dd5fe1202765f6d5ea9c0fd"
+              "sha256": "98d89b829f76268d1e4cd6373cad31a672b2e94544e06e6a65b606169be06b00"
             }
           },
           "vdr": {
             "path": "itb/1.29.5/itb-1.29.5.vdr.json",
-            "sha256": "0fd2ebd8d63dfd982aed77d44e7f50b15282cfb57e04a39dbfcab25f04a40c7f",
+            "sha256": "3040014f32afbe3f0d0f2c93ed0b2215f4685b95e56f39a967689ac58a471d1d",
             "signature": {
               "path": "itb/1.29.5/itb-1.29.5.vdr.json.sigstore.json",
-              "sha256": "a846f02cc7bfc1d5beb08cf92aaa0f04ee0f680ad94d8900903966e8a92acd0c"
+              "sha256": "11204adebfbbdeb95dc8fc15d982bab7326bcc55399323bc46be5809a0217dad"
             }
           },
           "summary": {
@@ -3441,7 +3441,7 @@
                 "score": 2.7
               }
             ],
-            "notAffected": 320,
+            "notAffected": 321,
             "falsePositive": 0,
             "resolved": 0,
             "assessmentInProgress": false
@@ -3450,18 +3450,18 @@
         "1.30.0": {
           "bom": {
             "path": "itb/1.30.0/itb-1.30.0.bom.json",
-            "sha256": "a69dffcc07d5d48dc8126d72e63144b617001819af69a65c1ebcc04d96f1681d",
+            "sha256": "e5fff55018510a3c0919e33f461642169ff62f66779761010531e747bd1df1c1",
             "signature": {
               "path": "itb/1.30.0/itb-1.30.0.bom.json.sigstore.json",
-              "sha256": "bb7070a8492bb1c402992bbf26eb8fadc18147cc09248ff9543041435945d9a1"
+              "sha256": "8606b66aee8493247283cfd95cf8014de80b96a9c76bc33694e4737c57a21582"
             }
           },
           "vdr": {
             "path": "itb/1.30.0/itb-1.30.0.vdr.json",
-            "sha256": "6417bcb86df4cfc6d7878809e9b4697aa2b3708a56f13551aac3b253b14d0528",
+            "sha256": "d4d0f2b3bcbf100ea03f1f746af0c438cd2853be4c600d14ab7851af4042dac4",
             "signature": {
               "path": "itb/1.30.0/itb-1.30.0.vdr.json.sigstore.json",
-              "sha256": "ba79e6d58b28700333791f2a95dbedffc6061069eda5cb911942a19d59bebc7b"
+              "sha256": "984d5b39ef4080ea82cbd8dc1164ec1eb2c4ae009c7a4c49fedec5e7cc02810e"
             }
           },
           "summary": {
@@ -3602,7 +3602,7 @@
                 "score": 2.7
               }
             ],
-            "notAffected": 173,
+            "notAffected": 174,
             "falsePositive": 0,
             "resolved": 0,
             "assessmentInProgress": false
@@ -3611,18 +3611,18 @@
         "1.30.1": {
           "bom": {
             "path": "itb/1.30.1/itb-1.30.1.bom.json",
-            "sha256": "8454a51fcd201d067ec09c5d19f145c059d2aa96eaf6d194aaea4c94bf73ca01",
+            "sha256": "0e01cca60f3a72d6e42d55f53153989ceeff55d0cce6f38475ddf2277858249a",
             "signature": {
               "path": "itb/1.30.1/itb-1.30.1.bom.json.sigstore.json",
-              "sha256": "71322fb291bf0ffd96a186f74b5e393eae18e8cc0f77656ffe681d8419e68b0d"
+              "sha256": "570b6c367c512af31e107bf25937236a211cfabfef44b28d0fbd3ff4a8056b25"
             }
           },
           "vdr": {
             "path": "itb/1.30.1/itb-1.30.1.vdr.json",
-            "sha256": "81ee565baabf84ed39fc674f1e6b9370249f14025b04b8f917aa90789a2b8e0c",
+            "sha256": "9cab08fa70d7c2678d3c17eb4304c0220ff80ae3b4a34e3e002547ee926211f0",
             "signature": {
               "path": "itb/1.30.1/itb-1.30.1.vdr.json.sigstore.json",
-              "sha256": "2fd38ce5d4d333876544b415d3fdac153be70d6c4bd76a6f890a5f9bf8259c1e"
+              "sha256": "40d1537e3021bebde45ba3f802fd0669a09a3d417a5804ad5bb78dd85c025b71"
             }
           },
           "summary": {
@@ -3745,7 +3745,7 @@
                 "score": 2.7
               }
             ],
-            "notAffected": 143,
+            "notAffected": 144,
             "falsePositive": 0,
             "resolved": 0,
             "assessmentInProgress": false
@@ -3754,18 +3754,18 @@
         "1.30.2": {
           "bom": {
             "path": "itb/1.30.2/itb-1.30.2.bom.json",
-            "sha256": "e263aca48b9d5c432b14e433bdb0f4f5f43e99839daaa8f143a9091a285f5296",
+            "sha256": "108cb13e2aa8bf77e07bb17fb4aeb40093ad08a7a86a4a26886752cb129585d6",
             "signature": {
               "path": "itb/1.30.2/itb-1.30.2.bom.json.sigstore.json",
-              "sha256": "357f8d0b05578a92467bc73f1413c2bc7c7b3a4dab49a3056a6c2d0cbe5b100f"
+              "sha256": "c24b671422a65b9499dcfc11a76013acdc56a3985cbc930bd9cca89e225cd019"
             }
           },
           "vdr": {
             "path": "itb/1.30.2/itb-1.30.2.vdr.json",
-            "sha256": "c8cc3f0684bef125c01ceaf4f6cd5951df05bbbf5b51a468dac0632d5c5d4910",
+            "sha256": "3ea2ce8fe4d8127da9d1d0c5d8143d0c347cbee2293e0a941aa74645229aa7ff",
             "signature": {
               "path": "itb/1.30.2/itb-1.30.2.vdr.json.sigstore.json",
-              "sha256": "f213cbe97e7dde90d58e40b1d967d2423c78c8b5c0f054df912c495a8fe4d97c"
+              "sha256": "eb232341e3894d1c1b8915f788de83d47fe06045d315c1fbcf5e34e1bd8713fb"
             }
           },
           "summary": {
@@ -3858,7 +3858,7 @@
                 "score": 2.7
               }
             ],
-            "notAffected": 119,
+            "notAffected": 120,
             "falsePositive": 0,
             "resolved": 0,
             "assessmentInProgress": false
@@ -3867,18 +3867,18 @@
         "1.30.3": {
           "bom": {
             "path": "itb/1.30.3/itb-1.30.3.bom.json",
-            "sha256": "4f8efdaa012d370a0dc373a8cd72d34bdd64a94114c8980903cfc58f47779c0c",
+            "sha256": "d7b54cae70fcf7fac45a448c03251e4216df37f483bb113a96da4c08a16480d8",
             "signature": {
               "path": "itb/1.30.3/itb-1.30.3.bom.json.sigstore.json",
-              "sha256": "1f4680cf7cbfd69c6fd257de6855d5424f90f1e03f6fb82e884d9631c47434a5"
+              "sha256": "8451fffb281a23ec4a29ddd29598968a16b2332d91279a58de940ce210ff861d"
             }
           },
           "vdr": {
             "path": "itb/1.30.3/itb-1.30.3.vdr.json",
-            "sha256": "582b353a196b9285b4cf3ba1fc0cb93d30fd27fed48e82c671b2c3c5dd2a5ca2",
+            "sha256": "2932d75197aa5cb2fd1e92e54657a871ad87ebbd350d92ced2bed672359129dc",
             "signature": {
               "path": "itb/1.30.3/itb-1.30.3.vdr.json.sigstore.json",
-              "sha256": "c4720090d68e80f89760d82da960ed378219c9f123dc85ed2cb7d8c156762435"
+              "sha256": "96ee7539a6c75c10875274b2d49c1df0f92d806f1897946375d35023d25b7252"
             }
           },
           "summary": {
@@ -3947,7 +3947,7 @@
                 "score": 5.3
               }
             ],
-            "notAffected": 113,
+            "notAffected": 114,
             "falsePositive": 0,
             "resolved": 0,
             "assessmentInProgress": false
@@ -3956,18 +3956,18 @@
         "1.30.4": {
           "bom": {
             "path": "itb/1.30.4/itb-1.30.4.bom.json",
-            "sha256": "d9f91644f78e1b411ef6a754ea12308efa5f2f9b8665cdb6c3026da3863633b3",
+            "sha256": "47377baffeb61a88350e5c6399a087eefef1848219986bc4ea4ca28cf381ed01",
             "signature": {
               "path": "itb/1.30.4/itb-1.30.4.bom.json.sigstore.json",
-              "sha256": "7dfeaf238cf18dd6413a889883d8019f74c349130f4cd9a4c59b0ad9ad76a7ad"
+              "sha256": "087de7094594f66c685428e78e79c68ec4bf10fd06ed90d7c5f3913d3f4abb50"
             }
           },
           "vdr": {
             "path": "itb/1.30.4/itb-1.30.4.vdr.json",
-            "sha256": "0623ffa0ddfdff979c8fde2abed68ea6d8a1a3978c7094992ecae6f64906170b",
+            "sha256": "9893bffb8eed7037ccb5eea9b40b9da6a47956f42af3291ed6336d59b09716da",
             "signature": {
               "path": "itb/1.30.4/itb-1.30.4.vdr.json.sigstore.json",
-              "sha256": "2a779bd550afb1671e2078c5e15b1f3a41b62497fc65c044012e6e79eb4c2c0d"
+              "sha256": "fc0d612fd232c5ca7950570f32b5c858274b6b76e4e15be0ca328e17cd7f748a"
             }
           },
           "summary": {
@@ -4030,7 +4030,7 @@
                 "score": 5.3
               }
             ],
-            "notAffected": 113,
+            "notAffected": 114,
             "falsePositive": 0,
             "resolved": 0,
             "assessmentInProgress": false
@@ -4039,18 +4039,18 @@
         "1.30.5": {
           "bom": {
             "path": "itb/1.30.5/itb-1.30.5.bom.json",
-            "sha256": "1a551d2db34114a6e1d519ca234e99744165fc610586e4213397b36ecd8494b1",
+            "sha256": "e68467ea0cb65773d07db50646497dbbd7829695dd1cfd3adff7535232ce0b02",
             "signature": {
               "path": "itb/1.30.5/itb-1.30.5.bom.json.sigstore.json",
-              "sha256": "db89bb85997a2c7ebbd4edaf11e4a1f8eef3b74c5fc087824a15f99444068a73"
+              "sha256": "34167a488b68807493d43f51134a50611288e89ce9ae0e00961febffe9aa0aa9"
             }
           },
           "vdr": {
             "path": "itb/1.30.5/itb-1.30.5.vdr.json",
-            "sha256": "87e369cb28990a12b5e59d266702ba928a0a70c08aa7254ac47685f1019f7e6f",
+            "sha256": "407920c12ceafdd47939350851c5ae230d17a6b692587fffc7fd2be0ff32cfa9",
             "signature": {
               "path": "itb/1.30.5/itb-1.30.5.vdr.json.sigstore.json",
-              "sha256": "8d7136bb552a75c714c59069ae6a114bd85faf84076cbef330f40702003f7573"
+              "sha256": "a5a902bfb996a5b17ca09b133333f40cd45582ade445bc3709a6c833e1e5b74b"
             }
           },
           "summary": {
@@ -4113,7 +4113,7 @@
                 "score": 5.3
               }
             ],
-            "notAffected": 103,
+            "notAffected": 104,
             "falsePositive": 0,
             "resolved": 0,
             "assessmentInProgress": false
@@ -4122,18 +4122,18 @@
         "1.30.6": {
           "bom": {
             "path": "itb/1.30.6/itb-1.30.6.bom.json",
-            "sha256": "00a4e62e218f16ffa721368fdc15a29a7d6fe7183db4f156da50b7b7017f78ae",
+            "sha256": "3063faa31be9a798f63be87b0deaf25aded98abf73e14986d29b000a1f89a3ba",
             "signature": {
               "path": "itb/1.30.6/itb-1.30.6.bom.json.sigstore.json",
-              "sha256": "6777b3e3ca8a0d42b3ae995ff9287ad835a13daefb16022ce13ba3a13dd349db"
+              "sha256": "18d67480aca7b3180fa6ed5a672901cfe110deba8873070328809b23d5b05374"
             }
           },
           "vdr": {
             "path": "itb/1.30.6/itb-1.30.6.vdr.json",
-            "sha256": "8e15f28e380fb3aee98daa76d8c2a1da108d680914d09efaf88c70f67392c0cc",
+            "sha256": "674b00e26d5ded9ff7c85dd6c532750888c87af190c28d2f8c0f0a5d5b9de328",
             "signature": {
               "path": "itb/1.30.6/itb-1.30.6.vdr.json.sigstore.json",
-              "sha256": "b1b572a3355e6f41e3fba2c207aebcc919cae2341ba35b26adcbef63ae8d052f"
+              "sha256": "6629552af3cc76ee8834085b1914c55cce91d725cad251fb7a9602fe2df18d72"
             }
           },
           "summary": {
@@ -4190,7 +4190,7 @@
                 "score": 5.3
               }
             ],
-            "notAffected": 103,
+            "notAffected": 104,
             "falsePositive": 0,
             "resolved": 0,
             "assessmentInProgress": false
@@ -4199,25 +4199,25 @@
         "1.30.7": {
           "bom": {
             "path": "itb/1.30.7/itb-1.30.7.bom.json",
-            "sha256": "cc00af9d1de53b3e7abf920ca0c1e9f0d8010b0602c9b1281a991a73a25582f3",
+            "sha256": "1f17dbe3bdd92755449d48f5d4547cb609c68b4dfefa4ef5b51eae67b7405229",
             "signature": {
               "path": "itb/1.30.7/itb-1.30.7.bom.json.sigstore.json",
-              "sha256": "16222056360978f53203c18196cb8be3c7511209ddd20bb52b0556815a369666"
+              "sha256": "bc362e4907c7380172f48c72689219954cb17ddf8cf6ab7f690c54eba118e422"
             }
           },
           "vdr": {
             "path": "itb/1.30.7/itb-1.30.7.vdr.json",
-            "sha256": "75b10118c1507574eb60d707fd4e846b490d07abd915008dcbd8c67e50c9ef11",
+            "sha256": "7621cc5a5f64576602ce26710eb6501e21ddd885161034728c3b0e57301357c3",
             "signature": {
               "path": "itb/1.30.7/itb-1.30.7.vdr.json.sigstore.json",
-              "sha256": "f5ea31e20e4802a3801a970311f5984e0a9faa56435a3393abf3f98db26ba460"
+              "sha256": "2d5699f66c5cd86d7328be37da807e66bf0eee8c640058502f1bddb873b3c6f7"
             }
           },
           "summary": {
             "exploitable": 0,
             "exploitableIds": [],
             "exploitableDetails": [],
-            "notAffected": 42,
+            "notAffected": 43,
             "falsePositive": 0,
             "resolved": 0,
             "assessmentInProgress": false
